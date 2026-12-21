@@ -5,15 +5,15 @@ import { hash } from "@/lib/movies";
 import type { Movie } from "@/lib/types";
 
 const PALETTES = [
-  ["#133024", "#0a1a14", "#e2c07a"],
-  ["#6e1a2b", "#3d0d16", "#f0d79c"],
-  ["#1a4232", "#08140f", "#ecdfc4"],
-  ["#561321", "#133024", "#e2c07a"],
-  ["#22303f", "#0b1118", "#f0d79c"],
+  ["#2f7356", "#0e241b", "#f0d79c"],
+  ["#b23a50", "#4a0f1b", "#f6e3b0"],
+  ["#245a44", "#08140f", "#fff4d6"],
+  ["#8a2337", "#1a4232", "#f0d79c"],
+  ["#2b4a6b", "#0b1624", "#f6e3b0"],
 ];
 
 function Ornament({ kind, color }: { kind: number; color: string }) {
-  const common = { fill: "none", stroke: color, strokeWidth: 1.4, strokeLinecap: "round" as const };
+  const common = { fill: "none", stroke: color, strokeWidth: 2, strokeLinecap: "round" as const };
   if (kind === 0)
     return (
       <svg viewBox="0 0 100 100" className="h-full w-full" aria-hidden>
@@ -54,14 +54,26 @@ export function PosterArt({ movie }: { movie: Movie }) {
   return (
     <div
       className="relative flex h-full w-full flex-col items-center justify-between overflow-hidden p-[8%] text-center"
-      style={{ background: `radial-gradient(120% 80% at 50% 0%, ${a}, ${b})`, containerType: "inline-size" }}
+      style={{
+        background: `radial-gradient(70% 45% at 50% 42%, ${c}33, transparent 70%), radial-gradient(130% 85% at 50% 0%, ${a}, ${b})`,
+        containerType: "inline-size",
+      }}
     >
-      <div className="absolute inset-[5%] rounded-[6px] border" style={{ borderColor: `${c}55` }} />
+      <div
+        className="absolute inset-0 opacity-[0.12]"
+        style={{
+          backgroundImage: `radial-gradient(${c} 1px, transparent 1.4px), radial-gradient(${c} 0.8px, transparent 1.2px)`,
+          backgroundSize: "18px 18px, 11px 11px",
+          backgroundPosition: "0 0, 6px 9px",
+        }}
+      />
+      <div className="absolute inset-x-0 bottom-0 h-[30%]" style={{ background: `linear-gradient(to top, ${b}, transparent)` }} />
+      <div className="absolute inset-[5%] rounded-[6px] border-2" style={{ borderColor: `${c}88` }} />
       <div className="absolute inset-[7%] rounded-[4px] border" style={{ borderColor: `${c}22` }} />
       <div className="relative mt-[6%] font-semibold uppercase leading-snug tracking-[0.25em]" style={{ color: c, fontSize: "max(5px, 4.6cqw)" }}>
         {movie.countries[0] ?? "Christmas"} · {movie.year}
       </div>
-      <div className="relative w-[38%] opacity-90">
+      <div className="relative w-[44%]" style={{ filter: `drop-shadow(0 0 6cqw ${c}aa)` }}>
         <Ornament kind={h % 4} color={c} />
       </div>
       <div className="relative mb-[6%]">

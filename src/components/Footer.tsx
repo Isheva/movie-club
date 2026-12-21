@@ -1,15 +1,17 @@
 import Link from "next/link";
 import { DATA } from "@/lib/movies";
-import { StringLights } from "./Decor";
+import { Garland, SnowHills } from "./Decor";
 
 export default function Footer() {
   const synced = new Date(DATA.syncedAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
   return (
-    <footer className="relative mb-24 mt-16 xl:mb-0">
-      <StringLights className="h-8 opacity-70" count={24} />
+    <footer className="relative mb-24 mt-20 bg-gradient-to-b from-transparent via-ink/40 to-ink/70 xl:mb-0">
+      <SnowHills className="absolute inset-x-0 -top-16 h-16" />
+      <Garland count={26} className="h-8" />
       <div className="container-x grid gap-8 py-10 text-sm text-cream-300/70 md:grid-cols-3">
         <div>
           <div className="font-display text-xl text-cream-50">Christmas Movie Club</div>
+          <div className="script text-2xl">Merry Christmas & happy watching</div>
           <p className="mt-2 max-w-xs">Your digital home for Christmas movie season — discover, plan, watch and remember.</p>
         </div>
         <div className="space-y-1.5">

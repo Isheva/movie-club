@@ -10,6 +10,7 @@ import Poster from "@/components/Poster";
 import { ImdbBadge, RtBadge } from "@/components/Ratings";
 import { useSearch } from "@/components/SearchOverlay";
 import { SectionHead } from "@/components/Section";
+import { Bow, Garland, Star } from "@/components/Decor";
 import { MOVIES, adventMovies, formatRuntime, moviesByIds, movieOfTheDay, pick, weightedRating } from "@/lib/movies";
 import { useStore } from "@/lib/store";
 import type { Movie } from "@/lib/types";
@@ -46,8 +47,9 @@ export function Featured() {
     setMovie(m);
   };
   return (
-    <div className="relative">
-      <div className="absolute -inset-6 rounded-[40px] bg-gradient-to-br from-berry-600/30 via-transparent to-gold-400/20 blur-3xl" />
+    <div className="relative pt-6">
+      <div className="absolute -inset-6 rounded-[40px] bg-gradient-to-br from-berry-500/40 via-transparent to-gold-400/30 blur-3xl" />
+      <Bow className="pointer-events-none absolute -top-1 left-1/2 z-20 w-28 -translate-x-1/2 drop-shadow-[0_6px_10px_rgba(0,0,0,.5)] sm:w-32" />
       <AnimatePresence mode="wait">
         <motion.div
           key={movie.id}
@@ -55,13 +57,14 @@ export function Featured() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -10 }}
           transition={{ duration: 0.35 }}
-          className="panel relative grid grid-cols-[120px_1fr] gap-5 p-4 sm:grid-cols-[170px_1fr] sm:p-5"
+          className="panel-berry relative grid grid-cols-[120px_1fr] gap-5 overflow-hidden p-4 pt-9 sm:grid-cols-[170px_1fr] sm:p-6 sm:pt-10"
         >
+          <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-gold-400/20 blur-3xl" />
           <Link href={`/movie/${movie.id}/`} className="block">
-            <Poster movie={movie} priority className="rounded-2xl shadow-card ring-1 ring-gold-400/30" />
+            <Poster movie={movie} priority className="relative rotate-[-2deg] rounded-2xl shadow-[0_20px_40px_-12px_rgba(0,0,0,.8)] ring-2 ring-gold-300/60 transition hover:rotate-0" />
           </Link>
           <div className="flex min-w-0 flex-col">
-            <div className="eyebrow flex items-center gap-2">
+            <div className="relative eyebrow flex items-center gap-2 text-gold-200">
               <Sparkles size={12} /> Featured Christmas Movie
             </div>
             <h2 className="mt-2 font-display text-2xl leading-tight text-cream-50 sm:text-[30px]">{movie.title}</h2>
@@ -72,7 +75,7 @@ export function Featured() {
               <ImdbBadge movie={movie} />
               <RtBadge movie={movie} />
             </div>
-            <p className="mt-3 line-clamp-4 text-sm leading-relaxed text-cream-200/80 sm:line-clamp-5">{movie.overview}</p>
+            <p className="mt-3 line-clamp-4 text-sm leading-relaxed text-cream-100/85 sm:line-clamp-5">{movie.overview}</p>
             <div className="mt-auto flex flex-wrap items-center gap-2 pt-4">
               <Link href={`/movie/${movie.id}/`} className="btn-gold">
                 Discover Movie
@@ -89,6 +92,13 @@ export function Featured() {
   );
 }
 
+const GIFT = [
+  "bg-gradient-to-br from-berry-500 to-berry-800",
+  "bg-gradient-to-br from-pine-500 to-pine-800",
+  "bg-gradient-to-br from-[#2b4a6b] to-[#0f1e30]",
+  "bg-gradient-to-br from-[#c9a35c] to-[#7a5a2a]",
+];
+
 export function AdventTeaser() {
   const hydrated = useStore((s) => s.hydrated);
   const demo = useStore((s) => s.adventDemo);
@@ -102,8 +112,10 @@ export function AdventTeaser() {
   const days = Array.from({ length: 24 }, (_, i) => i + 1);
 
   return (
-    <section className="panel relative overflow-hidden p-5 sm:p-8">
-      <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-berry-600/25 blur-3xl" />
+    <section className="panel relative overflow-hidden p-5 pt-10 sm:p-8 sm:pt-12">
+      <Garland count={18} className="pointer-events-none absolute inset-x-0 top-0 h-7" />
+      <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-berry-600/30 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-gold-400/10 blur-3xl" />
       <div className="relative grid grid-cols-1 gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center [&>*]:min-w-0">
         <div>
           <div className="eyebrow mb-2 flex items-center gap-2">
@@ -141,19 +153,27 @@ export function AdventTeaser() {
               <Link
                 key={d}
                 href={`/advent/#door-${d}`}
-                className={`relative grid aspect-square place-items-center overflow-hidden rounded-lg border text-sm font-display transition sm:rounded-xl sm:text-lg ${
+                className={`relative grid aspect-square place-items-center overflow-hidden rounded-lg text-sm font-display shadow-md transition hover:-translate-y-0.5 sm:rounded-xl sm:text-xl ${
                   today
-                    ? "border-gold-400 bg-berry-600 text-cream-50 shadow-glow"
+                    ? "bg-gradient-to-br from-berry-500 to-berry-800 text-cream-50 shadow-[0_0_24px_rgba(226,192,122,.6)] ring-2 ring-gold-300"
                     : open
-                      ? "border-gold-400/30"
+                      ? "ring-1 ring-gold-400/40"
                       : locked
-                        ? "border-cream-100/5 bg-ink/40 text-cream-300/30"
-                        : "border-cream-100/10 bg-pine-800/70 text-cream-100 hover:border-gold-400/50"
+                        ? `${GIFT[d % GIFT.length]} text-cream-50/60 saturate-[.4] brightness-[.6]`
+                        : `${GIFT[d % GIFT.length]} text-cream-50`
                 }`}
                 aria-label={`Door ${d}${locked ? " (locked)" : open ? " (opened)" : ""}`}
               >
-                {open && <Poster movie={picks[d - 1]} compact className="absolute inset-0 !aspect-auto opacity-70" />}
-                <span className="relative drop-shadow">{locked ? <Lock size={12} /> : d}</span>
+                {open && <Poster movie={picks[d - 1]} compact className="absolute inset-0 !aspect-auto opacity-80" />}
+                {!open && (
+                  <>
+                    <span className="pointer-events-none absolute inset-y-0 left-1/2 w-[14%] -translate-x-1/2 bg-gradient-to-b from-gold-200/80 to-gold-500/70" />
+                    <span className="pointer-events-none absolute inset-x-0 top-1/2 h-[14%] -translate-y-1/2 bg-gradient-to-r from-gold-200/80 to-gold-500/70" />
+                  </>
+                )}
+                <span className="relative grid h-[52%] w-[52%] place-items-center rounded-full bg-ink/45 drop-shadow">
+                  {locked ? <Lock size={11} /> : d}
+                </span>
               </Link>
             );
           })}
@@ -168,20 +188,22 @@ export function MovieOfTheDay() {
   useEffect(() => setMovie(movieOfTheDay()), []);
   if (!movie) return <div className="skeleton h-72 rounded-3xl" />;
   return (
-    <section className="relative overflow-hidden rounded-3xl border border-cream-100/10">
+    <section className="relative overflow-hidden rounded-3xl border-2 border-gold-400/30 shadow-[0_30px_60px_-30px_rgba(0,0,0,.9)]">
+      <div className="pointer-events-none absolute inset-2 z-10 rounded-[20px] border border-gold-400/20" />
       <div className="absolute inset-0">
         {movie.backdrop ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img src={movie.backdrop} alt="" className="h-full w-full object-cover opacity-40" loading="lazy" />
         ) : (
-          <div className="h-full w-full bg-gradient-to-br from-berry-800 via-pine-900 to-pine-950" />
+          <div className="h-full w-full bg-gradient-to-br from-berry-700 via-berry-900 to-pine-950" />
         )}
         <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-ink/30" />
       </div>
       <div className="relative grid gap-6 p-6 sm:grid-cols-[180px_1fr] sm:p-10">
-        <Poster movie={movie} className="hidden rounded-2xl shadow-card ring-1 ring-gold-400/30 sm:block" />
+        <Poster movie={movie} className="hidden rotate-[2deg] rounded-2xl shadow-card ring-2 ring-gold-300/50 sm:block" />
         <div className="flex flex-col justify-center">
-          <div className="eyebrow mb-2">Christmas Movie of the Day</div>
+          <div className="script text-[28px] leading-none">Tonight&apos;s pick</div>
+          <div className="eyebrow mb-2 mt-1 flex items-center gap-2"><Star className="h-3 w-3" /> Christmas Movie of the Day</div>
           <h2 className="h-display text-[32px] leading-tight sm:text-[44px]">{movie.title}</h2>
           <div className="mt-2 flex flex-wrap items-center gap-4 text-sm text-cream-300/80">
             <span>{movie.year}</span>
@@ -240,9 +262,10 @@ export function WatchedThisYear() {
   if (!hydrated || !year) return null;
   const count = Object.values(library).filter((i) => i.watchedAt?.startsWith(String(year))).length;
   return (
-    <section className="panel flex flex-col items-center gap-2 px-6 py-10 text-center">
-      <div className="eyebrow">Your {year} season</div>
-      <div className="font-display text-[64px] leading-none text-cream-50">
+    <section className="panel relative flex flex-col items-center gap-2 overflow-hidden px-6 pb-10 pt-14 text-center">
+      <Garland count={16} className="pointer-events-none absolute inset-x-0 top-0 h-7" />
+      <div className="script text-[30px] leading-none">Your {year} season</div>
+      <div className="font-display text-[84px] leading-none text-cream-50 drop-shadow-[0_0_30px_rgba(226,192,122,.35)]">
         <span className="gold-text">{count}</span>
       </div>
       <div className="text-cream-200/80">Christmas {count === 1 ? "movie" : "movies"} watched this year</div>

@@ -18,15 +18,17 @@ export default function MovieCard({ movie, rail, rank }: { movie: Movie; rail?: 
         className="block rounded-2xl outline-none ring-gold-400/60 focus-visible:ring-2"
         aria-label={`${movie.title} (${movie.year}) — more info`}
       >
-        <div className="relative overflow-hidden rounded-2xl shadow-card ring-1 ring-cream-100/10 transition duration-500 group-hover:-translate-y-1 group-hover:shadow-glow group-hover:ring-gold-400/40">
-          <Poster movie={movie} compact className="transition duration-700 group-hover:scale-[1.04]" />
+        <div className="rounded-[18px] bg-gradient-to-b from-gold-200/80 via-gold-500/35 to-berry-700/70 p-[2px] shadow-card transition duration-500 group-hover:-translate-y-1.5 group-hover:from-gold-100 group-hover:via-gold-400/70 group-hover:shadow-[0_20px_50px_-18px_rgba(226,192,122,.55)]">
+        <div className="poster-frame relative overflow-hidden rounded-2xl">
+          <Poster movie={movie} compact className="transition duration-700 group-hover:scale-[1.05]" />
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-ink/70 to-transparent" />
           {rank != null && (
-            <span className="absolute -left-1 bottom-0 font-display text-[88px] leading-[0.8] text-cream-50/90 drop-shadow-[0_4px_12px_rgba(0,0,0,.7)]">
+            <span className="gold-text absolute -left-1 bottom-0 font-display text-[92px] font-semibold leading-[0.8] drop-shadow-[0_4px_12px_rgba(0,0,0,.8)]">
               {rank}
             </span>
           )}
           {watched && (
-            <span className="absolute left-2 top-2 rounded-full bg-pine-600/90 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-cream-50">
+            <span className="absolute -left-8 top-4 w-32 -rotate-45 bg-gradient-to-r from-pine-600 to-pine-500 py-0.5 text-center text-[9px] font-bold uppercase tracking-[0.2em] text-cream-50 shadow-lg ring-1 ring-gold-400/40">
               Watched
             </span>
           )}
@@ -38,13 +40,14 @@ export default function MovieCard({ movie, rail, rank }: { movie: Movie; rail?: 
             </span>
           </div>
         </div>
+        </div>
       </Link>
       <div className="absolute right-2 top-2 flex flex-col gap-2 opacity-100 transition sm:opacity-0 sm:group-hover:opacity-100 sm:group-focus-within:opacity-100">
         <WatchlistButton movie={movie} />
         <WatchedButton movie={movie} compact />
       </div>
       <div className="mt-3 space-y-1 px-0.5">
-        <h3 className="line-clamp-1 font-display text-[17px] leading-tight text-cream-50">{movie.title}</h3>
+        <h3 className="line-clamp-1 font-display text-[17px] leading-tight text-cream-50 transition group-hover:text-gold-200">{movie.title}</h3>
         <div className="flex flex-wrap items-center gap-x-2 text-[12px] text-cream-300/70">
           <span>{movie.year}</span>
           <span aria-hidden>·</span>

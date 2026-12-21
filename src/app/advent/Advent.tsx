@@ -99,8 +99,12 @@ function Door({
         <span className="absolute left-3 top-2 text-xl opacity-70 sm:text-2xl" aria-hidden>
           {MOTIFS[(day - 1) % MOTIFS.length]}
         </span>
-        <span className="font-display text-4xl text-cream-50 drop-shadow-[0_2px_6px_rgba(0,0,0,.5)] sm:text-5xl">{day}</span>
-        <span className="absolute right-2.5 top-1/2 h-3 w-3 -translate-y-1/2 rounded-full bg-gold-300 shadow-[0_0_8px_rgba(240,215,156,.8)]" aria-hidden />
+        <span className="pointer-events-none absolute inset-y-0 left-[44%] w-[12%] bg-gradient-to-b from-gold-200/90 via-gold-400/80 to-gold-600/80 shadow-[0_0_6px_rgba(0,0,0,.35)]" />
+        <span className="pointer-events-none absolute inset-x-0 top-[45.5%] h-[9%] bg-gradient-to-r from-gold-200/90 via-gold-400/80 to-gold-600/80 shadow-[0_0_6px_rgba(0,0,0,.35)]" />
+        <span className="relative grid h-16 w-16 place-items-center rounded-full bg-gradient-to-b from-[#fff1c9] via-gold-400 to-gold-600 font-display text-3xl font-semibold text-berry-900 shadow-[0_6px_16px_rgba(0,0,0,.45),inset_0_2px_0_rgba(255,255,255,.6)] ring-2 ring-gold-200/70 sm:h-20 sm:w-20 sm:text-4xl">
+          {day}
+        </span>
+
         {locked && <Lock size={14} className="absolute bottom-3 text-cream-50/60" />}
         {today && !open && (
           <span className="absolute bottom-2.5 rounded-full bg-gold-400 px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-ink">Today</span>

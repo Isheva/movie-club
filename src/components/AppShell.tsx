@@ -50,6 +50,9 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
 
   return (
     <>
+      <div className="stars" aria-hidden />
+      <div className="bokeh b2" aria-hidden />
+      <div className="bokeh" aria-hidden />
       <Snowfall />
       <div className="relative z-10 flex min-h-dvh flex-col">
         <TopBar />

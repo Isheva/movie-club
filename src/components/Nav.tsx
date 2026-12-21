@@ -23,6 +23,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { useStore } from "@/lib/store";
 import { useSearch } from "./SearchOverlay";
+import { Garland } from "./Decor";
 
 export const NAV = [
   { href: "/", label: "Home", icon: Home },
@@ -72,7 +73,7 @@ export function TopBar() {
   const wl = useStore((s) => (s.hydrated ? Object.values(s.library).filter((i) => i.inWatchlist).length : 0));
   return (
     <header
-      className="sticky top-0 z-40 border-b border-cream-100/[0.06] bg-pine-950/75 backdrop-blur-xl"
+      className="sticky top-0 z-40 border-b border-gold-400/10 bg-gradient-to-b from-[#0d241b]/90 to-pine-950/80 backdrop-blur-xl"
       style={{ paddingTop: "var(--safe-top)" }}
     >
       <div className="container-x flex h-16 items-center justify-between gap-4">
@@ -104,6 +105,7 @@ export function TopBar() {
           </Link>
         </div>
       </div>
+      <Garland count={14} className="pointer-events-none absolute inset-x-0 top-full h-7 sm:h-9" />
     </header>
   );
 }

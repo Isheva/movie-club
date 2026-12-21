@@ -16,11 +16,58 @@ html {
 body {
   @apply bg-pine-950 font-sans text-cream-100 antialiased;
   background-image:
-    radial-gradient(1200px 600px at 85% -10%, rgba(138, 35, 55, 0.28), transparent 60%),
-    radial-gradient(900px 500px at -10% 10%, rgba(47, 115, 86, 0.25), transparent 60%),
-    radial-gradient(800px 800px at 50% 120%, rgba(201, 163, 92, 0.08), transparent 60%);
+    radial-gradient(1100px 620px at 88% -8%, rgba(169, 52, 72, 0.42), transparent 62%),
+    radial-gradient(900px 560px at -8% 8%, rgba(47, 115, 86, 0.38), transparent 62%),
+    radial-gradient(1000px 700px at 50% 115%, rgba(226, 192, 122, 0.16), transparent 62%),
+    linear-gradient(180deg, #0b1d16 0%, #0a1a14 45%, #120d10 100%);
   background-attachment: fixed;
   overscroll-behavior-y: none;
+}
+
+/* Warm out-of-focus Christmas lights drifting behind everything */
+.bokeh {
+  position: fixed;
+  inset: -10%;
+  pointer-events: none;
+  z-index: 0;
+  filter: blur(2px);
+  background-image:
+    radial-gradient(circle at 12% 22%, rgba(240, 215, 156, 0.22) 0 26px, transparent 27px),
+    radial-gradient(circle at 78% 14%, rgba(169, 52, 72, 0.24) 0 34px, transparent 35px),
+    radial-gradient(circle at 64% 68%, rgba(240, 215, 156, 0.14) 0 44px, transparent 45px),
+    radial-gradient(circle at 24% 80%, rgba(47, 115, 86, 0.28) 0 38px, transparent 39px),
+    radial-gradient(circle at 90% 52%, rgba(240, 215, 156, 0.18) 0 20px, transparent 21px),
+    radial-gradient(circle at 40% 40%, rgba(169, 52, 72, 0.14) 0 30px, transparent 31px),
+    radial-gradient(circle at 6% 55%, rgba(240, 215, 156, 0.12) 0 18px, transparent 19px),
+    radial-gradient(circle at 52% 8%, rgba(47, 115, 86, 0.2) 0 22px, transparent 23px);
+  animation: drift 26s ease-in-out infinite;
+}
+.bokeh.b2 {
+  filter: blur(6px);
+  opacity: 0.8;
+  transform: scale(1.4);
+  animation-duration: 38s;
+  animation-direction: reverse;
+}
+
+/* Tiny twinkling stars */
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.55;
+  background-image:
+    radial-gradient(1px 1px at 10% 20%, #fff, transparent),
+    radial-gradient(1px 1px at 30% 70%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 55% 30%, #f0d79c, transparent),
+    radial-gradient(1px 1px at 75% 85%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 85% 15%, #fff, transparent),
+    radial-gradient(1px 1px at 20% 90%, #f0d79c, transparent),
+    radial-gradient(1px 1px at 65% 55%, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 42% 12%, #fff, transparent);
+  background-size: 420px 420px;
+  animation: twinkle 5s ease-in-out infinite;
 }
 
 /* Paper grain for a filmic, premium feel */
@@ -41,6 +88,9 @@ body::before {
   .eyebrow {
     @apply text-[11px] font-semibold uppercase tracking-[0.28em] text-gold-400;
   }
+  .script {
+    @apply font-script font-normal normal-case tracking-normal text-gold-300;
+  }
   .h-display {
     @apply font-display font-medium tracking-tight text-cream-50;
   }
@@ -48,10 +98,21 @@ body::before {
     @apply inline-flex min-h-[44px] select-none whitespace-nowrap items-center justify-center gap-2 rounded-full px-5 text-sm font-semibold transition-all duration-200 active:scale-[0.97] disabled:pointer-events-none disabled:opacity-40;
   }
   .btn-gold {
-    @apply btn bg-gradient-to-b from-gold-300 to-gold-500 text-ink shadow-glow hover:brightness-110;
+    @apply btn relative overflow-hidden bg-gradient-to-b from-[#fbe9bd] via-gold-400 to-gold-600 text-ink shadow-[0_8px_30px_-8px_rgba(226,192,122,.7),inset_0_1px_0_rgba(255,255,255,.6)] hover:brightness-110;
+  }
+  .btn-gold::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.55) 50%, transparent 70%);
+    transform: translateX(-120%);
+    transition: transform 0.7s ease;
+  }
+  .btn-gold:hover::after {
+    transform: translateX(120%);
   }
   .btn-berry {
-    @apply btn bg-berry-600 text-cream-50 hover:bg-berry-500;
+    @apply btn bg-gradient-to-b from-berry-500 to-berry-700 text-cream-50 shadow-[0_8px_30px_-10px_rgba(169,52,72,.8),inset_0_1px_0_rgba(255,255,255,.25)] hover:brightness-110;
   }
   .btn-ghost {
     @apply btn border border-cream-100/15 bg-cream-50/5 text-cream-100 backdrop-blur hover:border-gold-400/50 hover:bg-cream-50/10;
@@ -66,7 +127,17 @@ body::before {
     @apply border-gold-400/70 bg-gold-400/15 text-gold-300;
   }
   .panel {
-    @apply rounded-3xl border border-cream-100/10 bg-gradient-to-b from-pine-900/80 to-pine-950/80 shadow-card backdrop-blur;
+    @apply rounded-3xl border border-gold-400/15 bg-gradient-to-b from-pine-800/70 via-pine-900/75 to-[#10140f]/85 shadow-card backdrop-blur-md;
+    box-shadow:
+      0 24px 48px -24px rgba(0, 0, 0, 0.7),
+      inset 0 1px 0 rgba(240, 215, 156, 0.12),
+      inset 0 0 40px rgba(226, 192, 122, 0.04);
+  }
+  .panel-berry {
+    @apply rounded-3xl border border-gold-400/25 bg-gradient-to-br from-berry-700/90 via-berry-800/90 to-berry-900/95 shadow-card;
+    box-shadow:
+      0 30px 60px -30px rgba(61, 13, 22, 0.9),
+      inset 0 1px 0 rgba(240, 215, 156, 0.2);
   }
   .input {
     @apply w-full rounded-2xl border border-cream-100/15 bg-ink/40 px-4 py-3 text-[16px] text-cream-50 placeholder:text-cream-300/50 focus:border-gold-400/70 focus:outline-none focus:ring-2 focus:ring-gold-400/20;
@@ -83,7 +154,10 @@ body::before {
     background-image: linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.1) 50%, rgba(255, 255, 255, 0.04) 100%);
   }
   .gold-text {
-    @apply bg-gradient-to-b from-gold-300 via-gold-400 to-gold-600 bg-clip-text text-transparent;
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(100deg, #a88340 0%, #f6e3b0 18%, #e2c07a 32%, #fff4d6 46%, #c9a35c 60%, #f0d79c 78%, #a88340 100%);
+    background-size: 200% 100%;
+    animation: foil 7s linear infinite;
   }
 }
 
@@ -113,6 +187,10 @@ body::before {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .bokeh,
+  .stars,
+  .gold-text,
+  .animate-swing,
   .snowflake,
   .animate-twinkle {
     animation: none !important;
@@ -131,4 +209,53 @@ body::before {
   transform-origin: left center;
   transform-style: preserve-3d;
   backface-visibility: hidden;
+}
+
+/* Poster card: gold frame + light sweep on hover */
+.poster-frame {
+  position: relative;
+  isolation: isolate;
+}
+.poster-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 35%, rgba(255, 244, 214, 0.35) 50%, transparent 65%);
+  background-size: 250% 100%;
+  background-position: 150% 0;
+  transition: background-position 0.9s ease;
+  z-index: 2;
+}
+.group:hover .poster-frame::after {
+  background-position: -50% 0;
+}
+
+/* Festive divider: gold line with a star */
+.flourish {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #e2c07a;
+}
+.flourish::before,
+.flourish::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, rgba(226, 192, 122, 0.55), transparent);
+}
+
+@keyframes drift {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(30px, -24px, 0); }
+}
+@keyframes foil {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 0.75; }
 }
