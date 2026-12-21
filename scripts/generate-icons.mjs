@@ -11,64 +11,72 @@ const pub = (...p) => path.join(ROOT, "public", ...p);
 fs.mkdirSync(pub("icons"), { recursive: true });
 fs.mkdirSync(pub("splash"), { recursive: true });
 
-// The emblem: a golden tree drawn as a film strip with a star on top, in a 512 box.
+// Christmas-card artwork: a pine-green tree drawn as a film strip, red star and baubles,
+// printed on cream card stock. Matches the site's paper / red / pine palette.
+const INK = "#231710";
+const RED = "#b8283a";
+const PINE = "#2c6b4f";
+const PAPER = "#faf4e8";
+
 const emblem = (scale = 1, cx = 256, cy = 256) => `
 <g transform="translate(${cx} ${cy}) scale(${scale}) translate(-256 -256)">
-  <defs>
-    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f6e3b0"/><stop offset=".55" stop-color="#e2c07a"/><stop offset="1" stop-color="#a88340"/>
-    </linearGradient>
-  </defs>
-  <path d="M256 72l17 42 45 3-35 28 12 44-39-24-39 24 12-44-35-28 45-3z" fill="url(#gold)"/>
-  <g fill="url(#gold)">
+  <path d="M256 66l17 42 45 3-35 28 12 44-39-24-39 24 12-44-35-28 45-3z" fill="${RED}"/>
+  <g fill="${PINE}">
     <path d="M256 168 L330 262 H182 Z"/>
     <path d="M256 222 L362 352 H150 Z"/>
     <path d="M256 288 L396 448 H116 Z"/>
   </g>
-  <g fill="#3d0d16" opacity=".9">
+  <g fill="${PAPER}">
     ${[0, 1, 2, 3, 4, 5, 6].map((i) => `<rect x="${148 + i * 32}" y="418" width="16" height="14" rx="3"/>`).join("")}
     ${[0, 1, 2, 3, 4].map((i) => `<rect x="${180 + i * 32}" y="324" width="16" height="13" rx="3"/>`).join("")}
     ${[0, 1, 2].map((i) => `<rect x="${212 + i * 32}" y="238" width="16" height="12" rx="3"/>`).join("")}
   </g>
-  <circle cx="214" cy="300" r="9" fill="#a93448"/><circle cx="300" cy="384" r="9" fill="#a93448"/><circle cx="292" cy="214" r="7" fill="#a93448"/>
-  <rect x="236" y="448" width="40" height="30" rx="4" fill="#8a6a35"/>
+  <circle cx="214" cy="300" r="11" fill="${RED}"/><circle cx="304" cy="388" r="11" fill="${RED}"/><circle cx="292" cy="212" r="8" fill="${RED}"/>
+  <circle cx="184" cy="392" r="8" fill="#e0b25a"/><circle cx="318" cy="292" r="8" fill="#e0b25a"/>
+  <rect x="236" y="448" width="40" height="30" rx="4" fill="#7a4e2c"/>
 </g>`;
 
-const bg = (w, h, rx = 0) => `
+// Cream card stock with a faint printed dot pattern.
+const paper = (w, h, rx = 0, dots = 18, dotScale = 1) => `
+  <rect width="${w}" height="${h}" rx="${rx}" fill="${PAPER}"/>
+  ${[...Array(dots)].map((_, i) => `<circle cx="${(i * 97) % w}" cy="${(i * 53 + 31) % h}" r="${(i % 3 ? 2.4 : 3.4) * dotScale}" fill="${i % 2 ? RED : PINE}" opacity=".14"/>`).join("")}`;
+
+// Airmail stripes, clipped to a frame of the given thickness.
+const airmail = (w, h, t, rx = 0, id = "am") => `
   <defs>
-    <radialGradient id="bg" cx="50%" cy="30%" r="80%">
-      <stop offset="0" stop-color="#8a2337"/><stop offset=".55" stop-color="#561321"/><stop offset="1" stop-color="#2a0910"/>
-    </radialGradient>
+    <pattern id="${id}" width="${t * 4.4}" height="${t * 4.4}" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="${t * 4.4}" height="${t * 4.4}" fill="${PAPER}"/>
+      <rect width="${t * 1.4}" height="${t * 4.4}" fill="${RED}"/>
+      <rect x="${t * 2.2}" width="${t * 1.4}" height="${t * 4.4}" fill="${PINE}"/>
+    </pattern>
+    <mask id="${id}m"><rect width="${w}" height="${h}" rx="${rx}" fill="#fff"/><rect x="${t}" y="${t}" width="${w - 2 * t}" height="${h - 2 * t}" rx="${Math.max(0, rx - t)}" fill="#000"/></mask>
   </defs>
-  <rect width="${w}" height="${h}" rx="${rx}" fill="url(#bg)"/>`;
+  <rect width="${w}" height="${h}" rx="${rx}" fill="url(#${id})" mask="url(#${id}m)"/>`;
 
 const iconSvg = (size, { maskable = false, rounded = false } = {}) => `
 <svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 512 512">
-  ${bg(512, 512, rounded ? 112 : 0)}
-  ${[...Array(18)].map((_, i) => `<circle cx="${(i * 97) % 512}" cy="${(i * 53 + 31) % 512}" r="${i % 3 ? 2.2 : 3.4}" fill="#fdfaf3" opacity=".35"/>`).join("")}
-  ${emblem(maskable ? 0.72 : 0.88, 256, 262)}
+  ${paper(512, 512, rounded ? 112 : 0)}
+  ${maskable ? "" : airmail(512, 512, size < 64 ? 40 : 26, rounded ? 112 : 0)}
+  ${maskable ? "" : `<rect x="44" y="44" width="424" height="424" rx="${rounded ? 76 : 10}" fill="none" stroke="${INK}" stroke-opacity=".18" stroke-width="3"/>`}
+  ${emblem(maskable ? 0.7 : size < 64 ? 0.9 : 0.78, 256, 262)}
 </svg>`;
 
 const splashSvg = (w, h) => {
   const s = Math.min(w, h);
-  const iconSize = s * 0.34;
+  const iconSize = s * 0.36;
+  const t = s * 0.028;
+  const cy = h * 0.42;
   return `
 <svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
-  <defs>
-    <radialGradient id="sbg" cx="50%" cy="38%" r="75%">
-      <stop offset="0" stop-color="#1a4232"/><stop offset=".6" stop-color="#0e241b"/><stop offset="1" stop-color="#08140f"/>
-    </radialGradient>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e2c07a" stop-opacity=".28"/><stop offset="1" stop-color="#e2c07a" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="${w}" height="${h}" fill="url(#sbg)"/>
-  ${[...Array(60)].map((_, i) => `<circle cx="${(i * 173) % w}" cy="${(i * 311 + 47) % h}" r="${(i % 4) + 1.5}" fill="#fdfaf3" opacity="${0.15 + (i % 5) * 0.08}"/>`).join("")}
-  <circle cx="${w / 2}" cy="${h * 0.42}" r="${iconSize * 1.1}" fill="url(#glow)"/>
-  <svg x="${w / 2 - iconSize / 2}" y="${h * 0.42 - iconSize / 2}" width="${iconSize}" height="${iconSize}" viewBox="0 0 512 512">
-    ${bg(512, 512, 112)}
-    ${emblem(0.86, 256, 262)}
+  ${paper(w, h, 0, 90, s / 500)}
+  ${airmail(w, h, t, 0, "sam")}
+  <rect x="${t * 2}" y="${t * 2}" width="${w - t * 4}" height="${h - t * 4}" fill="none" stroke="${INK}" stroke-opacity=".15" stroke-width="${s * 0.003}"/>
+  <svg x="${w / 2 - iconSize / 2}" y="${cy - iconSize / 2}" width="${iconSize}" height="${iconSize}" viewBox="0 0 512 512">
+    ${emblem(1, 256, 262)}
   </svg>
-  <text x="${w / 2}" y="${h * 0.42 + iconSize * 0.95}" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="${s * 0.075}" fill="#fdfaf3">Christmas Movie Club</text>
-  <text x="${w / 2}" y="${h * 0.42 + iconSize * 0.95 + s * 0.065}" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="${s * 0.028}" letter-spacing="${s * 0.008}" fill="#e2c07a">YOUR CHRISTMAS MOVIE DESTINATION</text>
+  <text x="${w / 2}" y="${cy + iconSize * 0.78}" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="${s * 0.055}" fill="${RED}">Merry movie season</text>
+  <text x="${w / 2}" y="${cy + iconSize * 0.78 + s * 0.095}" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="${s * 0.08}" fill="${INK}">Christmas Movie Club</text>
+  <text x="${w / 2}" y="${cy + iconSize * 0.78 + s * 0.155}" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="${s * 0.026}" letter-spacing="${s * 0.008}" fill="${PINE}">EST. EVERY DECEMBER</text>
 </svg>`;
 };
 

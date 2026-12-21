@@ -51,11 +51,15 @@ const isActive = (path: string, href: string) => (href === "/" ? path === "/" : 
 export function Logo({ small }: { small?: boolean }) {
   return (
     <Link href="/" className="group flex items-center gap-2.5" aria-label="Christmas Movie Club — home">
-      <span className="relative grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-berry-600 to-berry-800 shadow-glow ring-1 ring-gold-400/40">
-        <svg viewBox="0 0 32 32" className="h-6 w-6" aria-hidden>
-          <path d="M16 3l1.6 3.9 4.1.2-3.2 2.6 1.1 4-3.6-2.3-3.6 2.3 1.1-4-3.2-2.6 4.1-.2z" fill="#f0d79c" />
-          <path d="M16 12l7 9h-4l5 7H8l5-7H9z" fill="#2f7356" stroke="#f0d79c" strokeWidth=".8" />
-        </svg>
+      <span className="relative grid h-10 w-10 place-items-center rounded-[10px] p-[3px] shadow-sm transition group-hover:-rotate-3" style={{ background: "repeating-linear-gradient(-45deg,#b8283a 0 4px,#fffcf5 4px 7px,#2c6b4f 7px 11px,#fffcf5 11px 14px)" }}>
+        <span className="grid h-full w-full place-items-center rounded-[7px] bg-paper-50">
+          <svg viewBox="0 0 32 32" className="h-6 w-6" aria-hidden>
+            <path d="M16 2.5l1.6 3.9 4.1.2-3.2 2.6 1.1 4-3.6-2.3-3.6 2.3 1.1-4-3.2-2.6 4.1-.2z" fill="#b8283a" />
+            <path d="M16 11l7 9h-4l5 7H8l5-7H9z" fill="#2c6b4f" />
+            <circle cx="13.5" cy="21" r="1.2" fill="#b8283a" />
+            <circle cx="18.5" cy="24.5" r="1.2" fill="#b8283a" />
+          </svg>
+        </span>
       </span>
       {!small && (
         <span className="leading-none">
