@@ -14,12 +14,12 @@ html {
 }
 
 body {
-  @apply bg-pine-950 font-sans text-cream-100 antialiased;
+  @apply bg-berry-800 font-sans text-cream-100 antialiased;
   background-image:
-    radial-gradient(1100px 620px at 88% -8%, rgba(169, 52, 72, 0.42), transparent 62%),
-    radial-gradient(900px 560px at -8% 8%, rgba(47, 115, 86, 0.38), transparent 62%),
-    radial-gradient(1000px 700px at 50% 115%, rgba(226, 192, 122, 0.16), transparent 62%),
-    linear-gradient(180deg, #0b1d16 0%, #0a1a14 45%, #120d10 100%);
+    radial-gradient(900px 520px at 50% -6%, rgba(255, 214, 140, 0.35), transparent 65%),
+    radial-gradient(900px 600px at 100% 30%, rgba(214, 57, 74, 0.55), transparent 65%),
+    radial-gradient(800px 600px at 0% 60%, rgba(214, 57, 74, 0.45), transparent 65%),
+    linear-gradient(180deg, #b3243a 0%, #9c1d31 40%, #7c1627 100%);
   background-attachment: fixed;
   overscroll-behavior-y: none;
 }
@@ -32,14 +32,14 @@ body {
   z-index: 0;
   filter: blur(2px);
   background-image:
-    radial-gradient(circle at 12% 22%, rgba(240, 215, 156, 0.22) 0 26px, transparent 27px),
-    radial-gradient(circle at 78% 14%, rgba(169, 52, 72, 0.24) 0 34px, transparent 35px),
+    radial-gradient(circle at 12% 22%, rgba(255, 244, 214, 0.35) 0 26px, transparent 27px),
+    radial-gradient(circle at 78% 14%, rgba(255, 230, 170, 0.28) 0 34px, transparent 35px),
     radial-gradient(circle at 64% 68%, rgba(240, 215, 156, 0.14) 0 44px, transparent 45px),
-    radial-gradient(circle at 24% 80%, rgba(47, 115, 86, 0.28) 0 38px, transparent 39px),
+    radial-gradient(circle at 24% 80%, rgba(255, 255, 255, 0.18) 0 38px, transparent 39px),
     radial-gradient(circle at 90% 52%, rgba(240, 215, 156, 0.18) 0 20px, transparent 21px),
-    radial-gradient(circle at 40% 40%, rgba(169, 52, 72, 0.14) 0 30px, transparent 31px),
+    radial-gradient(circle at 40% 40%, rgba(255, 214, 140, 0.22) 0 30px, transparent 31px),
     radial-gradient(circle at 6% 55%, rgba(240, 215, 156, 0.12) 0 18px, transparent 19px),
-    radial-gradient(circle at 52% 8%, rgba(47, 115, 86, 0.2) 0 22px, transparent 23px);
+    radial-gradient(circle at 52% 8%, rgba(255, 255, 255, 0.2) 0 22px, transparent 23px);
   animation: drift 26s ease-in-out infinite;
 }
 .bokeh.b2 {
@@ -115,26 +115,26 @@ body::before {
     @apply btn bg-gradient-to-b from-berry-500 to-berry-700 text-cream-50 shadow-[0_8px_30px_-10px_rgba(169,52,72,.8),inset_0_1px_0_rgba(255,255,255,.25)] hover:brightness-110;
   }
   .btn-ghost {
-    @apply btn border border-cream-100/15 bg-cream-50/5 text-cream-100 backdrop-blur hover:border-gold-400/50 hover:bg-cream-50/10;
+    @apply btn border border-cream-50/35 bg-cream-50/15 text-cream-50 backdrop-blur hover:border-gold-300 hover:bg-cream-50/25;
   }
   .btn-icon {
-    @apply inline-flex h-11 w-11 items-center justify-center rounded-full border border-cream-100/15 bg-ink/50 text-cream-100 backdrop-blur transition hover:border-gold-400/60 hover:text-gold-300 active:scale-95;
+    @apply inline-flex h-11 w-11 items-center justify-center rounded-full border border-cream-50/30 bg-cream-50/15 text-cream-50 backdrop-blur transition hover:border-gold-400/60 hover:text-gold-300 active:scale-95;
   }
   .chip {
-    @apply inline-flex min-h-[36px] items-center gap-1.5 whitespace-nowrap rounded-full border border-cream-100/12 bg-cream-50/[0.04] px-3.5 text-[13px] text-cream-200 transition hover:border-gold-400/40 hover:text-cream-50;
+    @apply inline-flex min-h-[36px] items-center gap-1.5 whitespace-nowrap rounded-full border border-cream-50/30 bg-cream-50/15 px-3.5 text-[13px] font-medium text-cream-50 shadow-sm backdrop-blur transition hover:border-gold-300 hover:bg-cream-50/25;
   }
   .chip-on {
     @apply border-gold-400/70 bg-gold-400/15 text-gold-300;
   }
   .panel {
-    @apply rounded-3xl border border-gold-400/15 bg-gradient-to-b from-pine-800/70 via-pine-900/75 to-[#10140f]/85 shadow-card backdrop-blur-md;
+    @apply rounded-3xl border border-gold-300/40 bg-gradient-to-b from-pine-600/95 via-pine-700/95 to-pine-800/95 shadow-card backdrop-blur-md;
     box-shadow:
       0 24px 48px -24px rgba(0, 0, 0, 0.7),
       inset 0 1px 0 rgba(240, 215, 156, 0.12),
       inset 0 0 40px rgba(226, 192, 122, 0.04);
   }
   .panel-berry {
-    @apply rounded-3xl border border-gold-400/25 bg-gradient-to-br from-berry-700/90 via-berry-800/90 to-berry-900/95 shadow-card;
+    @apply rounded-3xl border border-gold-300/50 bg-gradient-to-br from-pine-500 via-pine-700 to-pine-800 shadow-card;
     box-shadow:
       0 30px 60px -30px rgba(61, 13, 22, 0.9),
       inset 0 1px 0 rgba(240, 215, 156, 0.2);
@@ -171,7 +171,8 @@ body::before {
 .snowflake {
   position: absolute;
   top: 0;
-  color: rgba(253, 250, 243, 0.85);
+  color: #ffffff;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.8);
   animation-name: fall;
   animation-timing-function: linear;
   animation-iteration-count: infinite;

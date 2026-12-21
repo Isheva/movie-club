@@ -73,7 +73,7 @@ export function TopBar() {
   const wl = useStore((s) => (s.hydrated ? Object.values(s.library).filter((i) => i.inWatchlist).length : 0));
   return (
     <header
-      className="sticky top-0 z-40 border-b border-gold-400/10 bg-gradient-to-b from-[#0d241b]/90 to-pine-950/80 backdrop-blur-xl"
+      className="sticky top-0 z-40 border-b border-gold-400/10 bg-gradient-to-b from-pine-800/95 to-pine-900/90 shadow-[0_8px_30px_-10px_rgba(0,0,0,.4)] backdrop-blur-xl"
       style={{ paddingTop: "var(--safe-top)" }}
     >
       <div className="container-x flex h-16 items-center justify-between gap-4">

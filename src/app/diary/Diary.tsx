@@ -138,7 +138,7 @@ function Timeline({ entries, onEdit }: { entries: DiaryEntry[]; onEdit: (e: Diar
     <ol className="relative ml-3 border-l border-gold-400/30 pl-6 sm:ml-6 sm:pl-10">
       {groups.map(([date, list]) => (
         <li key={date} className="relative mb-10">
-          <span className="absolute -left-[33px] top-1 grid h-5 w-5 place-items-center rounded-full bg-gold-400 ring-4 ring-pine-950 sm:-left-[49px]" />
+          <span className="absolute -left-[33px] top-1 grid h-5 w-5 place-items-center rounded-full bg-gold-400 ring-4 ring-berry-700 sm:-left-[49px]" />
           <div className="eyebrow mb-3">{new Date(`${date}T12:00:00`).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</div>
           <div className="space-y-3">
             {list.map((e) => {

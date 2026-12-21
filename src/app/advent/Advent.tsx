@@ -78,7 +78,7 @@ function Door({
       id={`door-${day}`}
       animate={controls}
       onClick={click}
-      className={`door-scene group relative scroll-mt-40 overflow-hidden rounded-2xl text-left ${tall ? "row-span-2" : ""} ${today ? "ring-2 ring-gold-400 ring-offset-2 ring-offset-pine-950" : ""}`}
+      className={`door-scene group relative scroll-mt-40 overflow-hidden rounded-2xl text-left ${tall ? "row-span-2" : ""} ${today ? "ring-2 ring-gold-400 ring-offset-2 ring-offset-berry-700" : ""}`}
       aria-label={`Door ${day}${locked ? ", locked" : open ? `, ${movie.title}` : ", ready to open"}`}
     >
       {/* What's behind the door */}

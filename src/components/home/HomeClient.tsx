@@ -164,7 +164,7 @@ export function AdventTeaser() {
                 }`}
                 aria-label={`Door ${d}${locked ? " (locked)" : open ? " (opened)" : ""}`}
               >
-                {open && <Poster movie={picks[d - 1]} compact className="absolute inset-0 !aspect-auto opacity-80" />}
+                {open && <Poster movie={picks[d - 1]} compact className="!absolute inset-0 !aspect-auto h-full w-full opacity-90" />}
                 {!open && (
                   <>
                     <span className="pointer-events-none absolute inset-y-0 left-1/2 w-[14%] -translate-x-1/2 bg-gradient-to-b from-gold-200/80 to-gold-500/70" />

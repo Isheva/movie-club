@@ -258,10 +258,10 @@ export function Bow({ className = "", color = "#e2c07a" }: { className?: string;
 export function SnowHills({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 1440 120" preserveAspectRatio="none" className={`w-full ${className}`} aria-hidden>
-      <path d="M0 70 C240 20 420 100 720 60 C1000 24 1200 90 1440 50 V120 H0Z" fill="#ecdfc4" opacity=".06" />
-      <path d="M0 92 C200 60 480 120 760 86 C1040 54 1240 110 1440 80 V120 H0Z" fill="#ecdfc4" opacity=".09" />
+      <path d="M0 70 C240 20 420 100 720 60 C1000 24 1200 90 1440 50 V120 H0Z" fill="#ffffff" opacity=".35" />
+      <path d="M0 92 C200 60 480 120 760 86 C1040 54 1240 110 1440 80 V120 H0Z" fill="#ffffff" opacity=".85" />
       {[120, 300, 980, 1180, 1320].map((x, i) => (
-        <path key={x} d={`M${x} ${86 - (i % 2) * 8} l14 -34 l14 34z`} fill="#2f7356" opacity=".35" />
+        <path key={x} d={`M${x} ${86 - (i % 2) * 8} l14 -34 l14 34z`} fill="#1e6e4e" opacity=".95" />
       ))}
     </svg>
   );

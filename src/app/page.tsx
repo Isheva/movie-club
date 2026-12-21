@@ -54,8 +54,8 @@ function PosterWall() {
           </div>
         ))}
       </div>
-      <div className="absolute inset-0 bg-[radial-gradient(80%_70%_at_30%_40%,rgba(10,26,20,.7),rgba(10,26,20,.93))]" />
-      <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-pine-950 to-transparent" />
+      <div className="absolute inset-0 bg-[radial-gradient(80%_70%_at_30%_40%,rgba(124,22,39,.72),rgba(124,22,39,.9))]" />
+      <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#a8213a] to-transparent" />
     </div>
   );
 }

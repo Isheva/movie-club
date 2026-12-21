@@ -48,7 +48,7 @@ export default async function MoviePage({ params }: { params: Promise<{ id: stri
               <Poster movie={movie} className="!aspect-auto h-full" />
             </div>
           )}
-          <div className="absolute inset-0 bg-gradient-to-b from-pine-950/40 via-pine-950/80 to-pine-950" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#b3243a]/40 via-[#a8213a]/85 to-[#a8213a]" />
         </div>
 
         <div className="container-x relative pt-6">
