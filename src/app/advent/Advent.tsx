@@ -85,7 +85,7 @@ function Door({
       <div className="absolute inset-0 bg-ink">
         <Poster movie={movie} compact className="!aspect-auto h-full w-full" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-transparent to-transparent" />
-        <div className="absolute inset-x-2 bottom-2 line-clamp-2 font-display text-[13px] leading-tight text-cream-50 sm:text-sm">{movie.title}</div>
+        <div className="absolute inset-x-2 bottom-2 line-clamp-2 font-display text-[13px] leading-tight text-paper-50 sm:text-sm">{movie.title}</div>
       </div>
       {/* The door leaf */}
       <motion.div
@@ -220,7 +220,6 @@ export default function Advent() {
         {shown && (
           <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} className="grid gap-6 sm:grid-cols-[220px_1fr]">
             <div className="relative mx-auto w-48 sm:w-full">
-              <div className="absolute -inset-4 rounded-[28px] bg-gold-400/20 blur-2xl" />
               <Poster movie={shown.movie} className="relative rounded-2xl ring-1 ring-gold-400/40" />
             </div>
             <div>

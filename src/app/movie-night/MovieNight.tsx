@@ -93,7 +93,7 @@ export default function MovieNight() {
         </div>
 
         <div className="mt-5 flex flex-wrap items-center gap-3">
-          <div className="flex items-center gap-1 rounded-full border border-cream-100/15 bg-ink/30 p-1">
+          <div className="flex items-center gap-1 rounded-full border border-cream-100/15 bg-cream-50/[0.06] p-1">
             <span className="px-3 text-xs uppercase tracking-wider text-cream-300/70">Films</span>
             {[2, 3, 4, 5].map((n) => (
               <button
@@ -124,9 +124,8 @@ export default function MovieNight() {
         </div>
 
         {/* The invitation */}
-        <section className="relative mt-8 overflow-hidden rounded-[32px] border border-gold-400/25 bg-gradient-to-br from-berry-800 via-berry-900 to-pine-950 p-5 shadow-card sm:p-10">
+        <section className="relative mt-8 overflow-hidden panel-berry p-5 sm:p-10">
           <StringLights className="absolute inset-x-0 top-0 h-8 opacity-90" count={22} />
-          <div className="pointer-events-none absolute -bottom-20 -right-20 h-80 w-80 rounded-full bg-gold-400/10 blur-3xl" />
           <div className="relative mt-6 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <div className="eyebrow mb-2">You&apos;re invited to</div>
@@ -135,7 +134,7 @@ export default function MovieNight() {
               </h2>
               <p className="mt-2 max-w-lg font-display text-lg italic text-cream-200/80">{theme.invite}</p>
             </div>
-            <div className="shrink-0 rounded-3xl border border-gold-400/30 bg-ink/40 px-6 py-4 text-center backdrop-blur">
+            <div className="shrink-0 rounded-3xl border border-gold-400/30 bg-cream-50/[0.06] px-6 py-4 text-center">
               <div className="text-xs uppercase tracking-[0.2em] text-gold-300">Your movie night</div>
               <div className="font-display text-4xl text-cream-50">{formatRuntime(total)}</div>
               <div className="text-xs text-cream-300/70">
@@ -153,7 +152,7 @@ export default function MovieNight() {
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0, transition: { delay: i * 0.08 } }}
                   exit={{ opacity: 0, x: 20 }}
-                  className="grid grid-cols-[72px_1fr] gap-4 rounded-3xl border border-cream-100/10 bg-ink/35 p-3 backdrop-blur sm:grid-cols-[40px_96px_1fr_auto] sm:items-center sm:p-4"
+                  className="grid grid-cols-[72px_1fr] gap-4 rounded-3xl border border-cream-100/10 bg-cream-50/[0.06] p-3 sm:grid-cols-[40px_96px_1fr_auto] sm:items-center sm:p-4"
                 >
                   <div className="hidden text-center font-display text-3xl text-gold-400 sm:block">{i + 1}</div>
                   <Link href={`/movie/${m.id}/`}>

@@ -22,11 +22,11 @@ export function HeroSearch() {
     <div className="mt-7 flex max-w-xl flex-col gap-3 sm:flex-row">
       <button
         onClick={() => setOpen(true)}
-        className="flex h-14 w-full shrink-0 items-center gap-3 rounded-full border sm:flex-1 border-cream-100/15 bg-ink/40 px-5 text-left text-cream-300/70 backdrop-blur transition hover:border-gold-400/50"
+        className="flex h-14 w-full shrink-0 items-center gap-3 rounded-full border-[1.5px] border-cream-50 bg-paper-50 px-5 text-left text-cream-300 shadow-stamp transition hover:-translate-y-px sm:flex-1"
       >
-        <Search size={19} className="text-gold-400" />
+        <Search size={19} className="text-berry-600" />
         <span className="flex-1">Title, actor or director…</span>
-        <kbd className="hidden rounded-md border border-cream-100/15 px-1.5 text-[11px] sm:inline">/</kbd>
+        <kbd className="hidden rounded-md border border-cream-50/30 px-1.5 text-[11px] sm:inline">/</kbd>
       </button>
       <Link href="/movies/" className="btn-ghost h-14 !px-6">
         Browse &amp; filter
@@ -48,8 +48,7 @@ export function Featured() {
   };
   return (
     <div className="relative pt-6">
-      <div className="absolute -inset-6 rounded-[40px] bg-gradient-to-br from-berry-500/40 via-transparent to-gold-400/30 blur-3xl" />
-      <Bow className="pointer-events-none absolute -top-1 left-1/2 z-20 w-28 -translate-x-1/2 drop-shadow-[0_6px_10px_rgba(0,0,0,.5)] sm:w-32" />
+      <Bow className="pointer-events-none absolute -top-1 left-1/2 z-20 w-28 -translate-x-1/2 drop-shadow-[0_3px_3px_rgba(90,45,20,.35)] sm:w-32" />
       <AnimatePresence mode="wait">
         <motion.div
           key={movie.id}
@@ -59,15 +58,22 @@ export function Featured() {
           transition={{ duration: 0.35 }}
           className="panel-berry relative grid grid-cols-[120px_1fr] gap-5 overflow-hidden p-4 pt-9 sm:grid-cols-[170px_1fr] sm:p-6 sm:pt-10"
         >
-          <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-gold-400/20 blur-3xl" />
+          <div className="pointer-events-none absolute bottom-3 right-3 hidden rotate-12 opacity-80 lg:block" aria-hidden>
+            <div className="grid h-[74px] w-[74px] place-items-center rounded-full border-2 border-double border-berry-600/50 text-center font-display text-[9px] font-bold uppercase leading-tight tracking-wider text-berry-600/60">
+              Christmas
+              <br />
+              Movie Club
+              <br />★ {movie.year} ★
+            </div>
+          </div>
           <Link href={`/movie/${movie.id}/`} className="block">
-            <Poster movie={movie} priority className="relative rotate-[-2deg] rounded-2xl shadow-[0_20px_40px_-12px_rgba(0,0,0,.8)] ring-2 ring-gold-300/60 transition hover:rotate-0" />
+            <Poster movie={movie} priority className="relative rotate-[-2.5deg] rounded-[2px] border-[6px] border-white shadow-[0_14px_22px_-12px_rgba(90,45,20,.6)] transition hover:rotate-0" />
           </Link>
           <div className="flex min-w-0 flex-col">
-            <div className="relative eyebrow flex items-center gap-2 text-gold-200">
+            <div className="relative eyebrow flex items-center gap-2">
               <Sparkles size={12} /> Featured Christmas Movie
             </div>
-            <h2 className="mt-2 font-display text-2xl leading-tight text-cream-50 sm:text-[30px]">{movie.title}</h2>
+            <h2 className="mt-2 font-display text-2xl font-semibold leading-tight text-cream-50 sm:text-[30px]">{movie.title}</h2>
             <div className="mt-1 text-[13px] text-cream-300/70">
               {[movie.year, formatRuntime(movie.runtime), movie.genres.slice(0, 2).join(", ")].filter(Boolean).join(" · ")}
             </div>
@@ -114,8 +120,6 @@ export function AdventTeaser() {
   return (
     <section className="panel relative overflow-hidden p-5 pt-10 sm:p-8 sm:pt-12">
       <Garland count={18} className="pointer-events-none absolute inset-x-0 top-0 h-7" />
-      <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-berry-600/30 blur-3xl" />
-      <div className="pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-gold-400/10 blur-3xl" />
       <div className="relative grid grid-cols-1 gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center [&>*]:min-w-0">
         <div>
           <div className="eyebrow mb-2 flex items-center gap-2">
@@ -155,9 +159,9 @@ export function AdventTeaser() {
                 href={`/advent/#door-${d}`}
                 className={`relative grid aspect-square place-items-center overflow-hidden rounded-lg text-sm font-display shadow-md transition hover:-translate-y-0.5 sm:rounded-xl sm:text-xl ${
                   today
-                    ? "bg-gradient-to-br from-berry-500 to-berry-800 text-cream-50 shadow-[0_0_24px_rgba(226,192,122,.6)] ring-2 ring-gold-300"
+                    ? "bg-gradient-to-br from-berry-500 to-berry-800 text-cream-50 ring-[3px] ring-berry-600 ring-offset-2 ring-offset-paper-50"
                     : open
-                      ? "ring-1 ring-gold-400/40"
+                      ? "border-[3px] border-white shadow"
                       : locked
                         ? `${GIFT[d % GIFT.length]} text-cream-50/60 saturate-[.4] brightness-[.6]`
                         : `${GIFT[d % GIFT.length]} text-cream-50`
@@ -171,7 +175,7 @@ export function AdventTeaser() {
                     <span className="pointer-events-none absolute inset-x-0 top-1/2 h-[14%] -translate-y-1/2 bg-gradient-to-r from-gold-200/80 to-gold-500/70" />
                   </>
                 )}
-                <span className="relative grid h-[52%] w-[52%] place-items-center rounded-full bg-ink/45 drop-shadow">
+                <span className="relative grid h-[52%] w-[52%] place-items-center rounded-full bg-paper-50 font-semibold text-cream-50 shadow ring-1 ring-cream-50/20">
                   {locked ? <Lock size={11} /> : d}
                 </span>
               </Link>
@@ -188,37 +192,38 @@ export function MovieOfTheDay() {
   useEffect(() => setMovie(movieOfTheDay()), []);
   if (!movie) return <div className="skeleton h-72 rounded-3xl" />;
   return (
-    <section className="relative overflow-hidden rounded-3xl border-2 border-gold-400/30 shadow-[0_30px_60px_-30px_rgba(0,0,0,.9)]">
-      <div className="pointer-events-none absolute inset-2 z-10 rounded-[20px] border border-gold-400/20" />
-      <div className="absolute inset-0">
-        {movie.backdrop ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={movie.backdrop} alt="" className="h-full w-full object-cover opacity-40" loading="lazy" />
-        ) : (
-          <div className="h-full w-full bg-gradient-to-br from-berry-700 via-berry-900 to-pine-950" />
-        )}
-        <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-ink/30" />
-      </div>
-      <div className="relative grid gap-6 p-6 sm:grid-cols-[180px_1fr] sm:p-10">
-        <Poster movie={movie} className="hidden rotate-[2deg] rounded-2xl shadow-card ring-2 ring-gold-300/50 sm:block" />
+    <section className="relative grid overflow-hidden rounded-[18px] bg-paper-50 shadow-card ring-1 ring-cream-50/15 sm:grid-cols-[1fr_150px]">
+      {/* ticket notches */}
+      <span className="absolute -left-4 top-1/2 h-8 w-8 -translate-y-1/2 rounded-full bg-paper-100 ring-1 ring-cream-50/15" aria-hidden />
+      <span className="absolute -right-4 top-1/2 hidden h-8 w-8 -translate-y-1/2 rounded-full bg-paper-100 ring-1 ring-cream-50/15 sm:block" aria-hidden />
+      <div className="relative grid gap-6 p-6 sm:grid-cols-[170px_1fr] sm:p-9">
+        <Poster movie={movie} className="hidden -rotate-2 rounded-[2px] border-[6px] border-white shadow-card sm:block" />
         <div className="flex flex-col justify-center">
-          <div className="script text-[28px] leading-none">Tonight&apos;s pick</div>
-          <div className="eyebrow mb-2 mt-1 flex items-center gap-2"><Star className="h-3 w-3" /> Christmas Movie of the Day</div>
+          <div className="script -rotate-1 text-[32px] leading-none">Tonight&apos;s pick</div>
+          <div className="eyebrow mb-2 mt-2 flex items-center gap-2">
+            <Star className="h-3 w-3" /> Christmas Movie of the Day
+          </div>
           <h2 className="h-display text-[32px] leading-tight sm:text-[44px]">{movie.title}</h2>
-          <div className="mt-2 flex flex-wrap items-center gap-4 text-sm text-cream-300/80">
+          <div className="mt-2 flex flex-wrap items-center gap-4 text-sm text-cream-300">
             <span>{movie.year}</span>
             <span>{formatRuntime(movie.runtime)}</span>
             <ImdbBadge movie={movie} />
             <RtBadge movie={movie} />
           </div>
-          <p className="mt-4 line-clamp-3 max-w-2xl text-[15px] leading-relaxed text-cream-200/85">{movie.overview}</p>
-          <div className="mt-5 flex gap-2">
+          <p className="mt-4 line-clamp-3 max-w-2xl text-[15px] leading-relaxed text-cream-200">{movie.overview}</p>
+          <div className="mt-5 flex flex-wrap gap-2">
             <Link href={`/movie/${movie.id}/`} className="btn-gold">
               Discover Movie
             </Link>
             <WatchlistButton movie={movie} variant="full" />
           </div>
         </div>
+      </div>
+      {/* tear-off stub */}
+      <div className="relative flex items-center justify-between gap-3 border-t-2 border-dashed border-cream-50/25 bg-berry-600 px-6 py-4 text-paper-50 sm:flex-col sm:justify-center sm:border-l-2 sm:border-t-0 sm:px-3 sm:py-8">
+        <div className="text-center font-display text-[11px] font-bold uppercase tracking-[0.3em] sm:[writing-mode:vertical-rl]">Admit one · Tonight</div>
+        <div className="text-center font-display text-4xl font-bold italic leading-none">{new Date().getDate()}</div>
+        <div className="text-center text-[10px] font-semibold uppercase tracking-[0.25em] opacity-80">December</div>
       </div>
     </section>
   );

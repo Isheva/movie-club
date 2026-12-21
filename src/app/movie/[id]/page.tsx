@@ -48,7 +48,7 @@ export default async function MoviePage({ params }: { params: Promise<{ id: stri
               <Poster movie={movie} className="!aspect-auto h-full" />
             </div>
           )}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#b3243a]/40 via-[#a8213a]/85 to-[#a8213a]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-paper-100/50 via-paper-100/90 to-paper-100" />
         </div>
 
         <div className="container-x relative pt-6">
@@ -57,7 +57,7 @@ export default async function MoviePage({ params }: { params: Promise<{ id: stri
           </Link>
           <div className="mt-6 grid gap-8 md:grid-cols-[300px_1fr] lg:gap-14">
             <div className="mx-auto w-[62%] max-w-[300px] md:w-full">
-              <Poster movie={movie} priority className="rounded-3xl shadow-card ring-1 ring-gold-400/30" />
+              <Poster movie={movie} priority className="-rotate-1 rounded-[3px] border-[8px] border-white shadow-card" />
             </div>
             <div>
               <div className="eyebrow mb-3">{movie.moods.map(moodLabel).join(" · ")}</div>

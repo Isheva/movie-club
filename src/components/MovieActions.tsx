@@ -54,7 +54,7 @@ export function WatchedButton({ movie, label = "I've Watched It", compact }: { m
     return (
       <button
         onClick={click}
-        className={`btn-icon !h-10 !w-10 ${watched ? "!border-pine-500 !bg-pine-600/60 !text-cream-50" : ""}`}
+        className={`btn-icon !h-10 !w-10 ${watched ? "!border-pine-500 !bg-pine-600 !text-paper-50" : ""}`}
         aria-pressed={watched}
         aria-label={watched ? "Mark as not watched" : "Mark as watched"}
         title={watched ? "Watched" : "Mark as watched"}
@@ -63,7 +63,7 @@ export function WatchedButton({ movie, label = "I've Watched It", compact }: { m
       </button>
     );
   return (
-    <button onClick={click} className={watched ? "btn-ghost !border-pine-500 !bg-pine-600/40" : "btn-ghost"} aria-pressed={watched}>
+    <button onClick={click} className={watched ? "btn-ghost !border-pine-800 !bg-pine-600 !text-paper-50" : "btn-ghost"} aria-pressed={watched}>
       {watched ? <Check size={18} /> : <Eye size={18} />}
       {watched ? "Watched" : label}
     </button>

@@ -29,7 +29,7 @@ function Card({ href, icon: Icon, title, children, cta }: { href: string; icon: 
 
 function Bar({ value, max }: { value: number; max: number }) {
   return (
-    <div className="mt-3 h-2 overflow-hidden rounded-full bg-ink/60">
+    <div className="mt-3 h-2 overflow-hidden rounded-full bg-cream-50/[0.06]">
       <div className="h-full rounded-full bg-gradient-to-r from-berry-500 to-gold-400" style={{ width: `${max ? (value / max) * 100 : 0}%` }} />
     </div>
   );
@@ -137,7 +137,7 @@ export default function Experience() {
               <div className="text-sm text-cream-300/80">No entries yet.</div>
             )}
           </Card>
-          <div className="panel flex flex-col justify-between bg-gradient-to-br from-berry-800/70 to-pine-900 p-5">
+          <div className="panel flex flex-col justify-between p-5">
             <div>
               <div className="font-display text-2xl text-cream-50">A little tradition of your own</div>
               <p className="mt-2 text-sm text-cream-200/80">Everything here is stored privately on this device — no account needed. Install the app to keep it one tap away.</p>

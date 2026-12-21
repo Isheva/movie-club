@@ -1,11 +1,10 @@
 import { BookHeart, CalendarHeart, Popcorn, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { HangingBaubles, SnowHills, Sprig } from "@/components/Decor";
-import Poster from "@/components/Poster";
 import { MovieRail } from "@/components/MovieCard";
 import { SectionHead } from "@/components/Section";
 import { AdventTeaser, Featured, HeroSearch, MovieOfTheDay, WatchlistRail, WatchedThisYear } from "@/components/home/HomeClient";
-import { MOODS, MOVIES, classics, hiddenGems, newDiscoveries, popular, topTen, weightedRating } from "@/lib/movies";
+import { MOODS, classics, hiddenGems, newDiscoveries, popular, topTen } from "@/lib/movies";
 
 const FEATURES = [
   {
@@ -42,41 +41,22 @@ const FEATURES = [
   },
 ];
 
-const WALL = [...MOVIES].sort((a, b) => weightedRating(b) - weightedRating(a)).slice(0, 24);
-
-function PosterWall() {
-  return (
-    <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
-      <div className="absolute -left-[10%] -top-[20%] grid w-[130%] rotate-[-8deg] grid-cols-4 gap-3 opacity-[0.4] sm:grid-cols-6 lg:grid-cols-8">
-        {WALL.map((m, i) => (
-          <div key={m.id} className={i % 2 ? "translate-y-10" : ""}>
-            <Poster movie={m} compact className="rounded-xl" />
-          </div>
-        ))}
-      </div>
-      <div className="absolute inset-0 bg-[radial-gradient(80%_70%_at_30%_40%,rgba(124,22,39,.72),rgba(124,22,39,.9))]" />
-      <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#a8213a] to-transparent" />
-    </div>
-  );
-}
-
 export default function Home() {
   return (
     <>
       <section className="relative overflow-hidden">
-        <PosterWall />
         <HangingBaubles className="absolute right-[4%] top-0 z-10 hidden lg:flex" />
         <div className="container-x relative z-10 grid grid-cols-1 items-center gap-10 pb-20 pt-12 sm:pt-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:pb-28 lg:pt-24 [&>*]:min-w-0">
           <div>
-            <div className="script text-[30px] leading-none sm:text-[38px]">Merry movie season</div>
+            <div className="script -rotate-2 text-[34px] leading-none sm:text-[44px]">Merry movie season</div>
             <div className="eyebrow mb-4 mt-2 flex items-center gap-3">
               <span className="h-px w-8 bg-gold-400/60" /> Christmas Movie Club
             </div>
-            <h1 className="h-display text-[46px] leading-[0.96] drop-shadow-[0_6px_30px_rgba(0,0,0,.6)] sm:text-[72px] lg:text-[84px]">
+            <h1 className="h-display text-[46px] leading-[0.96] sm:text-[72px] lg:text-[84px]">
               Your Christmas <em className="gold-text not-italic">Movie</em> Destination
             </h1>
-            <p className="mt-5 max-w-md text-lg text-cream-100/90">
-              Find your next Christmas movie. <span className="text-cream-300/70">Grab the cocoa — we&apos;ll do the picking.</span>
+            <p className="mt-5 max-w-md text-lg text-cream-100">
+              Find your next Christmas movie. <span className="text-cream-300">Grab the cocoa — we&apos;ll do the picking.</span>
             </p>
             <HeroSearch />
             <div className="no-scrollbar -mx-4 mt-5 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
@@ -91,7 +71,7 @@ export default function Home() {
           <Featured />
         </div>
         <Sprig className="pointer-events-none absolute -left-6 bottom-10 z-10 hidden w-56 rotate-[20deg] opacity-70 lg:block" />
-        <SnowHills className="absolute inset-x-0 bottom-0 z-[5] h-16 sm:h-24" />
+        <SnowHills className="absolute inset-x-0 bottom-0 z-[5] h-14 sm:h-20" />
       </section>
 
       <div className="container-x space-y-16">
@@ -118,22 +98,19 @@ export default function Home() {
 
         <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {FEATURES.map((f) => (
-            <Link
-              key={f.href}
-              href={f.href}
-              className={`group relative overflow-hidden rounded-3xl border border-gold-400/25 bg-gradient-to-br ${f.tone} p-6 shadow-card transition duration-300 hover:-translate-y-1.5 hover:border-gold-300/60 hover:shadow-[0_24px_50px_-20px_rgba(226,192,122,.45)]`}
-            >
-              {/* gift ribbon */}
-              <div className="pointer-events-none absolute inset-y-0 right-10 w-3 bg-gradient-to-b from-gold-200/70 via-gold-400/50 to-gold-600/40" />
-              <div className="pointer-events-none absolute inset-x-0 top-14 h-3 bg-gradient-to-r from-gold-200/60 via-gold-400/45 to-gold-600/30" />
-              <div className="pointer-events-none absolute -right-2 top-8 text-[64px] leading-none opacity-90 drop-shadow-lg transition duration-500 group-hover:rotate-12 group-hover:scale-110">
-                {f.emoji}
+            <Link key={f.href} href={f.href} className="panel group relative overflow-hidden transition duration-200 hover:-translate-y-1 hover:-rotate-[0.6deg]">
+              <div className={`relative m-2 mb-0 grid h-28 place-items-center overflow-hidden rounded-[16px] bg-gradient-to-br ${f.tone}`}>
+                <div className="pointer-events-none absolute inset-y-0 left-[18%] w-2.5 bg-gold-100/80" />
+                <div className="pointer-events-none absolute inset-x-0 top-[58%] h-2.5 bg-gold-100/80" />
+                <span className="relative text-[54px] leading-none drop-shadow-md transition duration-300 group-hover:rotate-6 group-hover:scale-110">{f.emoji}</span>
               </div>
-              <f.icon className="relative mb-12 text-gold-200" size={26} />
-              <div className="relative font-display text-[22px] leading-tight text-cream-50">{f.title}</div>
-              <p className="relative mt-2 text-sm leading-relaxed text-cream-100/80">{f.text}</p>
-              <div className="relative mt-4 text-[12px] font-semibold uppercase tracking-[0.2em] text-gold-300 transition group-hover:tracking-[0.28em]">
-                Open →
+              <div className="p-5 pt-4">
+                <div className="flex items-center gap-2 text-berry-600">
+                  <f.icon size={16} />
+                  <span className="eyebrow">Open</span>
+                </div>
+                <div className="mt-1.5 font-display text-[21px] font-semibold leading-tight text-cream-50">{f.title}</div>
+                <p className="mt-1.5 text-sm leading-relaxed text-cream-300">{f.text}</p>
               </div>
             </Link>
           ))}

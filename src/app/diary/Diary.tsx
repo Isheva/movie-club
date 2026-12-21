@@ -69,7 +69,7 @@ function Scrapbook({ entries, onEdit }: { entries: DiaryEntry[]; onEdit: (e: Dia
                   {m.year} · watched {fmt(e.date)}
                 </div>
                 <div className="mt-2 flex items-center gap-2">
-                  <span className="rounded-full bg-berry-600 px-2 py-0.5 text-xs font-bold text-cream-50">{e.rating}/10</span>
+                  <span className="rounded-full bg-berry-600 px-2 py-0.5 text-xs font-bold text-paper-50">{e.rating}/10</span>
                   <span className="text-lg" title={mood.label}>
                     {mood.emoji}
                   </span>

@@ -6,11 +6,12 @@ export default {
     extend: {
       opacity: { 12: "0.12" },
       colors: {
-        ink: "#2a0b12",
-        pine: { 950: "#0f3a2a", 900: "#134a35", 800: "#185c41", 700: "#1e6e4e", 600: "#26855e", 500: "#33a072" },
-        berry: { 900: "#5e0f1d", 800: "#7c1627", 700: "#9c1d31", 600: "#bb2639", 500: "#d6394a" },
-        cream: { 50: "#fdfaf3", 100: "#f7efdf", 200: "#ecdfc4", 300: "#d9c7a3" },
-        gold: { 100: "#fff4d6", 200: "#f6e3b0", 300: "#f0d79c", 400: "#e2c07a", 500: "#c9a35c", 600: "#a88340" },
+        ink: "#231710",
+        pine: { 950: "#0f2b20", 900: "#163a2b", 800: "#1c4a36", 700: "#235a42", 600: "#2c6b4f", 500: "#3a8361" },
+        berry: { 900: "#5c1320", 800: "#7d1a29", 700: "#9e2131", 600: "#b8283a", 500: "#cf3a4b" },
+        cream: { 50: "#231710", 100: "#34251c", 200: "#4b392d", 300: "#6f5a4a" },
+        paper: { 50: "#fffcf5", 100: "#faf4e8", 200: "#f2e8d5", 300: "#e6d8bd" },
+        gold: { 100: "#f7ecd4", 200: "#eed9a8", 300: "#9a6a17", 400: "#b5862f", 500: "#9a6f22", 600: "#7c5718" },
       },
       fontFamily: {
         display: ["var(--font-display)", "Georgia", "serif"],
@@ -18,8 +19,9 @@ export default {
         script: ["var(--font-script)", "cursive"],
       },
       boxShadow: {
-        glow: "0 0 0 1px rgba(226,192,122,.25), 0 20px 60px -20px rgba(226,192,122,.35)",
-        card: "0 24px 48px -24px rgba(0,0,0,.7)",
+        glow: "0 0 0 2px rgba(184,40,58,.25), 0 14px 26px -16px rgba(120,40,30,.45)",
+        card: "0 1px 0 rgba(35,23,16,.06), 0 18px 30px -22px rgba(90,45,20,.5)",
+        stamp: "0 3px 0 rgba(35,23,16,.9)",
       },
       keyframes: {
         twinkle: { "0%,100%": { opacity: ".35" }, "50%": { opacity: "1" } },

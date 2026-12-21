@@ -21,15 +21,15 @@ export function SectionHead({
         {eyebrow && <div className="script -mb-1 text-[22px] leading-none sm:text-[26px]">{eyebrow}</div>}
         <h2 className="h-display flex items-center gap-3 text-[27px] leading-tight sm:text-[34px]">
           {title}
-          <Star className="hidden h-4 w-4 shrink-0 animate-twinkle text-gold-400 sm:block" />
+          <Star className="hidden h-4 w-4 shrink-0 text-berry-600 sm:block" />
         </h2>
-        <div className="mt-2 h-px w-24 bg-gradient-to-r from-gold-400/80 to-transparent" />
+        <div className="stitch mt-2 h-[1.5px] w-28" />
       </div>
       {children}
       {href && (
         <Link
           href={href}
-          className="group flex shrink-0 items-center gap-1 rounded-full border border-gold-400/25 bg-ink/30 px-3.5 py-1.5 text-[13px] text-gold-200 transition hover:border-gold-400/60 hover:bg-gold-400/10"
+          className="group flex shrink-0 items-center gap-1 text-[13px] font-bold text-berry-700 underline decoration-berry-600/40 decoration-dotted underline-offset-4 hover:decoration-solid"
         >
           {linkLabel}
           <ChevronRight size={16} className="transition group-hover:translate-x-0.5" />
@@ -43,7 +43,7 @@ export function PageHero({ eyebrow, title, children }: { eyebrow: string; title:
   return (
     <div className="container-x relative pb-6 pt-10 sm:pt-14">
       <div className="script mb-1 text-[26px] leading-none sm:text-[32px]">{eyebrow}</div>
-      <h1 className="h-display max-w-3xl text-[40px] leading-[1.02] drop-shadow-[0_4px_24px_rgba(226,192,122,.15)] sm:text-[60px]">{title}</h1>
+      <h1 className="h-display max-w-3xl text-[40px] leading-[1.02] sm:text-[60px]">{title}</h1>
       <div className="flourish mt-4 max-w-xs text-xs">
         <Star className="h-3 w-3" />
       </div>

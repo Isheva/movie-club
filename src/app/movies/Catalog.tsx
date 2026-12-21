@@ -204,7 +204,7 @@ export default function Catalog() {
       </PageHero>
 
       <div className="container-x">
-        <div className="sticky top-[calc(var(--safe-top)+64px)] z-30 -mx-4 mb-6 border-b border-cream-100/5 bg-pine-950/85 px-4 py-3 backdrop-blur-xl sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
+        <div className="sticky top-[calc(var(--safe-top)+64px)] z-30 -mx-4 mb-6 border-b border-cream-100/5 bg-paper-100/85 px-4 py-3  sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
           <div className="flex gap-2">
             <div className="relative flex-1">
               <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-gold-400" />
@@ -232,7 +232,7 @@ export default function Catalog() {
             <button onClick={() => setSheet(true)} className="btn-ghost relative lg:hidden" aria-label="Open filters">
               <SlidersHorizontal size={18} />
               {activeCount > 0 && (
-                <span className="absolute -right-1 -top-1 grid h-5 w-5 place-items-center rounded-full bg-berry-600 text-[10px] text-cream-50">
+                <span className="absolute -right-1 -top-1 grid h-5 w-5 place-items-center rounded-full bg-berry-600 text-[10px] text-paper-50">
                   {activeCount}
                 </span>
               )}
@@ -298,7 +298,7 @@ export default function Catalog() {
 
       <Modal open={sheet} onClose={() => setSheet(false)} title="Filters">
         <FilterPanel f={f} set={set} />
-        <div className="sticky bottom-0 mt-6 flex gap-3 bg-pine-900/95 py-3">
+        <div className="sticky bottom-0 mt-6 flex gap-3 bg-paper-50/95 py-3">
           <button onClick={clear} className="btn-ghost flex-1">
             Clear
           </button>

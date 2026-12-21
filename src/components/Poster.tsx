@@ -112,7 +112,7 @@ export default function Poster({
     if (el?.complete) setState(el.naturalWidth > 0 ? "ok" : "error");
   }, [movie.poster]);
   return (
-    <div className={`relative aspect-[2/3] overflow-hidden bg-pine-900 ${className}`}>
+    <div className={`relative aspect-[2/3] overflow-hidden bg-paper-50 ${className}`}>
       {state !== "ok" && (state === "loading" ? <div className="skeleton absolute inset-0 rounded-none" /> : <PosterArt movie={movie} />)}
       {movie.poster && state !== "error" && (
         // eslint-disable-next-line @next/next/no-img-element

@@ -55,7 +55,7 @@ function Celebration({ onClose }: { onClose: () => void }) {
   );
   return (
     <motion.div className="fixed inset-0 z-[90] grid place-items-center p-6" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
-      <div className="absolute inset-0 bg-ink/85 backdrop-blur" onClick={onClose} />
+      <div className="absolute inset-0 bg-ink/85" onClick={onClose} />
       {pieces.map((p) => (
         <motion.span
           key={p.i}
@@ -203,7 +203,7 @@ export default function Challenge() {
                 </div>
               )}
             </div>
-            <div className="mt-4 h-3 overflow-hidden rounded-full bg-ink/60 ring-1 ring-cream-100/10">
+            <div className="mt-4 h-3 overflow-hidden rounded-full bg-cream-50/[0.06] ring-1 ring-cream-100/10">
               <motion.div
                 className="h-full rounded-full bg-gradient-to-r from-berry-500 via-gold-500 to-gold-300"
                 initial={false}
@@ -246,10 +246,10 @@ export default function Challenge() {
                 layout
                 className={`relative overflow-hidden rounded-3xl border p-3 transition ${
                   isDone
-                    ? "border-gold-400/60 bg-gradient-to-b from-pine-700/70 to-pine-900"
+                    ? "border-pine-600 bg-[#e3eee4]"
                     : isToday
-                      ? "border-gold-400 bg-berry-800/50 shadow-glow"
-                      : "border-cream-100/10 bg-pine-900/60"
+                      ? "border-berry-600 bg-berry-600/10 shadow-glow"
+                      : "border-cream-100/10 bg-paper-50/60"
                 }`}
               >
                 <div className="mb-2 flex items-center justify-between">

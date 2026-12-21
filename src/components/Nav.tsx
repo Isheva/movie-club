@@ -60,7 +60,7 @@ export function Logo({ small }: { small?: boolean }) {
       {!small && (
         <span className="leading-none">
           <span className="block whitespace-nowrap font-display text-[17px] tracking-tight text-cream-50 sm:text-[19px]">Christmas Movie Club</span>
-          <span className="block text-[9px] uppercase tracking-[0.34em] text-gold-400/80">Est. every December</span>
+          <span className="block text-[9px] font-semibold uppercase tracking-[0.34em] text-pine-600">Est. every December</span>
         </span>
       )}
     </Link>
@@ -73,9 +73,10 @@ export function TopBar() {
   const wl = useStore((s) => (s.hydrated ? Object.values(s.library).filter((i) => i.inWatchlist).length : 0));
   return (
     <header
-      className="sticky top-0 z-40 border-b border-gold-400/10 bg-gradient-to-b from-pine-800/95 to-pine-900/90 shadow-[0_8px_30px_-10px_rgba(0,0,0,.4)] backdrop-blur-xl"
+      className="sticky top-0 z-40 border-b border-cream-50/15 bg-paper-100/95 backdrop-blur-sm"
       style={{ paddingTop: "var(--safe-top)" }}
     >
+      <div className="candy h-1.5" aria-hidden />
       <div className="container-x flex h-16 items-center justify-between gap-4">
         <Logo />
         <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Main">
@@ -83,11 +84,11 @@ export function TopBar() {
             <Link
               key={n.href}
               href={n.href}
-              className={`relative whitespace-nowrap rounded-full px-3 py-2 text-[13px] font-medium transition ${isActive(path, n.href) ? "text-gold-300" : "text-cream-200/80 hover:text-cream-50"}`}
+              className={`relative whitespace-nowrap rounded-full px-3 py-2 text-[13px] font-medium transition ${isActive(path, n.href) ? "text-berry-600 underline decoration-wavy decoration-berry-600/60 underline-offset-[6px]" : "text-cream-200 hover:text-berry-600"}`}
             >
               {n.label}
               {n.href === "/watchlist/" && wl > 0 && (
-                <span className="ml-1 rounded-full bg-berry-600 px-1.5 text-[10px] text-cream-50">{wl}</span>
+                <span className="ml-1 rounded-full bg-berry-600 px-1.5 text-[10px] text-paper-50">{wl}</span>
               )}
               {isActive(path, n.href) && <motion.span layoutId="nav-dot" className="absolute inset-x-3 -bottom-0.5 h-px bg-gold-400" />}
             </Link>
@@ -143,7 +144,7 @@ export function BottomNav() {
         )}
       </AnimatePresence>
       <nav
-        className="fixed inset-x-0 bottom-0 z-50 border-t border-cream-100/10 bg-pine-950/90 backdrop-blur-xl xl:hidden"
+        className="fixed inset-x-0 bottom-0 z-50 border-t-[1.5px] border-cream-50/80 bg-paper-50/95 backdrop-blur-sm xl:hidden"
         style={{ paddingBottom: "var(--safe-bottom)" }}
         aria-label="Tabs"
       >
@@ -152,18 +153,18 @@ export function BottomNav() {
             const on = isActive(path, t.href);
             return (
               <Link key={t.href} href={t.href} className="relative flex flex-col items-center justify-center gap-1 text-[10.5px] font-medium">
-                {on && <motion.span layoutId="tab-glow" className="absolute top-0 h-0.5 w-8 rounded-full bg-gold-400" />}
-                <t.icon size={21} className={on ? "text-gold-300" : "text-cream-300/70"} />
-                <span className={on ? "text-gold-300" : "text-cream-300/70"}>{t.label}</span>
+                {on && <motion.span layoutId="tab-glow" className="candy absolute top-0 h-1 w-10 rounded-b-full" />}
+                <t.icon size={21} className={on ? "text-berry-600" : "text-cream-300"} />
+                <span className={on ? "font-bold text-berry-600" : "text-cream-300"}>{t.label}</span>
               </Link>
             );
           })}
           <button
             onClick={() => setMore((m) => !m)}
-            className="flex flex-col items-center justify-center gap-1 text-[10.5px] font-medium text-cream-300/70"
+            className="flex flex-col items-center justify-center gap-1 text-[10.5px] font-medium text-cream-300"
             aria-expanded={more}
           >
-            <LayoutGrid size={21} className={more ? "text-gold-300" : ""} />
+            <LayoutGrid size={21} className={more ? "text-berry-600" : ""} />
             More
           </button>
         </div>

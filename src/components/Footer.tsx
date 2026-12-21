@@ -5,7 +5,7 @@ import { Garland, SnowHills } from "./Decor";
 export default function Footer() {
   const synced = new Date(DATA.syncedAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
   return (
-    <footer className="relative mb-24 mt-20 bg-gradient-to-b from-transparent via-ink/40 to-ink/70 xl:mb-0">
+    <footer className="relative mb-24 mt-20 border-t border-cream-50/10 bg-paper-200/60 xl:mb-0">
       <SnowHills className="absolute inset-x-0 -top-16 h-16" />
       <Garland count={26} className="h-8" />
       <div className="container-x grid gap-8 py-10 text-sm text-cream-300/70 md:grid-cols-3">

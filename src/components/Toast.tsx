@@ -34,7 +34,7 @@ export function Toaster() {
             initial={{ opacity: 0, y: 16, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 8, scale: 0.96 }}
-            className="flex items-center gap-2 rounded-full border border-gold-400/30 bg-pine-900/95 px-4 py-2.5 text-sm text-cream-50 shadow-glow backdrop-blur"
+            className="flex items-center gap-2 rounded-full border border-gold-400/30 bg-paper-50/95 px-4 py-2.5 text-sm text-cream-50 shadow-glow"
           >
             {t.icon && <span>{t.icon}</span>}
             {t.text}
