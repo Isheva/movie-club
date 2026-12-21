@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Info } from "lucide-react";
-import { formatRuntime, hash } from "@/lib/movies";
+import { formatRuntime, hash, moviesByIds } from "@/lib/movies";
 import { useStore } from "@/lib/store";
 import type { Movie } from "@/lib/types";
 
@@ -81,7 +81,11 @@ export default function MovieCard({ movie, rail, rank }: { movie: Movie; rail?: 
   );
 }
 
-export function MovieGrid({ movies }: { movies: Movie[] }) {
+// Server pages pass ids: the client bundle already holds every movie, so the page stays small.
+const pick = (movies?: Movie[], ids?: string[]) => movies ?? moviesByIds(ids ?? []);
+
+export function MovieGrid({ movies: list, ids }: { movies?: Movie[]; ids?: string[] }) {
+  const movies = pick(list, ids);
   return (
     <div className="grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
       {movies.map((m) => (
@@ -91,7 +95,8 @@ export function MovieGrid({ movies }: { movies: Movie[] }) {
   );
 }
 
-export function MovieRail({ movies, ranked }: { movies: Movie[]; ranked?: boolean }) {
+export function MovieRail({ movies: list, ids, ranked }: { movies?: Movie[]; ids?: string[]; ranked?: boolean }) {
+  const movies = pick(list, ids);
   return (
     <div className="rail">
       {movies.map((m, i) => (

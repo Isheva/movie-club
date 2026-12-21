@@ -48,7 +48,9 @@ export default function Footer() {
             {DATA.sources.tmdb && " and TMDB"}.
           </p>
           {DATA.sources.tmdb && <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>}
-          <p>Catalog synced {synced}.</p>
+          <p>
+            Films come from the club&apos;s own picks plus Christmas films listed on Wikidata and TMDB. Catalog synced {synced}.
+          </p>
         </div>
         <div className="space-y-1.5">
           <div className="eyebrow mb-3">Club</div>

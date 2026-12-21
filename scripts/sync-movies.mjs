@@ -13,6 +13,10 @@
 //     • OMDB_API_KEY                    – fresher Rotten Tomatoes Tomatometer
 //     • WATCH_REGION                    – Where to Watch region, default BG
 //
+// Which films: the club's curated list (data/catalog.mjs) plus Christmas films discovered on
+// Wikidata (genre "Christmas film" or main subject Christmas) and TMDB (Christmas keywords),
+// kept when IMDb votes show a real audience. Recent seasons get a lower bar.
+//
 // Usage: npm run sync
 
 import fs from "node:fs";
@@ -245,14 +249,149 @@ async function tmdbMovie(tmdbId, imdbId, entry) {
   let id = tmdbId;
   if (!id && imdbId) {
     const f = await tmdb(`/find/${imdbId}`, { external_source: "imdb_id" });
-    id = f?.movie_results?.[0]?.id || f?.tv_results?.[0]?.id;
+    id = f?.movie_results?.[0]?.id || (entry.moods ? f?.tv_results?.[0]?.id : null);
   }
-  if (!id) {
+  if (!id && entry.moods) {
     const s = await tmdb("/search/movie", { query: entry.t, year: String(entry.y) });
     id = s?.results?.[0]?.id;
   }
   if (!id) return null;
   return tmdb(`/movie/${id}`, { append_to_response: "credits,videos,watch/providers", language: "en-US" });
+}
+
+// ── Discovery: Christmas films found automatically, beyond the curated list ──
+// Two independent sources list Christmas films; IMDb votes decide what is notable enough.
+const TODAY = new Date().toISOString().slice(0, 10);
+const THIS_YEAR = Number(TODAY.slice(0, 4));
+const RECENT_FROM = THIS_YEAR - 1; // last and this season: fewer votes so far, lower bar
+const MIN_VOTES = 8000; // older films need a real audience on IMDb
+const MIN_VOTES_RECENT = 400;
+const MIN_TMDB_VOTES_RECENT = 40;
+const MAX_DISCOVERED = 220;
+const CHRISTMAS_WORDS = /christmas|xmas|x-mas|santa|noel|yule|holiday season|advent|nativity|mistletoe|reindeer|north pole|elves|elf\b/i;
+
+// Wikidata: films whose genre is "Christmas film" or whose main subject is Christmas.
+async function discoverWikidata() {
+  const query = `SELECT ?item ?label ?imdb (MIN(?date) AS ?first) WHERE {
+    { ?item wdt:P136 wd:Q28026639 } UNION { ?item wdt:P921 wd:Q19809 }
+    ?item wdt:P345 ?imdb; wdt:P577 ?date.
+    FILTER(STRSTARTS(?imdb, "tt"))
+    OPTIONAL { ?item rdfs:label ?label FILTER(LANG(?label) = "en") }
+  } GROUP BY ?item ?label ?imdb`;
+  const res = await fetch("https://query.wikidata.org/sparql", {
+    method: "POST",
+    headers: { "User-Agent": UA, Accept: "application/sparql-results+json", "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ query }),
+  });
+  if (!res.ok) throw new Error(`Wikidata discovery ${res.status}`);
+  return (await res.json()).results.bindings.map((b) => ({
+    qid: b.item.value.split("/").pop(),
+    imdb: b.imdb.value,
+    t: b.label?.value || null,
+    date: b.first.value.slice(0, 10),
+  }));
+}
+
+// TMDB: films tagged with Christmas keywords (christmas, santa claus, christmas eve, christmas party).
+async function discoverTmdb() {
+  const out = [];
+  const run = async (params) => {
+    for (let page = 1; page <= 30; page++) {
+      const r = await tmdb("/discover/movie", {
+        with_keywords: "207317|1991|260365|1441",
+        include_adult: "false",
+        "primary_release_date.lte": TODAY,
+        sort_by: "vote_count.desc",
+        page: String(page),
+        ...params,
+      });
+      out.push(...(r?.results || []));
+      if (!r || page >= r.total_pages) break;
+    }
+  };
+  await run({ "vote_count.gte": "150" });
+  await run({ "vote_count.gte": String(MIN_TMDB_VOTES_RECENT), "primary_release_date.gte": `${RECENT_FROM}-01-01` });
+  const byId = new Map(out.map((m) => [m.id, m]));
+  return [...byId.values()].map((m) => ({ tmdb: m.id, t: m.title, date: m.release_date, tmdbVotes: m.vote_count, overview: m.overview }));
+}
+
+async function discover(knownImdb) {
+  const hasTmdb = Boolean(TMDB_TOKEN || TMDB_KEY);
+  const [wd, tm] = await Promise.all([discoverWikidata(), hasTmdb ? discoverTmdb() : Promise.resolve([])]);
+  console.log(`Discovery: ${wd.length} on Wikidata, ${tm.length} on TMDB`);
+
+  // TMDB results carry no IMDb id: look them up (cached between runs).
+  const idFile = path.join(CACHE_DIR, "tmdb-imdb-ids.json");
+  const idCache = fs.existsSync(idFile) ? JSON.parse(fs.readFileSync(idFile, "utf8")) : {};
+  for (const m of tm) {
+    if (!(m.tmdb in idCache)) {
+      const x = await tmdb(`/movie/${m.tmdb}/external_ids`);
+      idCache[m.tmdb] = x?.imdb_id || null;
+    }
+    m.imdb = idCache[m.tmdb];
+  }
+  fs.writeFileSync(idFile, JSON.stringify(idCache));
+
+  const byImdb = new Map();
+  for (const w of wd) {
+    const cur = byImdb.get(w.imdb) || { imdb: w.imdb, sources: new Set() };
+    cur.qid ??= w.qid;
+    cur.t ??= w.t;
+    cur.date ??= w.date;
+    cur.sources.add("Wikidata");
+    byImdb.set(w.imdb, cur);
+  }
+  for (const m of tm.filter((m) => m.imdb)) {
+    const cur = byImdb.get(m.imdb) || { imdb: m.imdb, sources: new Set() };
+    cur.tmdb = m.tmdb;
+    cur.t = m.t || cur.t; // TMDB has the English release title
+    if (m.date) cur.date = m.date;
+    cur.tmdbVotes = m.tmdbVotes;
+    cur.text = `${m.t} ${m.overview || ""}`;
+    cur.sources.add("TMDB");
+    byImdb.set(m.imdb, cur);
+  }
+
+  const ratings = await loadImdbRatings([...byImdb.keys()]);
+  const picked = [...byImdb.values()]
+    .filter((c) => !knownImdb.has(c.imdb) && c.t && !/^Q\d+$/.test(c.t) && c.date && c.date <= TODAY)
+    // Listed only by TMDB keywords: keep it when its own description is about Christmas.
+    .filter((c) => c.sources.has("Wikidata") || CHRISTMAS_WORDS.test(c.text || ""))
+    .map((c) => ({ ...c, year: Number(c.date.slice(0, 4)), votes: ratings.map[c.imdb]?.votes ?? 0 }))
+    .filter((c) =>
+      c.year >= RECENT_FROM
+        ? c.votes >= MIN_VOTES_RECENT || (c.tmdbVotes ?? 0) >= MIN_TMDB_VOTES_RECENT
+        : c.votes >= MIN_VOTES,
+    )
+    .sort((a, b) => b.votes - a.votes)
+    .slice(0, MAX_DISCOVERED);
+  console.log(`Discovery: ${picked.length} new films pass the bar (${picked.filter((p) => p.year >= RECENT_FROM).length} from ${RECENT_FROM}–${THIS_YEAR})`);
+  return picked.map((c) => ({
+    t: c.t,
+    y: c.year,
+    imdb: c.imdb,
+    tmdb: c.tmdb ?? null,
+    wd: c.qid ?? null,
+    moods: null,
+    tags: [],
+    sources: [...c.sources],
+  }));
+}
+
+// Moods for discovered films, from their genres (curated films keep the club's own).
+function autoMoods(genres, year, rating) {
+  const g = new Set(genres);
+  const moods = new Set();
+  if (g.has("Romance")) moods.add("romantic");
+  if (g.has("Family") || g.has("Animation")) moods.add("family");
+  if (g.has("Comedy")) moods.add("funny");
+  if (g.has("Fantasy") || g.has("Animation")) moods.add("magical");
+  if (g.has("Drama")) moods.add("emotional");
+  if (g.has("Horror") || g.has("Thriller")) moods.add("dark");
+  if (!moods.has("dark") && (g.has("Romance") || g.has("Family") || g.has("Comedy"))) moods.add("cozy");
+  if (year < 1990 && (rating ?? 0) >= 7) moods.add("classic");
+  if (!moods.size) moods.add("cozy");
+  return [...moods].slice(0, 3);
 }
 
 // ── main ──────────────────────────────────────────────────────────────────
@@ -282,6 +421,18 @@ async function main() {
     resolved.push({ entry, qid });
   }
 
+  for (const r of resolved) r.entry.sources = ["Club picks"];
+
+  // Curated IMDb ids, so discovery skips what the club already lists.
+  const curatedEnts = await wdEntities(resolved.filter((r) => r.qid).map((r) => r.qid), "claims");
+  const knownImdb = new Set(Object.values(curatedEnts).map((e) => claimStr(e, "P345")).filter(Boolean));
+  for (const r of resolved) if (r.entry.imdb) knownImdb.add(r.entry.imdb);
+  const knownQids = new Set(resolved.map((r) => r.qid).filter(Boolean));
+  for (const entry of await discover(knownImdb)) {
+    if (entry.wd && knownQids.has(entry.wd)) continue;
+    resolved.push({ entry, qid: entry.wd });
+  }
+
   const ents = await wdEntities(resolved.filter((r) => r.qid).map((r) => r.qid));
 
   // Collect referenced items so we can label them in one pass.
@@ -296,7 +447,10 @@ async function main() {
   const labelEnts = await wdEntities([...refIds], "labels");
   for (const [id, e] of Object.entries(labelEnts)) labels[id] = e.labels?.en?.value;
 
-  const imdbIds = Object.values(ents).map((e) => claimStr(e, "P345")).filter(Boolean);
+  const imdbIds = [
+    ...Object.values(ents).map((e) => claimStr(e, "P345")),
+    ...resolved.map((r) => r.entry.imdb),
+  ].filter(Boolean);
   const imdb = await loadImdbRatings(imdbIds);
 
   const wikiIntros = await wikipediaIntros(Object.values(ents).map((e) => e.sitelinks?.enwiki?.title).filter(Boolean));
@@ -305,12 +459,12 @@ async function main() {
   const usedSlugs = new Set();
   for (const { entry, qid } of resolved) {
     const e = qid ? ents[qid] : null;
-    const imdbId = e ? claimStr(e, "P345") : null;
-    const tmdbId = e ? claimStr(e, "P4947") : null;
+    const imdbId = (e ? claimStr(e, "P345") : null) || entry.imdb || null;
+    const tmdbId = entry.tmdb || (e ? claimStr(e, "P4947") : null);
     const enwiki = e?.sitelinks?.enwiki?.title;
 
     let slug = slugify(entry.t);
-    if (usedSlugs.has(slug) || CATALOG.filter((c) => slugify(c.t) === slug).length > 1) slug = `${slug}-${entry.y}`;
+    if (usedSlugs.has(slug) || resolved.filter((r) => slugify(r.entry.t) === slug).length > 1) slug = `${slug}-${entry.y}`;
     usedSlugs.add(slug);
 
     // Wikidata facts
@@ -345,6 +499,12 @@ async function main() {
       } catch (err) {
         console.warn(`  ! TMDB ${entry.t}: ${err.message}`);
       }
+    }
+
+    // A discovered title must be a film TMDB knows (not a TV episode or a series).
+    if (!entry.moods && (!t || !t.id)) {
+      console.warn(`  – skipped ${entry.t} (${entry.y}): not a film on TMDB`);
+      continue;
     }
 
     // OMDb enrichment
@@ -420,8 +580,9 @@ async function main() {
       providers: prov
         ? { region: REGION, link: prov.link, stream: mapProv(prov.flatrate), rent: mapProv(prov.rent), buy: mapProv(prov.buy) }
         : null,
-      moods: entry.moods,
+      moods: entry.moods || autoMoods([...genres], entry.y, r?.rating),
       tags: entry.tags || [],
+      sources: [...new Set([...(entry.sources || []), ...(e ? ["Wikidata"] : []), ...(t ? ["TMDB"] : []), ...(r ? ["IMDb"] : [])])],
     });
     process.stdout.write(`  ✓ ${entry.t} (${entry.y}) ${imdbId || "—"} IMDb ${r?.rating ?? "N/A"}\n`);
   }

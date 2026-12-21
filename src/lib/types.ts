@@ -32,6 +32,8 @@ export interface Movie {
   trailerKey: string | null;
   providers: { region: string; link: string; stream: Provider[]; rent: Provider[]; buy: Provider[] } | null;
   moods: Mood[];
+  /** Where this film was listed or described: Club picks, Wikidata, TMDB, IMDb. */
+  sources?: string[];
   tags: string[];
 }
 

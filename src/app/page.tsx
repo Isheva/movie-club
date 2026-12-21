@@ -89,19 +89,19 @@ export default function Home() {
 
         <section>
           <SectionHead eyebrow="Most watched on IMDb" title="Popular Christmas Movies" art="popcorn" href="/movies/?sort=popularity" />
-          <MovieRail movies={popular()} />
+          <MovieRail ids={popular().map((m) => m.id)} />
         </section>
 
         <MovieOfTheDay />
 
         <section>
           <SectionHead eyebrow="2019 – today" title="New Christmas Discoveries" art="gingerbread" href="/movies/?sort=newest" />
-          <MovieRail movies={newDiscoveries()} />
+          <MovieRail ids={newDiscoveries().map((m) => m.id)} />
         </section>
 
         <section>
           <SectionHead eyebrow="Timeless" title="Christmas Classics" art="tv" href="/movies/?mood=classic" />
-          <MovieRail movies={classics()} />
+          <MovieRail ids={classics().map((m) => m.id)} />
         </section>
 
         <WatchlistRail />
@@ -140,7 +140,7 @@ export default function Home() {
             </div>
             <div className="bulbs h-4 rounded-b-[8px]" />
           </div>
-          <MovieRail movies={topTen()} ranked />
+          <MovieRail ids={topTen().map((m) => m.id)} ranked />
           <div className="mt-2 text-center">
             <Link href="/top-10/" className="btn-ghost">
               See the full Top 10
@@ -158,7 +158,7 @@ export default function Home() {
         <div className="edge-top" />
         <div className="container-x">
           <SectionHead eyebrow="Underrated & international" title="Hidden Gems" art="globe" href="/hidden-gems/" />
-          <MovieRail movies={hiddenGems().slice(0, 14)} />
+          <MovieRail ids={hiddenGems().slice(0, 14).map((m) => m.id)} />
         </div>
         <div className="edge-bottom" />
       </section>

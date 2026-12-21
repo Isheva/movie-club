@@ -133,6 +133,11 @@ export default async function MoviePage({ params }: { params: Promise<{ id: stri
                   </a>
                 )}
               </div>
+              {movie.sources?.length ? (
+                <p className="mt-3 text-xs text-cream-300">
+                  <span className="font-bold uppercase tracking-[0.18em] text-berry-600">Sources</span> · {movie.sources.join(" · ")}
+                </p>
+              ) : null}
             </div>
           </div>
         </div>
@@ -206,7 +211,7 @@ export default async function MoviePage({ params }: { params: Promise<{ id: stri
       {similar.length > 0 && (
         <section className="container-x mt-16">
           <SectionHead eyebrow="Same mood" title="If you like this one" />
-          <MovieRail movies={similar} />
+          <MovieRail ids={similar.map((m) => m.id)} />
         </section>
       )}
     </article>

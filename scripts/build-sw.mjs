@@ -8,7 +8,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "out");
-const SKIP = [/^splash\//, /^sw\.js$/, /\.map$/, /^404/, /^_not-found/, /\.DS_Store$/];
+// Film pages are cached when opened; their small RSC payloads (index.txt) are precached for offline browsing.
+const SKIP = [/^movie\/.+\/index\.html$/, /^splash\//, /^sw\.js$/, /\.map$/, /^404/, /^_not-found/, /\.DS_Store$/];
 
 const files = [];
 (function walk(dir) {

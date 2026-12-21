@@ -204,14 +204,11 @@ export function Garland({ count = 14, className = "" }: { count?: number; classN
     <svg viewBox={`0 0 ${w} 46`} className={`w-full ${className}`} preserveAspectRatio="none" aria-hidden>
       <g strokeLinecap="round">
         {pts.map((x, i) => {
-          const cy = y(x);
+          const cy = y(x).toFixed(1);
           return (
             <g key={i} stroke={i % 2 ? "#1f5a42" : "#2f7356"} strokeWidth="2.2">
-              <path d={`M${x} ${cy} l-9 -7`} />
-              <path d={`M${x} ${cy} l9 -6`} />
-              <path d={`M${x} ${cy} l-8 8`} />
-              <path d={`M${x} ${cy} l10 7`} />
-              <path d={`M${x} ${cy} l2 11`} stroke="#164433" />
+              <path d={`M${x} ${cy}l-9-7M${x} ${cy}l9-6M${x} ${cy}l-8 8M${x} ${cy}l10 7`} />
+              <path d={`M${x} ${cy}l2 11`} stroke="#164433" />
             </g>
           );
         })}
@@ -221,14 +218,14 @@ export function Garland({ count = 14, className = "" }: { count?: number; classN
         const c = BULBS[i % BULBS.length];
         return (
           <g key={i} className="animate-twinkle" style={{ animationDelay: `${(i * 0.41) % 2.4}s` }}>
-            <circle cx={x} cy={y(x) + 12} r={9} fill={c} opacity={0.3} />
-            <ellipse cx={x} cy={y(x) + 13} rx={3.6} ry={5.2} fill={c} />
+            <circle cx={x} cy={(y(x) + 12).toFixed(1)} r={9} fill={c} opacity={0.3} />
+            <ellipse cx={x} cy={(y(x) + 13).toFixed(1)} rx={3.6} ry={5.2} fill={c} />
           </g>
         );
       })}
       {Array.from({ length: Math.ceil(count / 3) }, (_, i) => {
         const x = i * 180 + 90;
-        return <circle key={`b${i}`} cx={x} cy={y(x) + 2} r={4.5} fill="#a93448" stroke="#f0d79c" strokeWidth=".8" />;
+        return <circle key={`b${i}`} cx={x} cy={(y(x) + 2).toFixed(1)} r={4.5} fill="#a93448" stroke="#f0d79c" strokeWidth=".8" />;
       })}
     </svg>
   );

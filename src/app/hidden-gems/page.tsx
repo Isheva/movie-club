@@ -12,7 +12,7 @@ export default function HiddenGems() {
         delightfully dark surprises.
       </PageHero>
       <div className="container-x">
-        <MovieGrid movies={hiddenGems()} />
+        <MovieGrid ids={hiddenGems().map((m) => m.id)} />
       </div>
     </>
   );
