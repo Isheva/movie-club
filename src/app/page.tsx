@@ -50,10 +50,17 @@ export default function Home() {
           <div>
             <div className="script -rotate-2 text-[34px] leading-none sm:text-[44px]">Merry movie season</div>
             <div className="eyebrow mb-4 mt-2 flex items-center gap-3">
-              <span className="h-px w-8 bg-gold-400/60" /> Christmas Movie Club
+              <span className="h-px w-8 bg-berry-600/50" /> Christmas Movie Club
             </div>
             <h1 className="h-display text-[46px] leading-[0.96] sm:text-[72px] lg:text-[84px]">
-              Your Christmas <em className="gold-text not-italic">Movie</em> Destination
+              Your Christmas{" "}
+              <em className="gold-text relative not-italic">
+                Movie
+                <svg viewBox="0 0 300 24" preserveAspectRatio="none" className="absolute -bottom-1 left-0 h-[0.22em] w-full text-berry-600" aria-hidden>
+                  <path d="M4 16 C 60 4, 120 22, 180 10 S 270 6, 296 14" fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round" />
+                </svg>
+              </em>{" "}
+              Destination
             </h1>
             <p className="mt-5 max-w-md text-lg text-cream-100">
               Find your next Christmas movie. <span className="text-cream-300">Grab the cocoa — we&apos;ll do the picking.</span>
@@ -61,7 +68,7 @@ export default function Home() {
             <HeroSearch />
             <div className="no-scrollbar -mx-4 mt-5 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:flex-wrap sm:px-0">
               {MOODS.map((m) => (
-                <Link key={m.id} href={`/movies/?mood=${m.id}`} className="chip">
+                <Link key={m.id} href={`/movies/?mood=${m.id}`} className="chip tag">
                   <span>{m.emoji}</span>
                   {m.label}
                 </Link>
@@ -116,18 +123,43 @@ export default function Home() {
           ))}
         </section>
 
-        <section>
-          <SectionHead eyebrow="Ranked by IMDb weighted rating" title="Top 10 Christmas Movies" href="/top-10/" />
+      </div>
+
+      <section className="on-dark tartan relative mt-20 py-16 sm:py-20">
+        <div className="edge-top" />
+        <div className="container-x">
+          <div className="mx-auto mb-8 max-w-xl rounded-[14px] border-2 border-gold-200/70 bg-berry-900/90 p-2 shadow-[0_14px_30px_-12px_rgba(0,0,0,.6)]">
+            <div className="bulbs h-4 rounded-t-[8px]" />
+            <div className="px-4 py-3 text-center">
+              <div className="script text-[26px] leading-none">Now showing</div>
+              <h2 className="h-display mt-1 text-[30px] uppercase leading-none tracking-[0.08em] sm:text-[40px]">Top 10 Christmas Movies</h2>
+              <div className="mt-2 text-[11px] font-bold uppercase tracking-[0.3em] text-gold-200/80">Ranked by IMDb weighted rating</div>
+            </div>
+            <div className="bulbs h-4 rounded-b-[8px]" />
+          </div>
           <MovieRail movies={topTen()} ranked />
-        </section>
+          <div className="mt-2 text-center">
+            <Link href="/top-10/" className="btn-ghost">
+              See the full Top 10
+            </Link>
+          </div>
+        </div>
+        <div className="edge-bottom" />
+      </section>
 
-        <section>
-          <SectionHead eyebrow="Underrated & international" title="Hidden Gems" href="/hidden-gems/" />
-          <MovieRail movies={hiddenGems().slice(0, 14)} />
-        </section>
-
+      <div className="container-x mt-16 space-y-16">
         <WatchedThisYear />
       </div>
+
+      <section className="on-dark wrapping relative mt-20 py-16 sm:py-20">
+        <div className="edge-top" />
+        <div className="container-x">
+          <SectionHead eyebrow="Underrated & international" title="Hidden Gems" href="/hidden-gems/" />
+          <MovieRail movies={hiddenGems().slice(0, 14)} />
+        </div>
+        <div className="edge-bottom" />
+      </section>
+
     </>
   );
 }

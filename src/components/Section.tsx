@@ -29,7 +29,7 @@ export function SectionHead({
       {href && (
         <Link
           href={href}
-          className="group flex shrink-0 items-center gap-1 text-[13px] font-bold text-berry-700 underline decoration-berry-600/40 decoration-dotted underline-offset-4 hover:decoration-solid"
+          className="section-link group flex shrink-0 items-center gap-1 text-[13px] font-bold text-berry-700 underline decoration-berry-600/40 decoration-dotted underline-offset-4 hover:decoration-solid"
         >
           {linkLabel}
           <ChevronRight size={16} className="transition group-hover:translate-x-0.5" />

@@ -43,7 +43,7 @@ export default function MovieCard({ movie, rail, rank }: { movie: Movie; rail?: 
             </span>
           )}
           {/* hover / focus reveal */}
-          <div className="pointer-events-none absolute inset-0 flex flex-col justify-end bg-paper-50/[0.97] p-3 opacity-0 transition duration-300 group-hover:opacity-100 group-focus-within:opacity-100">
+          <div className="pointer-events-none absolute inset-0 flex flex-col justify-end on-light bg-paper-50/[0.97] p-3 opacity-0 transition duration-300 group-hover:opacity-100 group-focus-within:opacity-100">
             <p className="line-clamp-5 text-[12px] leading-relaxed text-cream-100/90">{movie.overview ?? "No description available."}</p>
             <span className="mt-2 inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-berry-600">
               <Info size={12} /> More info

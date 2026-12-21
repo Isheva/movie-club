@@ -37,6 +37,35 @@ export function HeroSearch() {
 
 const featuredPool = () => [...MOVIES].filter((m) => m.overview).sort((a, b) => weightedRating(b) - weightedRating(a)).slice(0, 30);
 
+/** A little tear-off calendar page: sleeps until Christmas. */
+export function ChristmasCountdown({ className = "" }: { className?: string }) {
+  const [now, setNow] = useState<Date | null>(null);
+  useEffect(() => setNow(new Date()), []);
+  if (!now) return null;
+  const xmas = new Date(now.getFullYear(), 11, 25);
+  const days = Math.ceil((xmas.getTime() - new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()) / 86_400_000);
+  const isDay = days === 0;
+  const past = days < 0;
+  return (
+    <div className={`on-light w-[86px] select-none sm:w-[104px] ${className}`} aria-label={past ? "Christmas is over for this year" : isDay ? "It's Christmas Day" : `${days} days until Christmas`}>
+      <div className="relative rounded-t-[6px] bg-berry-600 px-2 pb-1.5 pt-3 text-center text-[9px] font-bold uppercase tracking-[0.22em] text-paper-50 sm:text-[10px]">
+        <span className="absolute -top-1.5 left-4 h-3 w-1.5 rounded-full bg-cream-50/70" />
+        <span className="absolute -top-1.5 right-4 h-3 w-1.5 rounded-full bg-cream-50/70" />
+        {past ? "Merry" : "December"}
+      </div>
+      <div
+        className="rounded-b-[6px] bg-paper-50 px-2 pb-2 pt-1 text-center shadow-[0_10px_18px_-10px_rgba(90,45,20,.7)] ring-1 ring-cream-50/15"
+        style={{ backgroundImage: "linear-gradient(transparent 92%, rgba(35,23,16,.06) 92%)", backgroundSize: "100% 12px" }}
+      >
+        <div className="font-display text-[40px] font-bold leading-none text-cream-50 sm:text-[50px]">{past || isDay ? "🎄" : days}</div>
+        <div className="mt-0.5 text-[9px] font-bold uppercase leading-tight tracking-[0.12em] text-berry-600 sm:text-[10px]">
+          {past ? "Christmas!" : isDay ? "It's today!" : days === 1 ? "sleep till Christmas" : "sleeps till Christmas"}
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export function Featured() {
   const pool = useMemo(featuredPool, []);
   const [movie, setMovie] = useState<Movie>(pool[0]);
@@ -48,6 +77,7 @@ export function Featured() {
   };
   return (
     <div className="relative pt-6">
+      <ChristmasCountdown className="absolute -left-3 -top-3 z-30 -rotate-[8deg] sm:-left-8 sm:-top-4" />
       <Bow className="pointer-events-none absolute -top-1 left-1/2 z-20 w-28 -translate-x-1/2 drop-shadow-[0_3px_3px_rgba(90,45,20,.35)] sm:w-32" />
       <AnimatePresence mode="wait">
         <motion.div
@@ -58,14 +88,6 @@ export function Featured() {
           transition={{ duration: 0.35 }}
           className="panel-berry relative grid grid-cols-[120px_1fr] gap-5 overflow-hidden p-4 pt-9 sm:grid-cols-[170px_1fr] sm:p-6 sm:pt-10"
         >
-          <div className="pointer-events-none absolute bottom-3 right-3 hidden rotate-12 opacity-80 lg:block" aria-hidden>
-            <div className="grid h-[74px] w-[74px] place-items-center rounded-full border-2 border-double border-berry-600/50 text-center font-display text-[9px] font-bold uppercase leading-tight tracking-wider text-berry-600/60">
-              Christmas
-              <br />
-              Movie Club
-              <br />★ {movie.year} ★
-            </div>
-          </div>
           <Link href={`/movie/${movie.id}/`} className="block">
             <Poster movie={movie} priority className="relative rotate-[-2.5deg] rounded-[2px] border-[6px] border-white shadow-[0_14px_22px_-12px_rgba(90,45,20,.6)] transition hover:rotate-0" />
           </Link>

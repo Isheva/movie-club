@@ -8,11 +8,27 @@ export default function Footer() {
     <footer className="relative mb-24 mt-20 border-t border-cream-50/10 bg-paper-200/60 xl:mb-0">
       <SnowHills className="absolute inset-x-0 -top-16 h-16" />
       <Garland count={26} className="h-8" />
-      <div className="container-x grid gap-8 py-10 text-sm text-cream-300/70 md:grid-cols-3">
-        <div>
-          <div className="font-display text-xl text-cream-50">Christmas Movie Club</div>
-          <div className="script text-2xl">Merry Christmas & happy watching</div>
-          <p className="mt-2 max-w-xs">Your digital home for Christmas movie season — discover, plan, watch and remember.</p>
+      <div className="container-x grid gap-8 py-10 text-sm text-cream-300 md:grid-cols-3 md:items-start">
+        <div className="relative -rotate-1 rounded-[4px] bg-paper-50 p-5 pr-24 shadow-card ring-1 ring-cream-50/10">
+          {/* postage stamp */}
+          <div className="absolute right-4 top-4 rotate-3 bg-paper-50 p-1 shadow-sm [background-image:radial-gradient(circle,#faf4e8_2px,transparent_2.5px)] [background-size:8px_8px] [background-position:-4px_-4px]">
+            <div className="grid h-16 w-14 place-items-center bg-berry-600 text-center">
+              <span className="text-2xl leading-none">🎄</span>
+              <span className="-mt-2 text-[8px] font-bold uppercase tracking-wider text-paper-50">25¢</span>
+            </div>
+          </div>
+          <div className="script text-[28px] leading-none">Merry Christmas</div>
+          <div className="mt-1 text-[13px] text-cream-300">&amp; happy watching</div>
+          <div className="mt-4 space-y-3 text-[13px]">
+            <div className="flex items-end gap-2 border-b border-dashed border-cream-50/30 pb-1">
+              <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-berry-600">To</span>
+              <span className="font-display italic text-cream-50">you, the movie lover</span>
+            </div>
+            <div className="flex items-end gap-2 border-b border-dashed border-cream-50/30 pb-1">
+              <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-berry-600">From</span>
+              <span className="font-display italic text-cream-50">the Christmas Movie Club</span>
+            </div>
+          </div>
         </div>
         <div className="space-y-1.5">
           <div className="eyebrow mb-3">Data sources</div>
