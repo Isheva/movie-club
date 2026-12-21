@@ -9,6 +9,7 @@ import { BottomNav, TopBar } from "./Nav";
 import SearchOverlay from "./SearchOverlay";
 import { Toaster } from "./Toast";
 import Footer from "./Footer";
+import { isChunkError, reloadOnce } from "@/lib/reload";
 
 interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
@@ -37,7 +38,23 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
 
     if ("serviceWorker" in navigator && process.env.NODE_ENV === "production") {
       navigator.serviceWorker.register("/sw.js").catch(() => {});
+      // A new version took over this tab: reload once so the page and its scripts come from the same build.
+      if (navigator.serviceWorker.controller) {
+        let reloading = false;
+        navigator.serviceWorker.addEventListener("controllerchange", () => {
+          if (reloading) return;
+          reloading = true;
+          window.location.reload();
+        });
+      }
     }
+    // A script from an older deploy is gone: reload once instead of showing an error.
+    const onChunkError = (e: ErrorEvent | PromiseRejectionEvent) => {
+      const reason = "reason" in e ? e.reason : e.error;
+      if (isChunkError(reason)) reloadOnce();
+    };
+    window.addEventListener("error", onChunkError);
+    window.addEventListener("unhandledrejection", onChunkError);
     // Keep data in sync between open tabs.
     const onStorage = (e: StorageEvent) => e.key === "christmas-movie-club" && useStore.persist.rehydrate();
     window.addEventListener("storage", onStorage);
@@ -45,6 +62,8 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       window.removeEventListener("beforeinstallprompt", onPrompt);
       window.removeEventListener("appinstalled", onInstalled);
       window.removeEventListener("storage", onStorage);
+      window.removeEventListener("error", onChunkError);
+      window.removeEventListener("unhandledrejection", onChunkError);
     };
   }, []);
 

@@ -1,7 +1,7 @@
 import { BookHeart, CalendarHeart, Popcorn, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { HangingBaubles, SnowHills } from "@/components/Decor";
-import { CocoaMug, SleighMoon } from "@/components/Illustrations";
+import { CocoaMug, SleighMoon, Snowman } from "@/components/Illustrations";
 import { MovieRail } from "@/components/MovieCard";
 import { SectionHead } from "@/components/Section";
 import { AdventTeaser, Featured, HeroSearch, MovieOfTheDay, WatchlistRail, WatchedThisYear } from "@/components/home/HomeClient";
@@ -80,6 +80,7 @@ export default function Home() {
         </div>
         <CocoaMug className="pointer-events-none absolute bottom-6 left-[2%] z-10 hidden w-28 -rotate-6 xl:block" />
         <SleighMoon className="pointer-events-none absolute left-[36%] top-6 z-0 hidden w-72 opacity-90 xl:block" />
+        <Snowman className="pointer-events-none absolute bottom-3 right-[3%] z-[6] hidden w-28 xl:block" />
         <SnowHills className="absolute inset-x-0 bottom-0 z-[5] h-14 sm:h-20" />
       </section>
 

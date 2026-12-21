@@ -10,6 +10,7 @@ import Poster from "@/components/Poster";
 import { ImdbBadge, RtBadge } from "@/components/Ratings";
 import { useSearch } from "@/components/SearchOverlay";
 import { SectionHead } from "@/components/Section";
+import { Santa, Snowman } from "@/components/Illustrations";
 import { Bow, Garland, Star } from "@/components/Decor";
 import { MOVIES, adventMovies, formatRuntime, moviesByIds, movieOfTheDay, pick, weightedRating } from "@/lib/movies";
 import { useStore } from "@/lib/store";
@@ -291,6 +292,8 @@ export function WatchedThisYear() {
   return (
     <section className="panel relative flex flex-col items-center gap-2 overflow-hidden px-6 pb-10 pt-14 text-center">
       <Garland count={16} className="pointer-events-none absolute inset-x-0 top-0 h-7" />
+      <Santa className="pointer-events-none absolute -bottom-2 left-4 hidden h-48 w-44 -rotate-3 md:block lg:left-12" />
+      <Snowman className="pointer-events-none absolute -bottom-2 right-4 hidden h-44 w-40 rotate-3 md:block lg:right-12" />
       <div className="script text-[30px] leading-none">Your {year} season</div>
       <div className="font-display text-[84px] leading-none text-cream-50 drop-shadow-[0_0_30px_rgba(226,192,122,.35)]">
         <span className="gold-text">{count}</span>

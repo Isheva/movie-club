@@ -401,6 +401,86 @@ export function SleighMoon({ className = "" }: P) {
   );
 }
 
+export function Santa({ className = "" }: P) {
+  return (
+    <svg viewBox="0 0 200 220" className={className} aria-hidden>
+      {/* sack */}
+      <path d="M140 120c26-6 46 20 40 56-4 22-30 30-50 22z" fill={BROWN} {...line} />
+      <path d="M140 122c-4-10 2-20 10-18" fill="none" stroke={INK} strokeWidth="3.5" strokeLinecap="round" />
+      <rect x="150" y="96" width="22" height="20" rx="2" fill={PINE} {...line} strokeWidth={3} transform="rotate(-10 161 106)" />
+      <path d="M161 96v20" stroke={GOLD} strokeWidth="4" transform="rotate(-10 161 106)" />
+      {/* legs + boots */}
+      <rect x="70" y="176" width="22" height="26" fill={RED} {...line} />
+      <rect x="104" y="176" width="22" height="26" fill={RED} {...line} />
+      <path d="M62 200h32v14H58c-4 0-4-10 4-14zM102 200h32c8 4 8 14 4 14h-36z" fill={INK} />
+      {/* body */}
+      <path d="M58 106c0-22 18-34 40-34s40 12 40 34l8 70H50z" fill={RED} {...line} />
+      <rect x="90" y="96" width="16" height="80" fill={CREAM} {...line} strokeWidth={3} />
+      <rect x="48" y="146" width="100" height="16" rx="3" fill={INK} />
+      <rect x="86" y="144" width="24" height="20" rx="3" fill={GOLD} {...line} strokeWidth={3} />
+      <rect x="93" y="150" width="10" height="8" fill={INK} />
+      <path d="M50 172h96" stroke={CREAM} strokeWidth="10" strokeLinecap="round" />
+      <path d="M50 172h96" stroke={INK} strokeWidth="2" strokeOpacity=".25" />
+      {/* arms */}
+      <path d="M60 108c-16 8-22 26-20 40" fill="none" stroke={INK} strokeWidth="20" strokeLinecap="round" />
+      <path d="M60 108c-16 8-22 26-20 40" fill="none" stroke={RED} strokeWidth="13" strokeLinecap="round" />
+      <circle cx="40" cy="150" r="9" fill={INK} />
+      <path d="M136 108c14 4 20 12 22 20" fill="none" stroke={INK} strokeWidth="20" strokeLinecap="round" />
+      <path d="M136 108c14 4 20 12 22 20" fill="none" stroke={RED} strokeWidth="13" strokeLinecap="round" />
+      <circle cx="158" cy="128" r="9" fill={INK} />
+      {/* head */}
+      <circle cx="98" cy="60" r="24" fill="#f3c9a6" {...line} />
+      <path d="M68 62c0 30 14 50 30 50s30-20 30-50c-6 6-14 8-20 4-4 6-16 6-20 0-6 4-14 2-20-4z" fill={CREAM} {...line} />
+      <path d="M84 72c6-6 12-6 14-2 2-4 8-4 14 2-6 6-22 6-28 0z" fill={CREAM} {...line} strokeWidth={3} />
+      <circle cx="98" cy="66" r="5.5" fill="#e48b7a" {...line} strokeWidth={2.5} />
+      <circle cx="88" cy="56" r="3" fill={INK} />
+      <circle cx="108" cy="56" r="3" fill={INK} />
+      <path d="M82 50c4-3 8-3 11 0M103 50c3-3 7-3 11 0" stroke={CREAM} strokeWidth="5" strokeLinecap="round" />
+      {/* hat */}
+      <path d="M72 44c2-26 26-36 46-30 14 4 24 16 28 28l-6 4c-4-8-10-12-16-12l-4 10z" fill={RED} {...line} />
+      <circle cx="146" cy="46" r="9" fill={CREAM} {...line} strokeWidth={3} />
+      <rect x="68" y="36" width="62" height="14" rx="7" fill={CREAM} {...line} />
+    </svg>
+  );
+}
+
+export function Snowman({ className = "" }: P) {
+  return (
+    <svg viewBox="0 0 200 220" className={className} aria-hidden>
+      <ellipse cx="100" cy="206" rx="78" ry="10" fill={SKY} />
+      {/* stick arms */}
+      <path d="M58 116L18 92M30 99l-10-14M34 102l-14 2" fill="none" stroke={BROWN} strokeWidth="5" strokeLinecap="round" />
+      <path d="M142 116l40-30M170 95l4-16M166 98l16 0" fill="none" stroke={BROWN} strokeWidth="5" strokeLinecap="round" />
+      {/* body */}
+      <circle cx="100" cy="164" r="44" fill={CREAM} {...line} />
+      <circle cx="100" cy="110" r="32" fill={CREAM} {...line} />
+      <path d="M70 176a34 34 0 0 0 26 26M76 120a24 24 0 0 0 16 18" fill="none" stroke={SKY} strokeWidth="6" strokeLinecap="round" />
+      {[104, 120, 158, 176].map((y) => (
+        <circle key={y} cx="100" cy={y} r="4.5" fill={INK} />
+      ))}
+      {/* head */}
+      <circle cx="100" cy="62" r="26" fill={CREAM} {...line} />
+      <circle cx="91" cy="58" r="3.5" fill={INK} />
+      <circle cx="110" cy="58" r="3.5" fill={INK} />
+      <path d="M100 64l26 6-26 4z" fill="#e8892f" {...line} strokeWidth={2.5} />
+      {[86, 93, 100, 107].map((x, i) => (
+        <circle key={x} cx={x} cy={i === 0 || i === 3 ? 76 : 79} r="2.2" fill={INK} />
+      ))}
+      {/* scarf */}
+      <path d="M74 82c14 10 38 10 52 0l2 12c-16 10-40 10-56 0z" fill={RED} {...line} />
+      <path d="M112 90l8 34-14 2-6-32z" fill={RED} {...line} />
+      <path d="M108 112l13-2M110 120l12-2" stroke={CREAM} strokeWidth="3" />
+      <path d="M84 88v8M96 90v8M108 90v8" stroke={CREAM} strokeWidth="3" />
+      {/* top hat */}
+      <rect x="70" y="36" width="60" height="9" rx="3" fill={INK} />
+      <rect x="80" y="6" width="40" height="34" rx="3" fill={INK} />
+      <rect x="80" y="28" width="40" height="8" fill={RED} />
+      <path d="M112 26c6-8 16-6 14 2-6 0-10 2-14-2z" fill={PINE} {...line} strokeWidth={2} />
+      <circle cx="112" cy="30" r="3.5" fill={RED} {...line} strokeWidth={1.5} />
+    </svg>
+  );
+}
+
 export const ILLUSTRATIONS = {
   mug: CocoaMug,
   popcorn: PopcornBucket,
@@ -414,6 +494,8 @@ export const ILLUSTRATIONS = {
   calendar: WallCalendar,
   star: StarTopper,
   sleigh: SleighMoon,
+  santa: Santa,
+  snowman: Snowman,
 };
 export type IllustrationName = keyof typeof ILLUSTRATIONS;
 

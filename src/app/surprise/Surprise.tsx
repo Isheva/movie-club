@@ -87,7 +87,7 @@ export default function Surprise() {
   return (
     <>
       <PageHero
-        art="gingerbread"
+        art="santa"
         eyebrow="Can't decide?"
         title={
           <>
