@@ -219,6 +219,7 @@ export default function Diary() {
   return (
     <>
       <PageHero
+        art="book"
         eyebrow="Memories, one film at a time"
         title={
           <>
@@ -292,7 +293,7 @@ export default function Diary() {
             </div>
 
             {diary.length === 0 ? (
-              <Empty icon="📖" title="Your diary is waiting for its first page">
+              <Empty icon="📖" title="Your diary is waiting for its first page" art="book">
                 Mark any film as watched and we&apos;ll ask if you want to remember it here — or add an entry yourself.
                 <div className="mt-4">
                   <button onClick={() => setAdding(true)} className="btn-gold">

@@ -31,7 +31,7 @@ export default function Install() {
 
   return (
     <>
-      <PageHero eyebrow="No App Store needed" title={<>Put the club on your <span className="gold-text">home screen</span></>}>
+      <PageHero eyebrow="No App Store needed" art="mug" title={<>Put the club on your <span className="gold-text">home screen</span></>}>
         Christmas Movie Club is an installable website. Add it to your phone and it opens full-screen from its own icon — your Watchlist, Diary,
         Advent Calendar and progress stay saved on the device and the catalog works offline.
       </PageHero>

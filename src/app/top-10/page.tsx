@@ -11,7 +11,7 @@ export default function TopTen() {
   const list = topTen();
   return (
     <>
-      <PageHero eyebrow="The club's ranking" title={<>Top 10 <span className="gold-text">Christmas Movies</span></>}>
+      <PageHero eyebrow="The club's ranking" art="star" title={<>Top 10 <span className="gold-text">Christmas Movies</span></>}>
         Ranked by an IMDb-style weighted rating: the IMDb score, balanced by how many people voted, so a handful of fans can&apos;t push a film to the
         top.
       </PageHero>

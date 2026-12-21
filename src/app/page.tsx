@@ -1,6 +1,7 @@
 import { BookHeart, CalendarHeart, Popcorn, Sparkles } from "lucide-react";
 import Link from "next/link";
-import { HangingBaubles, SnowHills, Sprig } from "@/components/Decor";
+import { HangingBaubles, SnowHills } from "@/components/Decor";
+import { CocoaMug, SleighMoon } from "@/components/Illustrations";
 import { MovieRail } from "@/components/MovieCard";
 import { SectionHead } from "@/components/Section";
 import { AdventTeaser, Featured, HeroSearch, MovieOfTheDay, WatchlistRail, WatchedThisYear } from "@/components/home/HomeClient";
@@ -77,7 +78,8 @@ export default function Home() {
           </div>
           <Featured />
         </div>
-        <Sprig className="pointer-events-none absolute -left-6 bottom-10 z-10 hidden w-56 rotate-[20deg] opacity-70 lg:block" />
+        <CocoaMug className="pointer-events-none absolute bottom-6 left-[2%] z-10 hidden w-28 -rotate-6 xl:block" />
+        <SleighMoon className="pointer-events-none absolute left-[36%] top-6 z-0 hidden w-72 opacity-90 xl:block" />
         <SnowHills className="absolute inset-x-0 bottom-0 z-[5] h-14 sm:h-20" />
       </section>
 
@@ -85,19 +87,19 @@ export default function Home() {
         <AdventTeaser />
 
         <section>
-          <SectionHead eyebrow="Most watched on IMDb" title="Popular Christmas Movies" href="/movies/?sort=popularity" />
+          <SectionHead eyebrow="Most watched on IMDb" title="Popular Christmas Movies" art="popcorn" href="/movies/?sort=popularity" />
           <MovieRail movies={popular()} />
         </section>
 
         <MovieOfTheDay />
 
         <section>
-          <SectionHead eyebrow="2019 – today" title="New Christmas Discoveries" href="/movies/?sort=newest" />
+          <SectionHead eyebrow="2019 – today" title="New Christmas Discoveries" art="gingerbread" href="/movies/?sort=newest" />
           <MovieRail movies={newDiscoveries()} />
         </section>
 
         <section>
-          <SectionHead eyebrow="Timeless" title="Christmas Classics" href="/movies/?mood=classic" />
+          <SectionHead eyebrow="Timeless" title="Christmas Classics" art="tv" href="/movies/?mood=classic" />
           <MovieRail movies={classics()} />
         </section>
 
@@ -154,7 +156,7 @@ export default function Home() {
       <section className="on-dark wrapping relative mt-20 py-16 sm:py-20">
         <div className="edge-top" />
         <div className="container-x">
-          <SectionHead eyebrow="Underrated & international" title="Hidden Gems" href="/hidden-gems/" />
+          <SectionHead eyebrow="Underrated & international" title="Hidden Gems" art="globe" href="/hidden-gems/" />
           <MovieRail movies={hiddenGems().slice(0, 14)} />
         </div>
         <div className="edge-bottom" />

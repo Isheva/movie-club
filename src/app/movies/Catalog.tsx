@@ -199,7 +199,7 @@ export default function Catalog() {
 
   return (
     <>
-      <PageHero eyebrow={`${MOVIES.length} films · 1940 – today`} title="The Christmas Catalog">
+      <PageHero eyebrow={`${MOVIES.length} films · 1940 – today`} title="The Christmas Catalog" art="popcorn">
         From golden-age Hollywood to Scandinavian fairy tales — filter by mood, decade, rating and more.
       </PageHero>
 
@@ -285,7 +285,7 @@ export default function Catalog() {
             {results.length ? (
               <MovieGrid movies={results} />
             ) : (
-              <Empty icon="🎄" title="No movies under this tree">
+              <Empty icon="🎄" title="No movies under this tree" art="globe">
                 Try removing a filter or two.{" "}
                 <button onClick={clear} className="text-gold-300 underline">
                   Clear all filters

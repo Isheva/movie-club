@@ -261,7 +261,7 @@ export function WatchlistRail() {
   const movies = moviesByIds(ids);
   return (
     <section>
-      <SectionHead eyebrow="Saved for later" title="Your Watchlist" href={movies.length ? "/watchlist/" : undefined} />
+      <SectionHead eyebrow="Saved for later" title="Your Watchlist" art="stocking" href={movies.length ? "/watchlist/" : undefined} />
       {!hydrated ? (
         <div className="skeleton h-40 rounded-3xl" />
       ) : movies.length ? (

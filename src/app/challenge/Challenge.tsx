@@ -176,6 +176,7 @@ export default function Challenge() {
   return (
     <>
       <PageHero
+        art="calendar"
         eyebrow="One film a day · 1–24"
         title={
           <>

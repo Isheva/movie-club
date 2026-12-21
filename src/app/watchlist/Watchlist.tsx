@@ -82,14 +82,14 @@ export default function Watchlist() {
 
   return (
     <>
-      <PageHero eyebrow="Saved for December" title={<>My <span className="gold-text">Watchlist</span></>}>
+      <PageHero eyebrow="Saved for December" art="stocking" title={<>My <span className="gold-text">Watchlist</span></>}>
         Everything you want to watch this season — rate it, leave yourself notes and tick it off as you go.
       </PageHero>
       <div className="container-x">
         {shared.length > 0 && <SharedImport ids={shared} />}
 
         {all.length === 0 ? (
-          <Empty icon="🎁" title="Your Watchlist is empty">
+          <Empty icon="🎁" title="Your Watchlist is empty" art="stocking">
             Tap the bookmark on any movie to save it here.{" "}
             <Link href="/movies/" className="text-gold-300 underline">
               Browse the catalog

@@ -66,6 +66,7 @@ export default function MovieNight() {
   return (
     <>
       <PageHero
+        art="tv"
         eyebrow="Popcorn · blanket · hot chocolate"
         title={
           <>

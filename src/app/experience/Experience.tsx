@@ -68,6 +68,7 @@ export default function Experience() {
   return (
     <>
       <PageHero
+        art="wreath"
         eyebrow={`Christmas ${year}`}
         title={
           <>

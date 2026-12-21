@@ -153,6 +153,7 @@ export default function Advent() {
   return (
     <>
       <PageHero
+        art="gifts"
         eyebrow={st.mode === "demo" ? "Demo mode · all doors unlocked" : `December ${st.year}`}
         title={
           <>
