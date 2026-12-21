@@ -1,0 +1,5403 @@
+{
+ "syncedAt": "2026-12-21T07:28:03.662Z",
+ "imdbDatasetDate": "2026-12-21",
+ "sources": {
+  "tmdb": false,
+  "omdb": false,
+  "watchRegion": "BG"
+ },
+ "movies": [
+  {
+   "id": "the-shop-around-the-corner",
+   "title": "The Shop Around the Corner",
+   "originalTitle": "The Shop Around the Corner",
+   "year": 1940,
+   "runtime": 99,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Drama"
+   ],
+   "directors": [
+    "Ernst Lubitsch"
+   ],
+   "cast": [
+    "Margaret Sullavan",
+    "James Stewart",
+    "Frank Morgan",
+    "Joseph Schildkraut",
+    "Felix Bressart",
+    "William Tracy",
+    "Edwin Maxwell",
+    "Charles Halton"
+   ],
+   "overview": "The Shop Around the Corner is a 1940 American romantic film produced and directed by Ernst Lubitsch starring Margaret Sullavan, James Stewart, Frank Morgan, and Joseph Schildkraut. The screenplay by Samson Raphaelson is based on the 1937 Hungarian play Parfumerie by Miklós László.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0033045",
+   "imdbRating": 8,
+   "imdbVotes": 45967,
+   "rtTomatometer": "99%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-10-31",
+   "tmdbId": 20334,
+   "wikidataId": "Q782751",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Shop_Around_the_Corner",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "classic",
+    "cozy"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "remember-the-night",
+   "title": "Remember the Night",
+   "originalTitle": "Remember the Night",
+   "year": 1940,
+   "runtime": 94,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Drama"
+   ],
+   "directors": [
+    "Mitchell Leisen"
+   ],
+   "cast": [
+    "Barbara Stanwyck",
+    "Fred MacMurray",
+    "Beulah Bondi",
+    "Charles Arnt",
+    "Charles Waldron",
+    "Elizabeth Patterson",
+    "Fred Toones",
+    "Georgia Caine"
+   ],
+   "overview": "Remember the Night is a 1940 American Christmas romantic comedy trial film directed by Mitchell Leisen and starring Barbara Stanwyck and Fred MacMurray. The film was written by Preston Sturges and was the last of his scripts shot by another director, as Sturges began his own directorial career the same year with The Great McGinty.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0032981",
+   "imdbRating": 7.5,
+   "imdbVotes": 8843,
+   "rtTomatometer": "100%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-02-04",
+   "tmdbId": 29617,
+   "wikidataId": "Q2404100",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Remember_the_Night",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "classic",
+    "emotional"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "holiday-inn",
+   "title": "Holiday Inn",
+   "originalTitle": "Holiday Inn",
+   "year": 1942,
+   "runtime": 100,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Musical"
+   ],
+   "directors": [
+    "Mark Sandrich"
+   ],
+   "cast": [
+    "Bing Crosby",
+    "Fred Astaire",
+    "Walter Abel",
+    "Irving Berlin",
+    "Donald Brown",
+    "Julia Faye",
+    "Mildred Harris",
+    "Douglas MacArthur"
+   ],
+   "overview": "Holiday Inn is a 1942 American Christmas musical comedy-drama film starring Bing Crosby and Fred Astaire, with Marjorie Reynolds, Virginia Dale, and Walter Abel. It was directed by Mark Sandrich with music by Irving Berlin. The composer wrote twelve songs specifically for the film, the best known being \"White Christmas\". The film features a complete reuse of the song \"Easter Parade\", written by Berlin for the 1933 Broadway revue As Thousands Cheer and used as a highlight of the 1948 film Easter Parade, starring Astaire and Judy Garland.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0034862",
+   "imdbRating": 7.3,
+   "imdbVotes": 20122,
+   "rtTomatometer": "100%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-11-22",
+   "tmdbId": 13485,
+   "wikidataId": "Q1431567",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Holiday_Inn_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "romantic",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "meet-me-in-st-louis",
+   "title": "Meet Me in St. Louis",
+   "originalTitle": "Meet Me in St. Louis",
+   "year": 1944,
+   "runtime": 113,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Musical",
+    "Drama"
+   ],
+   "directors": [
+    "Vincente Minnelli"
+   ],
+   "cast": [
+    "Judy Garland",
+    "Margaret O'Brien",
+    "Mary Astor",
+    "Lucille Bremer",
+    "Tom Drake",
+    "Marjorie Main",
+    "Leon Ames",
+    "Harry Davenport"
+   ],
+   "overview": "Meet Me in St. Louis is a 1944 American musical film in Technicolor made by Metro-Goldwyn-Mayer. Divided into a series of seasonal vignettes, starting with Summer 1903, it relates the story of a year in the life of the Smith family in St. Louis leading up to the opening of the Louisiana Purchase Exposition (most commonly referred to as the World's Fair) in the spring of 1904. The film stars Judy Garland, Margaret O'Brien, Mary Astor, Lucille Bremer, Tom Drake, Leon Ames, Marjorie Main, Harry Davenport, June Lockhart, and Joan Carroll.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0037059",
+   "imdbRating": 7.5,
+   "imdbVotes": 31993,
+   "rtTomatometer": "100%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-01-19",
+   "tmdbId": 909,
+   "wikidataId": "Q1066873",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Meet_Me_in_St._Louis",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "family",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "christmas-in-connecticut",
+   "title": "Christmas in Connecticut",
+   "originalTitle": "Christmas in Connecticut",
+   "year": 1945,
+   "runtime": 102,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Peter Godfrey"
+   ],
+   "cast": [
+    "Barbara Stanwyck",
+    "Dennis Morgan",
+    "Sydney Greenstreet",
+    "Glenn Ford",
+    "George Macready",
+    "Frank Jenks",
+    "Fred Kelsey",
+    "Joyce Compton"
+   ],
+   "overview": "Christmas in Connecticut is a 1945 American Christmas romantic comedy film directed by Peter Godfrey and starring Barbara Stanwyck, Dennis Morgan, and Sydney Greenstreet, with Reginald Gardiner, S. Z. Sakall, and Robert Shayne in supporting roles. It follows an unmarried city magazine writer who pretends to be a farm wife and mother for the sake of her popular lifestyle column, and falls in love with a returning war hero while hosting him for a Christmas holiday.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0037595",
+   "imdbRating": 7.3,
+   "imdbVotes": 14384,
+   "rtTomatometer": "89%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-02-26",
+   "tmdbId": 13669,
+   "wikidataId": "Q2966030",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Christmas_in_Connecticut",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "romantic",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "it-s-a-wonderful-life",
+   "title": "It's a Wonderful Life",
+   "originalTitle": "It's a Wonderful Life",
+   "year": 1946,
+   "runtime": 125,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Fantasy",
+    "Drama"
+   ],
+   "directors": [
+    "Frank Capra"
+   ],
+   "cast": [
+    "James Stewart",
+    "Donna Reed",
+    "Lionel Barrymore",
+    "Henry Travers",
+    "Thomas Mitchell",
+    "Samuel S. Hinds",
+    "Beulah Bondi",
+    "H. B. Warner"
+   ],
+   "overview": "It's a Wonderful Life is a 1946 American Christmas film directed, produced, and co-written by Frank Capra. It is based on the short story and booklet \"The Greatest Gift\", self-published by Philip Van Doren Stern in 1943, which itself is loosely based on the 1843 Charles Dickens novella A Christmas Carol. The film stars James Stewart as George Bailey, a man who has given up his personal dreams to help others in his community and whose intended suicide on Christmas Eve brings about the intervention of his guardian angel, Clarence Odbody, played by Henry Travers.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0038650",
+   "imdbRating": 8.6,
+   "imdbVotes": 566643,
+   "rtTomatometer": "94%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-16",
+   "tmdbId": 1585,
+   "wikidataId": "Q204191",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "emotional",
+    "magical"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "miracle-on-34th-street-1947",
+   "title": "Miracle on 34th Street",
+   "originalTitle": "Miracle on 34th Street",
+   "year": 1947,
+   "runtime": 96,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Fantasy",
+    "Drama",
+    "Comedy"
+   ],
+   "directors": [
+    "George Seaton"
+   ],
+   "cast": [
+    "Maureen O'Hara",
+    "John Payne",
+    "Natalie Wood",
+    "Edmund Gwenn",
+    "Porter Hall",
+    "Gene Lockhart",
+    "William Frawley",
+    "Philip Tonge"
+   ],
+   "overview": "Miracle on 34th Street (initially released as The Big Heart in the United Kingdom) is a 1947 American Christmas comedy-drama film released by 20th Century-Fox, written and directed by George Seaton and based on a story by Valentine Davies. It stars Maureen O'Hara, John Payne, Natalie Wood, and Edmund Gwenn. The story takes place between Thanksgiving and Christmas in New York City, and focuses on the effect of a department store Santa Claus who claims to be the real Santa.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0039628",
+   "imdbRating": 7.9,
+   "imdbVotes": 61319,
+   "rtTomatometer": "96%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2022-12-27",
+   "tmdbId": 11881,
+   "wikidataId": "Q1467214",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "family",
+    "magical"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "the-bishop-s-wife",
+   "title": "The Bishop's Wife",
+   "originalTitle": "The Bishop's Wife",
+   "year": 1947,
+   "runtime": 109,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Fantasy",
+    "Drama"
+   ],
+   "directors": [
+    "Henry Koster"
+   ],
+   "cast": [
+    "Cary Grant",
+    "Loretta Young",
+    "David Niven",
+    "Monty Woolley",
+    "James Gleason",
+    "Gladys Cooper",
+    "Elsa Lanchester",
+    "Tito Vuolo"
+   ],
+   "overview": "The Bishop's Wife is a 1947 American Christmas romantic fantasy comedy film directed by Henry Koster, starring Cary Grant, Loretta Young and David Niven. The plot is about an angel who helps a bishop with his problems. The film was adapted by Leonardo Bercovici and Robert E. Sherwood from the 1928 novel of the same name by Robert Nathan. It was remade in 1996 as The Preacher's Wife starring Denzel Washington, Whitney Houston, and Courtney B.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0039190",
+   "imdbRating": 7.6,
+   "imdbVotes": 24623,
+   "rtTomatometer": "85%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-01-30",
+   "tmdbId": 19490,
+   "wikidataId": "Q1436798",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Bishop%27s_Wife",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "romantic",
+    "magical"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "scrooge-1951",
+   "title": "Scrooge",
+   "originalTitle": "Scrooge",
+   "year": 1951,
+   "runtime": 86,
+   "countries": [
+    "United Kingdom"
+   ],
+   "genres": [
+    "Fantasy",
+    "Family",
+    "Drama"
+   ],
+   "directors": [
+    "Brian Desmond Hurst"
+   ],
+   "cast": [
+    "Alastair Sim",
+    "Mervyn Johns",
+    "Hermione Baddeley",
+    "Jack Warner",
+    "Kathleen Harrison",
+    "Michael Hordern",
+    "George Cole",
+    "Peter Bull"
+   ],
+   "overview": "Scrooge (released as A Christmas Carol in the United States) is a 1951 British Christmas fantasy drama film based on the 1843 novella A Christmas Carol by Charles Dickens. It stars Alastair Sim as Ebenezer Scrooge, and was produced and directed by Brian Desmond Hurst, with a screenplay by Noel Langley. It also features Michael Hordern, Kathleen Harrison, George Cole, Hermione Baddeley, Mervyn Johns, Clifford Mollison, Jack Warner, Ernest Thesiger, and Patrick Macnee.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0044008",
+   "imdbRating": 8.1,
+   "imdbVotes": 30030,
+   "rtTomatometer": "85%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-06",
+   "tmdbId": 13188,
+   "wikidataId": "Q1058952",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Scrooge_(1951_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "emotional",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-lemon-drop-kid",
+   "title": "The Lemon Drop Kid",
+   "originalTitle": "The Lemon Drop Kid",
+   "year": 1951,
+   "runtime": 88,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Sidney Lanfield",
+    "Frank Tashlin"
+   ],
+   "cast": [
+    "Bob Hope",
+    "Marilyn Maxwell",
+    "Lloyd Nolan",
+    "Jane Darwell",
+    "Andrea King",
+    "Fred Clark",
+    "Jay C. Flippen",
+    "William Frawley"
+   ],
+   "overview": "The Lemon Drop Kid is a 1951 American comedy film starring Bob Hope and Marilyn Maxwell that is based on the short story of the same name written by Damon Runyon. Although Sidney Lanfield is credited as the director, Frank Tashlin is believed to have finished the film. The story had previously been adapted as a 1934 film of the same title.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0043733",
+   "imdbRating": 7,
+   "imdbVotes": 2584,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 24512,
+   "wikidataId": "Q7746905",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Lemon_Drop_Kid",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "white-christmas",
+   "title": "White Christmas",
+   "originalTitle": "White Christmas",
+   "year": 1954,
+   "runtime": 115,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Musical",
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Michael Curtiz"
+   ],
+   "cast": [
+    "Bing Crosby",
+    "Danny Kaye",
+    "Rosemary Clooney",
+    "Vera-Ellen",
+    "Dean Jagger",
+    "Mary Wickes",
+    "Sig Ruman",
+    "George Chakiris"
+   ],
+   "overview": "White Christmas is a 1954 American Christmas musical film directed by Michael Curtiz and starring Bing Crosby, Danny Kaye, Rosemary Clooney, and Vera-Ellen. Filmed in Technicolor, it features the songs of Irving Berlin, including a new version of the title song, \"White Christmas\", introduced by Crosby in the 1942 film Holiday Inn.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0047673",
+   "imdbRating": 7.6,
+   "imdbVotes": 58636,
+   "rtTomatometer": "76%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-29",
+   "tmdbId": 13368,
+   "wikidataId": "Q1570133",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Christmas_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "romantic",
+    "cozy"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "we-re-no-angels",
+   "title": "We're No Angels",
+   "originalTitle": "We're No Angels",
+   "year": 1955,
+   "runtime": 106,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Thriller"
+   ],
+   "directors": [
+    "Michael Curtiz"
+   ],
+   "cast": [
+    "Humphrey Bogart",
+    "Peter Ustinov",
+    "Aldo Ray",
+    "Joan Bennett",
+    "Basil Rathbone",
+    "Leo G. Carroll",
+    "Gloria Talbott",
+    "John Baer"
+   ],
+   "overview": "We're No Angels is a 1955 American Christmas comedy film directed by Michael Curtiz, starring Humphrey Bogart, Peter Ustinov, Aldo Ray, Joan Bennett, Basil Rathbone, Leo G. Carroll, and Gloria Talbott. Shot in both VistaVision and Technicolor, the film was a Paramount Pictures release.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0048801",
+   "imdbRating": 7.3,
+   "imdbVotes": 12471,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 5996,
+   "wikidataId": "Q1539276",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/We%27re_No_Angels_(1955_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "the-apartment",
+   "title": "The Apartment",
+   "originalTitle": "The Apartment",
+   "year": 1960,
+   "runtime": 125,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Drama"
+   ],
+   "directors": [
+    "Billy Wilder"
+   ],
+   "cast": [
+    "Jack Lemmon",
+    "Shirley MacLaine",
+    "Fred MacMurray",
+    "Ray Walston",
+    "David Lewis",
+    "Edie Adams",
+    "Jack Kruschen",
+    "Joan Shawlee"
+   ],
+   "overview": "The Apartment is a 1960 American romantic comedy film directed and produced by Billy Wilder from a screenplay he co-wrote with I. A. L. Diamond. Jack Lemmon stars as an insurance clerk who, in hopes of climbing the corporate ladder, allows his superiors to use his Upper West Side apartment to conduct their extramarital affairs. He becomes attracted to an elevator operator (Shirley MacLaine) in his office building, unaware that she is having an affair with the head of personnel (Fred MacMurray).",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0053604",
+   "imdbRating": 8.3,
+   "imdbVotes": 225473,
+   "rtTomatometer": "94%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-08-02",
+   "tmdbId": 284,
+   "wikidataId": "Q270510",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Apartment",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "romantic",
+    "emotional"
+   ],
+   "tags": []
+  },
+  {
+   "id": "babes-in-toyland",
+   "title": "Babes in Toyland",
+   "originalTitle": "Babes in Toyland",
+   "year": 1961,
+   "runtime": 105,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Musical",
+    "Fantasy",
+    "Family"
+   ],
+   "directors": [
+    "Jack Donohue"
+   ],
+   "cast": [
+    "Ray Bolger",
+    "Tommy Sands",
+    "Annette Funicello",
+    "Ed Wynn",
+    "Gene Sheldon",
+    "Henry Calvin",
+    "Kevin Corcoran",
+    "Tommy Kirk"
+   ],
+   "overview": "Babes in Toyland is a 1961 American Christmas musical fantasy film directed by Jack Donohue and produced by Walt Disney Productions. It stars Ray Bolger as Barnaby, Tommy Sands as Tom Piper, Annette Funicello as Mary Contrary, and Ed Wynn as the Toymaker.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0054649",
+   "imdbRating": 6.1,
+   "imdbVotes": 5329,
+   "rtTomatometer": "36%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-04-20",
+   "tmdbId": 32611,
+   "wikidataId": "Q2877834",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Babes_in_Toyland_(1961_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "family",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "rudolph-the-red-nosed-reindeer",
+   "title": "Rudolph the Red-Nosed Reindeer",
+   "originalTitle": "Rudolph the Red-Nosed Reindeer",
+   "year": 1964,
+   "runtime": 53,
+   "countries": [
+    "United States",
+    "Canada",
+    "Japan"
+   ],
+   "genres": [
+    "Musical",
+    "Animation"
+   ],
+   "directors": [
+    "Larry Roemer"
+   ],
+   "cast": [],
+   "overview": "Rudolph the Red-Nosed Reindeer is a 1964 stop motion Christmas animated television special produced by Videocraft International, Ltd. (later named Rankin/Bass). It first aired December 6, 1964, on the NBC television network in the United States and was sponsored by General Electric under the umbrella title of The General Electric Fantasy Hour. The special was based on the 1949 Johnny Marks song \"Rudolph, the Red-Nosed Reindeer\" which was itself based on the poem of the same name written in 1939 by Marks's brother-in-law, Robert L.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0058536",
+   "imdbRating": 8,
+   "imdbVotes": 43613,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 13382,
+   "wikidataId": "Q726898",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer_(TV_special)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "classic",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "a-charlie-brown-christmas",
+   "title": "A Charlie Brown Christmas",
+   "originalTitle": "A Charlie Brown Christmas",
+   "year": 1965,
+   "runtime": 25,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Family",
+    "Musical",
+    "Animation"
+   ],
+   "directors": [
+    "Bill Melendez"
+   ],
+   "cast": [],
+   "overview": "A Charlie Brown Christmas is a 1965 American animated television special. It is the first TV special based on the comic strip Peanuts, by Charles M. Schulz, and features the voices of Peter Robbins, Christopher Shea, Kathy Steinberg, Tracy Stratford, and Bill Melendez. Produced by Lee Mendelson and directed by Melendez, the program made its debut on the CBS television network on December 9, 1965, four days after it was broadcast in Canada.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0059026",
+   "imdbRating": 8.3,
+   "imdbVotes": 52173,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 13187,
+   "wikidataId": "Q1393337",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Charlie_Brown_Christmas",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "classic",
+    "cozy"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "how-the-grinch-stole-christmas-1966",
+   "title": "How the Grinch Stole Christmas!",
+   "originalTitle": "Dr. Seuss' How the Grinch Stole Christmas!",
+   "year": 1966,
+   "runtime": 25,
+   "countries": [
+    "United States"
+   ],
+   "genres": [],
+   "directors": [
+    "Chuck Jones"
+   ],
+   "cast": [
+    "Boris Karloff"
+   ],
+   "overview": "How the Grinch Stole Christmas! (also known as Dr. Seuss' How the Grinch Stole Christmas!) is a 1966 American animated television special, directed and co-produced by Chuck Jones. Based on the children's book of the same name by Dr. Seuss, the special features the voice of Boris Karloff (who also narrated the special) as the Grinch. It tells the story of the Grinch, who tries to ruin Christmas for the townsfolk of Whoville below his mountain hideaway.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0060345",
+   "imdbRating": 8.3,
+   "imdbVotes": 67812,
+   "rtTomatometer": "100%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-11-15",
+   "tmdbId": 13377,
+   "wikidataId": "Q251801",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/How_the_Grinch_Stole_Christmas!_(TV_special)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "classic",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "frosty-the-snowman",
+   "title": "Frosty the Snowman",
+   "originalTitle": "Frosty the Snowman",
+   "year": 1969,
+   "runtime": 25,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Family",
+    "Fantasy",
+    "Animation"
+   ],
+   "directors": [
+    "Jules Bass"
+   ],
+   "cast": [],
+   "overview": "Frosty the Snowman is a 1969 American animated Christmas television special produced by Rankin/Bass Productions. It is the first television special featuring the character Frosty the Snowman, based on the Walter E. Rollins and Steve Nelson song of the same name. The special first aired on December 7, 1969, on the CBS television network in the United States, airing immediately after the fifth showing of A Charlie Brown Christmas, both scoring high ratings.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0064349",
+   "imdbRating": 7.3,
+   "imdbVotes": 25436,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 13675,
+   "wikidataId": "Q5506238",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Frosty_the_Snowman_(TV_special)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "classic",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-year-without-a-santa-claus",
+   "title": "The Year Without a Santa Claus",
+   "originalTitle": "The Year Without a Santa Claus",
+   "year": 1974,
+   "runtime": 51,
+   "countries": [
+    "United States"
+   ],
+   "genres": [],
+   "directors": [
+    "Jules Bass",
+    "Arthur Rankin Jr."
+   ],
+   "cast": [],
+   "overview": "The Year Without a Santa Claus is a 1974 stop-motion animated Christmas television special produced by Rankin/Bass Productions. The story is based on Phyllis McGinley's 1956 book. It is narrated by Shirley Booth (her final acting credit before her retirement from acting) and stars the voices of Mickey Rooney, Dick Shawn and George S. Irving. It was originally broadcast on December 10, 1974, on ABC.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0072424",
+   "imdbRating": 7.7,
+   "imdbVotes": 13995,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 13397,
+   "wikidataId": "Q7776580",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Year_Without_a_Santa_Claus",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "classic",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-snowman",
+   "title": "The Snowman",
+   "originalTitle": "The Snowman",
+   "year": 1982,
+   "runtime": 26,
+   "countries": [
+    "United Kingdom"
+   ],
+   "genres": [],
+   "directors": [
+    "Dianne Jackson"
+   ],
+   "cast": [],
+   "overview": "The Snowman is a 1982 British animated television special and symphonic poem based on Raymond Briggs's 1978 picture book The Snowman. It was directed by Dianne Jackson for Channel 4. It was first shown on 26 December 1982, and was an immediate success. It was nominated for Best Animated Short Film at the 55th Academy Awards and won a BAFTA TV Award.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0084701",
+   "imdbRating": 8.2,
+   "imdbVotes": 19778,
+   "rtTomatometer": "80%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-11-27",
+   "tmdbId": 13396,
+   "wikidataId": "Q1196717",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Snowman",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical",
+    "emotional"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "mickey-s-christmas-carol",
+   "title": "Mickey's Christmas Carol",
+   "originalTitle": "Mickey's Christmas Carol",
+   "year": 1983,
+   "runtime": 25,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Animation"
+   ],
+   "directors": [
+    "Burny Mattinson"
+   ],
+   "cast": [],
+   "overview": "Mickey's Christmas Carol is a 1983 American animated Christmas fantasy drama featurette, directed and produced by Burny Mattinson. The cartoon is an adaptation of Charles Dickens's 1843 novella A Christmas Carol, and stars Scrooge McDuck as Ebenezer Scrooge. The rest of the cast was filled mostly using characters from pre-existing Disney animated properties; notably from the Mickey Mouse universe, Jiminy Cricket from Pinocchio (1940), The Adventures of Ichabod and Mr.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0085936",
+   "imdbRating": 8,
+   "imdbVotes": 18615,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 14813,
+   "wikidataId": "Q1539739",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mickey%27s_Christmas_Carol",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "classic",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "scrooge-1970",
+   "title": "Scrooge",
+   "originalTitle": "Scrooge",
+   "year": 1970,
+   "runtime": 113,
+   "countries": [
+    "United Kingdom"
+   ],
+   "genres": [
+    "Musical",
+    "Fantasy",
+    "Drama"
+   ],
+   "directors": [
+    "Ronald Neame"
+   ],
+   "cast": [
+    "Albert Finney",
+    "Alec Guinness",
+    "Edith Evans",
+    "Kenneth More",
+    "Laurence Naismith",
+    "David Collings",
+    "Gordon Jackson",
+    "Kay Walsh"
+   ],
+   "overview": "Scrooge is a 1970 musical film adaptation of Charles Dickens' A Christmas Carol (1843). It was directed by Ronald Neame, and starred Albert Finney as Ebenezer Scrooge. The film's score was composed by Leslie Bricusse and arranged and conducted by Ian Fraser.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0066344",
+   "imdbRating": 7.5,
+   "imdbVotes": 14486,
+   "rtTomatometer": "74%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-12-16",
+   "tmdbId": 13765,
+   "wikidataId": "Q2249404",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Scrooge_(1970_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "family",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "three-wishes-for-cinderella",
+   "title": "Three Wishes for Cinderella",
+   "originalTitle": "Tři oříšky pro Popelku",
+   "year": 1973,
+   "runtime": 82,
+   "countries": [
+    "Czechoslovakia",
+    "West Germany",
+    "East Germany",
+    "Germany"
+   ],
+   "genres": [
+    "Fantasy",
+    "Romance",
+    "Comedy"
+   ],
+   "directors": [
+    "Václav Vorlíček"
+   ],
+   "cast": [
+    "Libuše Šafránková",
+    "Pavel Trávníček",
+    "Carola Braunbock",
+    "Rolf Hoppe",
+    "Karin Lesch",
+    "Holger Eckert",
+    "Ostara Körner",
+    "Erika Stiska"
+   ],
+   "overview": "Three Wishes for Cinderella (Czech: Tři oříšky pro Popelku; German: Drei Haselnüsse für Aschenbrödel, also called in English Three Hazelnuts for Cinderella or Three Gifts for Cinderella) is a 1973 Czechoslovak-East German film based on the folk tale of Cinderella.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0070832",
+   "imdbRating": 7.6,
+   "imdbVotes": 14016,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 8703,
+   "wikidataId": "Q140447",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Three_Wishes_for_Cinderella_(1973_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "magical",
+    "classic"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "black-christmas",
+   "title": "Black Christmas",
+   "originalTitle": "Black Christmas",
+   "year": 1974,
+   "runtime": 98,
+   "countries": [
+    "Canada"
+   ],
+   "genres": [
+    "Horror"
+   ],
+   "directors": [
+    "Bob Clark"
+   ],
+   "cast": [
+    "Olivia Hussey",
+    "Keir Dullea",
+    "Margot Kidder",
+    "John Saxon",
+    "Andrea Martin",
+    "Doug McGrath",
+    "John Rutter",
+    "Lynne Griffin"
+   ],
+   "overview": "Black Christmas is a 1974 Canadian Christmas horror film produced and directed by Bob Clark. It stars Olivia Hussey, Keir Dullea, Margot Kidder, and John Saxon. The story follows a group of sorority sisters who receive threatening phone calls and are eventually stalked and murdered by a killer during the Christmas season.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0071222",
+   "imdbRating": 7.1,
+   "imdbVotes": 58218,
+   "rtTomatometer": "71%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-01-30",
+   "tmdbId": 16938,
+   "wikidataId": "Q783069",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_Christmas_(1974_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-irony-of-fate",
+   "title": "The Irony of Fate",
+   "originalTitle": "Ирония судьбы, или С лёгким паром!",
+   "year": 1975,
+   "runtime": 184,
+   "countries": [
+    "Soviet Union"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Eldar Ryazanov"
+   ],
+   "cast": [
+    "Andrey Myagkov",
+    "Barbara Brylska",
+    "Yury Yakovlev",
+    "Alexander Belyavsky",
+    "Georgi Burkov",
+    "Eldar Ryazanov",
+    "Valentina Talyzina",
+    "Lyubov Dobrzhanskaya"
+   ],
+   "overview": "The Irony of Fate, or Enjoy Your Bath!, usually shortened to The Irony of Fate, is a 1975 Soviet romantic comedy television film directed by Eldar Ryazanov and starring Andrey Myagkov, Barbara Brylska, Yury Yakovlev, and Lyubov Dobrzhanskaya. The screenplay was written by Emil Braginsky and Ryazanov, loosely based on the director's 1971 play, Once on New Year's Eve (Russian: Однажды в новогоднюю ночь).",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0073179",
+   "imdbRating": 8,
+   "imdbVotes": 15344,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 43430,
+   "wikidataId": "Q913426",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Irony_of_Fate",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "classic",
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "little-lord-fauntleroy",
+   "title": "Little Lord Fauntleroy",
+   "originalTitle": "Little Lord Fauntleroy",
+   "year": 1980,
+   "runtime": 99,
+   "countries": [
+    "United Kingdom",
+    "Australia"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "directors": [
+    "Jack Gold"
+   ],
+   "cast": [
+    "Ricky Schroder",
+    "Alec Guinness",
+    "Colin Blakely",
+    "Connie Booth",
+    "Patrick Stewart",
+    "Bill Nighy",
+    "Eric Porter",
+    "Rachel Kempson"
+   ],
+   "overview": "Little Lord Fauntleroy is a 1980 British family drama television film directed by Jack Gold and adapted by Blanche Hanalis from Frances Hodgson Burnett's 1886 children's novel of the same name. The film stars Alec Guinness, Ricky Schroder, Eric Porter, Connie Booth, and Colin Blakely.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0081062",
+   "imdbRating": 7.5,
+   "imdbVotes": 6337,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 38602,
+   "wikidataId": "Q571167",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_Lord_Fauntleroy_(1980_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "emotional",
+    "classic"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "fanny-and-alexander",
+   "title": "Fanny and Alexander",
+   "originalTitle": "Fanny och Alexander",
+   "year": 1982,
+   "runtime": 188,
+   "countries": [
+    "France",
+    "Germany",
+    "Sweden"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Ingmar Bergman"
+   ],
+   "cast": [
+    "Börje Ahlstedt",
+    "Anna Bergman",
+    "Gunn Wållgren",
+    "Kristina Adolphson",
+    "Erland Josephson",
+    "Mats Bergman",
+    "Jarl Kulle",
+    "Lena Olin"
+   ],
+   "overview": "Fanny and Alexander (Swedish: Fanny och Alexander) is a 1982 period drama film written and directed by Ingmar Bergman. The plot focuses on two siblings and their large family in Uppsala, Sweden during the first decade of the twentieth century. Following the death of the children's father (Allan Edwall), their mother (Ewa Fröling) remarries a prominent bishop (Jan Malmsjö) who becomes abusive towards Alexander for his vivid imagination.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0083922",
+   "imdbRating": 8.1,
+   "imdbVotes": 72395,
+   "rtTomatometer": "100%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-01-20",
+   "tmdbId": 5961,
+   "wikidataId": "Q165651",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fanny_and_Alexander",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "emotional",
+    "dark",
+    "classic"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "le-pere-noel-est-une-ordure",
+   "title": "Le Père Noël est une ordure",
+   "originalTitle": "Le père Noël est une ordure",
+   "year": 1982,
+   "runtime": 88,
+   "countries": [
+    "France"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Jean-Marie Poiré"
+   ],
+   "cast": [
+    "Thierry Lhermitte",
+    "Gérard Jugnot",
+    "Christian Clavier",
+    "Anémone",
+    "Josiane Balasko",
+    "Marie-Anne Chazel",
+    "Michel Blanc",
+    "Martin Lamotte"
+   ],
+   "overview": "Santa Claus Is a Stinker (French: Le père Noël est une ordure, lit. 'Father Christmas is a scumbag', or 'Father Christmas is a shit') is a French comedy play created in 1979 by the troupe Le Splendid and turned into a film directed by Jean-Marie Poiré in 1982.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0084555",
+   "imdbRating": 7.4,
+   "imdbVotes": 11792,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 14645,
+   "wikidataId": "Q1156447",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Claus_Is_a_Stinker",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "dark"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "a-christmas-story",
+   "title": "A Christmas Story",
+   "originalTitle": "A Christmas Story",
+   "year": 1983,
+   "runtime": 93,
+   "countries": [
+    "United States",
+    "Canada"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Bob Clark"
+   ],
+   "cast": [
+    "Peter Billingsley",
+    "Darren McGavin",
+    "Melinda Dillon",
+    "Zack Ward",
+    "Bob Clark",
+    "Ian Petrella"
+   ],
+   "overview": "A Christmas Story is a 1983 Christmas comedy film directed by Bob Clark and based on the 1966 book In God We Trust: All Others Pay Cash by Jean Shepherd, with some elements from his 1971 book Wanda Hickey's Night of Golden Memories and Other Disasters. It stars Melinda Dillon, Darren McGavin, and Peter Billingsley, and follows a young boy and his family's misadventures during Christmastime in 1940.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0085334",
+   "imdbRating": 7.9,
+   "imdbVotes": 182192,
+   "rtTomatometer": "89%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-06",
+   "tmdbId": 850,
+   "wikidataId": "Q556933",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Christmas_Story",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny",
+    "classic"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "trading-places",
+   "title": "Trading Places",
+   "originalTitle": "Trading Places",
+   "year": 1983,
+   "runtime": 116,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "John Landis"
+   ],
+   "cast": [
+    "Dan Aykroyd",
+    "Eddie Murphy",
+    "Ralph Bellamy",
+    "Don Ameche",
+    "Denholm Elliott",
+    "Jamie Lee Curtis",
+    "Paul Gleason",
+    "Frank Oz"
+   ],
+   "overview": "Trading Places is a 1983 American comedy film directed by John Landis and written by Timothy Harris and Herschel Weingrod. Starring Dan Aykroyd, Eddie Murphy, Ralph Bellamy, Don Ameche, Denholm Elliott, and Jamie Lee Curtis, the film tells the story of an upper-class commodities broker (Aykroyd) and a poor street hustler (Murphy) whose lives intersect over the Christmas and New Year holidays when they are unwittingly made the subjects of an elaborate bet to test how each man will perform when their life circumstances are swapped.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0086465",
+   "imdbRating": 7.5,
+   "imdbVotes": 186733,
+   "rtTomatometer": "87%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-15",
+   "tmdbId": 1621,
+   "wikidataId": "Q504151",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Trading_Places",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "classic"
+   ],
+   "tags": []
+  },
+  {
+   "id": "vacanze-di-natale",
+   "title": "Vacanze di Natale",
+   "originalTitle": "Vacanze di Natale",
+   "year": 1983,
+   "runtime": 97,
+   "countries": [
+    "Italy"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Carlo Vanzina"
+   ],
+   "cast": [
+    "Jerry Calà",
+    "Christian De Sica",
+    "Claudio Amendola",
+    "Antonella Interlenghi",
+    "Karina Huff",
+    "Riccardo Garrone",
+    "Rossella Como",
+    "Guido Nicheli"
+   ],
+   "overview": "Vacanze di Natale is a 1983 Italian Christmas comedy film directed by Carlo Vanzina.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0205493",
+   "imdbRating": 6.1,
+   "imdbVotes": 1908,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 42442,
+   "wikidataId": "Q3940537",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Vacanze_di_Natale",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "a-christmas-carol-1984",
+   "title": "A Christmas Carol",
+   "originalTitle": "A Christmas Carol",
+   "year": 1984,
+   "runtime": 96,
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Clive Donner"
+   ],
+   "cast": [
+    "George C. Scott",
+    "Frank Finlay",
+    "Edward Woodward",
+    "David Warner",
+    "Susannah York",
+    "Roger Rees",
+    "Joanne Whalley",
+    "Lucy Gutteridge"
+   ],
+   "overview": "A Christmas Carol is a 1984 Christmas fantasy television film adapted from Charles Dickens's novella A Christmas Carol (1843). The film was directed by Clive Donner, who was an editor of the 1951 film Scrooge, and stars George C. Scott as Ebenezer Scrooge. It also features Frank Finlay as Marley's Ghost, David Warner as Bob Cratchit, Susannah York as Mrs. Cratchit, Angela Pleasence as the Ghost of Christmas Past, Edward Woodward as the Ghost of Christmas Present and Roger Rees as Scrooge's nephew Fred; Rees also narrates portions of Charles Dickens's words at the beginning and end of the film.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0087056",
+   "imdbRating": 7.8,
+   "imdbVotes": 22730,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 13189,
+   "wikidataId": "Q1064123",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(1984_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "classic",
+    "emotional",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "gremlins",
+   "title": "Gremlins",
+   "originalTitle": "Gremlins",
+   "year": 1984,
+   "runtime": 106,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "directors": [
+    "Joe Dante"
+   ],
+   "cast": [
+    "Zach Galligan",
+    "Phoebe Cates",
+    "Hoyt Axton",
+    "Polly Holliday",
+    "Frances Lee McCain",
+    "Corey Feldman",
+    "Judge Reinhold",
+    "Keye Luke"
+   ],
+   "overview": "Gremlins is a 1984 American comedy horror film directed by Joe Dante, written by Chris Columbus and starring Zach Galligan, Phoebe Cates, Hoyt Axton, Polly Holliday and Frances Lee McCain, with Howie Mandel providing the voice of the titular imp-like monsters’ progenitor, mogwai Gizmo, and Frank Welker providing that of their leader and main antagonist, Stripe. It draws on legends of folkloric mischievous creatures that cause malfunctions—\"gremlins\"—in the British Royal Air Force going back to World War II.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0087363",
+   "imdbRating": 7.3,
+   "imdbVotes": 282044,
+   "rtTomatometer": "86%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-15",
+   "tmdbId": 927,
+   "wikidataId": "Q241958",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Gremlins",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "santa-claus-the-movie",
+   "title": "Santa Claus: The Movie",
+   "originalTitle": "Santa Claus: The Movie",
+   "year": 1985,
+   "runtime": 95,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "Family",
+    "Fantasy"
+   ],
+   "directors": [
+    "Jeannot Szwarc"
+   ],
+   "cast": [
+    "Dudley Moore",
+    "John Lithgow",
+    "David Huddleston",
+    "Burgess Meredith",
+    "Jeffrey Kramer",
+    "Judy Cornwell"
+   ],
+   "overview": "Santa Claus: The Movie (titled onscreen simply as Santa Claus) is a 1985 Christmas fantasy film directed by Jeannot Szwarc, written by Pierre Spengler and Ilya Salkind from a screenplay by David Newman, and starring Dudley Moore, John Lithgow, David Huddleston, Judy Cornwell, and Burgess Meredith. It depicts the origin of Santa Claus and his modern-day adventure to save one of his elves who has been manipulated by an unscrupulous toy company executive.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0089961",
+   "imdbRating": 6.3,
+   "imdbVotes": 17750,
+   "rtTomatometer": "22%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-01-30",
+   "tmdbId": 13764,
+   "wikidataId": "Q913839",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Claus:_The_Movie",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "scrooged",
+   "title": "Scrooged",
+   "originalTitle": "Scrooged",
+   "year": 1988,
+   "runtime": 102,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Fantasy"
+   ],
+   "directors": [
+    "Richard Donner"
+   ],
+   "cast": [
+    "Bill Murray",
+    "Karen Allen",
+    "John Forsythe",
+    "John Glover",
+    "David Johansen",
+    "Carol Kane",
+    "Robert Mitchum"
+   ],
+   "overview": "Scrooged is a 1988 American Christmas film directed by Richard Donner and written by Mitch Glazer and Michael O'Donoghue. Inspired by Charles Dickens' 1843 novella A Christmas Carol, the film is a metafictional 20th century retelling that follows Bill Murray as Frank Cross, a cynical and selfish television executive who, while prepping for a live broadcast adaptation of A Christmas Carol, is visited on Christmas Eve by a succession of ghosts intent on helping him regain his Christmas spirit.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0096061",
+   "imdbRating": 6.9,
+   "imdbVotes": 131927,
+   "rtTomatometer": "72%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-04-04",
+   "tmdbId": 9647,
+   "wikidataId": "Q535395",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Scrooged",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "die-hard",
+   "title": "Die Hard",
+   "originalTitle": "Die Hard",
+   "year": 1988,
+   "runtime": 131,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Adventure",
+    "Thriller"
+   ],
+   "directors": [],
+   "cast": [
+    "Bruce Willis",
+    "Alexander Godunov",
+    "Bonnie Bedelia",
+    "Reginald VelJohnson",
+    "William Atherton",
+    "Paul Gleason",
+    "Al Leong",
+    "Clarence Gilyard"
+   ],
+   "overview": "Die Hard is a 1988 American action film directed by John McTiernan, and written by Jeb Stuart and Steven E. de Souza, based on the 1979 novel Nothing Lasts Forever by Roderick Thorp. It stars Bruce Willis, Alan Rickman, Alexander Godunov, and Bonnie Bedelia, with Reginald VelJohnson, William Atherton, Paul Gleason, and Hart Bochner in supporting roles. Die Hard follows a New York City police detective, John McClane (Willis), who becomes entangled in a terrorist takeover of a Los Angeles skyscraper while visiting his estranged wife during a Christmas Eve party.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0095016",
+   "imdbRating": 8.2,
+   "imdbVotes": 1049894,
+   "rtTomatometer": "94%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2022-11-29",
+   "tmdbId": 562,
+   "wikidataId": "Q105598",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Die_Hard",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark"
+   ],
+   "tags": []
+  },
+  {
+   "id": "national-lampoon-s-christmas-vacation",
+   "title": "National Lampoon's Christmas Vacation",
+   "originalTitle": "National Lampoon's Christmas Vacation",
+   "year": 1989,
+   "runtime": 93,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Jeremiah S. Chechik"
+   ],
+   "cast": [
+    "Chevy Chase",
+    "Beverly D'Angelo",
+    "Randy Quaid",
+    "Johnny Galecki",
+    "Juliette Lewis",
+    "Brian Doyle-Murray",
+    "William Hickey",
+    "Doris Roberts"
+   ],
+   "overview": "National Lampoon's Christmas Vacation is a 1989 American Christmas comedy film and the third installment in National Lampoon's Vacation film series. It was directed by Jeremiah Chechik (in his feature directorial debut), and written and produced by John Hughes. The film's ensemble cast is led by Chevy Chase, Beverly D'Angelo, and Randy Quaid, while also featuring Mae Questel in her final film role before her death in 1998.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0097958",
+   "imdbRating": 7.5,
+   "imdbVotes": 253915,
+   "rtTomatometer": "72%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-16",
+   "tmdbId": 5825,
+   "wikidataId": "Q1421476",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Lampoon%27s_Christmas_Vacation",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "family",
+    "classic"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "prancer",
+   "title": "Prancer",
+   "originalTitle": "Prancer",
+   "year": 1989,
+   "runtime": 103,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Fantasy",
+    "Musical",
+    "Drama",
+    "Family"
+   ],
+   "directors": [
+    "John D. Hancock"
+   ],
+   "cast": [
+    "Sam Elliott",
+    "Cloris Leachman",
+    "Abe Vigoda",
+    "Michael Constantine",
+    "Rutanya Alda",
+    "Rebecca Harrell Tickell",
+    "Ariana Richards",
+    "Mark Rolston"
+   ],
+   "overview": "Prancer is a 1989 Christmas fantasy drama film directed by John Hancock, written by Greg Taylor, and starring Rebecca Harrell, Sam Elliott, Cloris Leachman, Abe Vigoda, Rutanya Alda, John Joseph Duda, and Ariana Richards. The plot follows a young girl who finds a reindeer she believes is Prancer, one of Santa Claus’s fabled helpers. The film was a modest box office success and earned mixed to positive reviews.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0098115",
+   "imdbRating": 6.5,
+   "imdbVotes": 7522,
+   "rtTomatometer": "68%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-05-23",
+   "tmdbId": 24951,
+   "wikidataId": "Q1688276",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Prancer_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "emotional"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "home-alone",
+   "title": "Home Alone",
+   "originalTitle": "Home Alone",
+   "year": 1990,
+   "runtime": 103,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Family",
+    "Adventure"
+   ],
+   "directors": [
+    "Chris Columbus"
+   ],
+   "cast": [
+    "Macaulay Culkin",
+    "Joe Pesci",
+    "Daniel Stern",
+    "John Heard",
+    "Catherine O'Hara",
+    "Roberts Blossom",
+    "John Candy",
+    "Devin Ratray"
+   ],
+   "overview": "Home Alone is a 1990 American Christmas comedy film directed by Chris Columbus and written and produced by John Hughes. The first film in the Home Alone franchise, the film stars Macaulay Culkin as Kevin McCallister, an eight-year-old boy who defends his suburban Chicago home from a home invasion by a pair of robbers after his family mistakenly leaves him at home on their Christmas vacation to Paris.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0099785",
+   "imdbRating": 7.8,
+   "imdbVotes": 769340,
+   "rtTomatometer": "67%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2022-11-29",
+   "tmdbId": 771,
+   "wikidataId": "Q105031",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Home_Alone",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny",
+    "classic"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "edward-scissorhands",
+   "title": "Edward Scissorhands",
+   "originalTitle": "Edward Scissorhands",
+   "year": 1990,
+   "runtime": 105,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Romance",
+    "Fantasy",
+    "Drama"
+   ],
+   "directors": [
+    "Tim Burton"
+   ],
+   "cast": [
+    "Johnny Depp",
+    "Winona Ryder",
+    "Dianne Wiest",
+    "Anthony Michael Hall",
+    "Kathy Baker",
+    "Vincent Price",
+    "Alan Arkin",
+    "Robert Oliveri"
+   ],
+   "overview": "Edward Scissorhands is a 1990 American romantic fantasy film directed by Tim Burton. It was produced by Burton and Denise Di Novi, written by Caroline Thompson from a story by her and Burton, and starring Johnny Depp as the title character, along with Winona Ryder,  Dianne Wiest, Anthony Michael Hall, Kathy Baker, Vincent Price, and Alan Arkin. It tells the story of an unfinished artificial humanoid who has scissor blades instead of hands, is taken in by a suburban family, and falls in love with their teenage daughter.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0099487",
+   "imdbRating": 7.8,
+   "imdbVotes": 576064,
+   "rtTomatometer": "90%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-08-02",
+   "tmdbId": 162,
+   "wikidataId": "Q217182",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Edward_Scissorhands",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "magical",
+    "emotional"
+   ],
+   "tags": []
+  },
+  {
+   "id": "home-alone-2-lost-in-new-york",
+   "title": "Home Alone 2: Lost in New York",
+   "originalTitle": "Home Alone 2: Lost in New York",
+   "year": 1992,
+   "runtime": 120,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "directors": [
+    "Chris Columbus"
+   ],
+   "cast": [
+    "Catherine O'Hara",
+    "Rob Schneider",
+    "Devin Ratray",
+    "Eddie Bracken",
+    "Gerry Bamman",
+    "Terrie Snell",
+    "Kieran Culkin",
+    "Mike Maronna"
+   ],
+   "overview": "Home Alone 2: Lost in New York is a 1992 American Christmas comedy film directed by Chris Columbus and written and produced by John Hughes. The sequel to Home Alone (1990) and the second installment in the Home Alone franchise, it stars Macaulay Culkin, Joe Pesci, Daniel Stern, John Heard, Tim Curry, Brenda Fricker and Catherine O'Hara. The film follows Kevin McCallister as he is separated from his family on their flight to Miami, Florida and ends up in New York City.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0104431",
+   "imdbRating": 6.9,
+   "imdbVotes": 470195,
+   "rtTomatometer": "35%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-11-27",
+   "tmdbId": 772,
+   "wikidataId": "Q221202",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Home_Alone_2:_Lost_in_New_York",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-muppet-christmas-carol",
+   "title": "The Muppet Christmas Carol",
+   "originalTitle": "The Muppet Christmas Carol",
+   "year": 1992,
+   "runtime": 82,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Musical",
+    "Family",
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "directors": [
+    "Brian Henson"
+   ],
+   "cast": [
+    "Steven Mackintosh",
+    "Dave Goelz",
+    "Jerry Nelson",
+    "Frank Oz",
+    "David Rudman",
+    "Steve Whitmire",
+    "Ed Sanders"
+   ],
+   "overview": "The Muppet Christmas Carol is a 1992 American Christmas musical film produced and directed by Brian Henson (in his feature directorial debut). It is the fourth theatrical film featuring the Muppets. Adapted from the 1843 novella A Christmas Carol by Charles Dickens with a screenplay written by Jerry Juhl, the film takes artistic license to suit the aesthetic of the Muppets, but closely follows Dickens' original story.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0104940",
+   "imdbRating": 7.8,
+   "imdbVotes": 86264,
+   "rtTomatometer": "76%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-06",
+   "tmdbId": 10437,
+   "wikidataId": "Q714721",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Muppet_Christmas_Carol",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "cozy",
+    "funny"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "batman-returns",
+   "title": "Batman Returns",
+   "originalTitle": "Batman Returns",
+   "year": 1992,
+   "runtime": 126,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Thriller",
+    "Adventure",
+    "Fantasy"
+   ],
+   "directors": [
+    "Tim Burton"
+   ],
+   "cast": [
+    "Michael Keaton",
+    "Danny DeVito",
+    "Michelle Pfeiffer",
+    "Christopher Walken",
+    "Michael Gough",
+    "Michael Murphy",
+    "Cristi Conaway",
+    "Andrew Bryniarski"
+   ],
+   "overview": "Batman Returns is a 1992 American superhero film directed by Tim Burton and written by Daniel Waters. Based on the DC Comics character Batman, it is the sequel to Batman (1989), also directed by Burton, and the second film in the Batman film series (1989–1997). The cast includes Michael Keaton, Danny DeVito, Michelle Pfeiffer, Christopher Walken, Michael Gough, Pat Hingle, and Michael Murphy.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0103776",
+   "imdbRating": 7.1,
+   "imdbVotes": 355758,
+   "rtTomatometer": "81%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-06-09",
+   "tmdbId": 364,
+   "wikidataId": "Q189054",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Batman_Returns",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-nightmare-before-christmas",
+   "title": "The Nightmare Before Christmas",
+   "originalTitle": "The Nightmare Before Christmas",
+   "year": 1993,
+   "runtime": 73,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Musical",
+    "Fantasy",
+    "Comedy",
+    "Animation"
+   ],
+   "directors": [
+    "Henry Selick"
+   ],
+   "cast": [],
+   "overview": "The Nightmare Before Christmas (also known as Tim Burton's The Nightmare Before Christmas) is a 1993 American musical fantasy film directed by Henry Selick and written by Caroline Thompson, based on a story by producer Tim Burton. The stop motion animated work tells the tale of Jack Skellington, the leader of Halloween Town, who stumbles upon Christmas Town and becomes obsessed with celebrating and taking over the holiday himself, only to cause disaster through his failure to understand or respect it.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0107688",
+   "imdbRating": 7.9,
+   "imdbVotes": 422979,
+   "rtTomatometer": "95%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-07-06",
+   "tmdbId": 9479,
+   "wikidataId": "Q322328",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Nightmare_Before_Christmas",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "magical",
+    "dark",
+    "family"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "the-santa-clause",
+   "title": "The Santa Clause",
+   "originalTitle": "The Santa Clause",
+   "year": 1994,
+   "runtime": 97,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Fantasy",
+    "Comedy"
+   ],
+   "directors": [
+    "John Pasquin"
+   ],
+   "cast": [
+    "Eric Lloyd",
+    "Wendy Crewson",
+    "Judge Reinhold",
+    "David Krumholtz",
+    "Peter Boyle",
+    "Larry Brandenburg",
+    "Judith Scott"
+   ],
+   "overview": "The Santa Clause is a 1994 American Christmas fantasy comedy film directed by John Pasquin, produced by Brian Reilly, Jeffrey Silver, and Robert Newmyer, and written by the writing team of Leo Benvenuti and Steve Rudnick. The first installment in The Santa Clause franchise, it stars Tim Allen as Scott Calvin, a divorced marketing executive who accidentally causes Santa Claus to fall from his roof to his presumed death on Christmas Eve, inadvertently agreeing to a contract that forces him to take up the mantle.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0111070",
+   "imdbRating": 6.6,
+   "imdbVotes": 151202,
+   "rtTomatometer": "72%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-06",
+   "tmdbId": 11395,
+   "wikidataId": "Q497850",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Santa_Clause",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "miracle-on-34th-street-1994",
+   "title": "Miracle on 34th Street",
+   "originalTitle": "Miracle on 34th Street",
+   "year": 1994,
+   "runtime": 109,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Family",
+    "Drama",
+    "Romance",
+    "Fantasy"
+   ],
+   "directors": [
+    "Les Mayfield"
+   ],
+   "cast": [
+    "Richard Attenborough",
+    "Mara Wilson",
+    "Elizabeth Perkins",
+    "Dylan McDermott",
+    "J. T. Walsh",
+    "Joss Ackland",
+    "James Remar",
+    "Jane Leeves"
+   ],
+   "overview": "Miracle on 34th Street is a 1994 American Christmas fantasy comedy drama film directed by Les Mayfield and produced and co-written by John Hughes. The film stars Richard Attenborough, Elizabeth Perkins, Dylan McDermott, J. T. Walsh, James Remar, Mara Wilson, and Robert Prosky. It is the first theatrical remake of the original 1947 film. Like the original, this film was released by 20th Century Fox.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0110527",
+   "imdbRating": 6.7,
+   "imdbVotes": 53001,
+   "rtTomatometer": "59%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-09",
+   "tmdbId": 10510,
+   "wikidataId": "Q258204",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street_(1994_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-ref",
+   "title": "The Ref",
+   "originalTitle": "The Ref",
+   "year": 1994,
+   "runtime": 97,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Thriller"
+   ],
+   "directors": [
+    "Ted Demme"
+   ],
+   "cast": [
+    "Denis Leary",
+    "Judy Davis",
+    "Kevin Spacey",
+    "BD Wong",
+    "Christine Baranski",
+    "Ellie Raab",
+    "Glynis Johns",
+    "J. K. Simmons"
+   ],
+   "overview": "The Ref (Hostile Hostages in some countries) is a 1994 American black comedy film directed by Ted Demme, written by Richard LaGravenese and Marie Weiss, and starring Denis Leary, Judy Davis, and Kevin Spacey. The plot centers on a burglar who, while evading capture from the police, is forced to take a bickering, dysfunctional family hostage on Christmas Eve. The burglar finds himself having to act as a de facto marriage counselor, or \"referee\", between the squabbling husband and wife, a situation that becomes more complicated when the husband's relatives drop by for Christmas dinner.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0110955",
+   "imdbRating": 6.9,
+   "imdbVotes": 29430,
+   "rtTomatometer": "72%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-07",
+   "tmdbId": 10872,
+   "wikidataId": "Q1360651",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Ref",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "dark"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "while-you-were-sleeping",
+   "title": "While You Were Sleeping",
+   "originalTitle": "While You Were Sleeping",
+   "year": 1995,
+   "runtime": 103,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Jon Turteltaub"
+   ],
+   "cast": [
+    "Sandra Bullock",
+    "Bill Pullman",
+    "Peter Gallagher",
+    "Peter Boyle",
+    "Glynis Johns",
+    "Jack Warden",
+    "Micole Mercurio",
+    "Michael Rispoli"
+   ],
+   "overview": "While You Were Sleeping is a 1995 American romantic comedy film directed by Jon Turteltaub and written by Daniel G. Sullivan and Fredric Lebow. It stars Sandra Bullock as Lucy, a Chicago Transit Authority token collector, and Bill Pullman as Jack, the brother of a man whose life she saves. Other major cast members include Peter Gallagher as Peter, the man who is saved; Peter Boyle and Glynis Johns as members of Peter's family; and Jack Warden as a long-time family friend and neighbor.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0114924",
+   "imdbRating": 6.8,
+   "imdbVotes": 131107,
+   "rtTomatometer": "81%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-11-08",
+   "tmdbId": 2064,
+   "wikidataId": "Q492093",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/While_You_Were_Sleeping_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "cozy",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-day-of-the-beast",
+   "title": "The Day of the Beast",
+   "originalTitle": "El día de la bestia",
+   "year": 1995,
+   "runtime": 99,
+   "countries": [
+    "Spain",
+    "Italy"
+   ],
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "directors": [
+    "Álex de la Iglesia"
+   ],
+   "cast": [
+    "Álex Angulo",
+    "Maria Grazia Cucinotta",
+    "Santiago Segura",
+    "Antonio Dechent",
+    "El Gran Wyoming",
+    "Nathalie Seseña",
+    "Terele Pávez",
+    "Jaime Blanch"
+   ],
+   "overview": "The Day of the Beast (Spanish: El día de la bestia) is a 1995 black comedy film co-written and directed by Álex de la Iglesia and starring Álex Angulo, Armando De Razza and Santiago Segura. It is a Spanish-Italian co-production.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0112922",
+   "imdbRating": 7.3,
+   "imdbVotes": 25417,
+   "rtTomatometer": "77%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-10-08",
+   "tmdbId": 10722,
+   "wikidataId": "Q1312929",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Day_of_the_Beast",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark",
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "jingle-all-the-way",
+   "title": "Jingle All the Way",
+   "originalTitle": "Jingle All the Way",
+   "year": 1996,
+   "runtime": 89,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Family",
+    "Comedy",
+    "Adventure"
+   ],
+   "directors": [
+    "Brian Levant"
+   ],
+   "cast": [
+    "Arnold Schwarzenegger",
+    "Sinbad",
+    "Phil Hartman",
+    "Rita Wilson",
+    "Jake Lloyd",
+    "Jim Belushi",
+    "Robert Conrad",
+    "Paul Wight"
+   ],
+   "overview": "Jingle All the Way is a 1996 American Christmas comedy film directed by Brian Levant. The film stars Arnold Schwarzenegger and Sinbad as Howard Langston and Myron Larabee, two rival fathers living in Minneapolis desperately trying to purchase the popular Turbo Man action figure for their respective sons on a last-minute shopping spree on Christmas Eve. The film's title is borrowed from the lyrics of the popular Christmas song \"Jingle Bells\".",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0116705",
+   "imdbRating": 5.8,
+   "imdbVotes": 134725,
+   "rtTomatometer": "21%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-08-28",
+   "tmdbId": 9279,
+   "wikidataId": "Q1064530",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jingle_All_the_Way",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-preacher-s-wife",
+   "title": "The Preacher's Wife",
+   "originalTitle": "The Preacher's Wife",
+   "year": 1996,
+   "runtime": 119,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Fantasy",
+    "Comedy",
+    "Drama",
+    "Musical",
+    "Romance"
+   ],
+   "directors": [
+    "Penny Marshall"
+   ],
+   "cast": [
+    "Whitney Houston",
+    "Courtney B. Vance",
+    "Gregory Hines",
+    "Jenifer Lewis",
+    "Loretta Devine",
+    "Lionel Richie",
+    "Taral Hicks"
+   ],
+   "overview": "The Preacher's Wife is a 1996 American Christmas fantasy comedy-drama film directed by Penny Marshall and starring Denzel Washington, Whitney Houston and Courtney B. Vance. It is a remake of the 1947 film The Bishop's Wife, which in turn was based on the 1928 novel of the same name by Robert Nathan.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0117372",
+   "imdbRating": 5.8,
+   "imdbVotes": 15555,
+   "rtTomatometer": "60%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-09-07",
+   "tmdbId": 21539,
+   "wikidataId": "Q1475674",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Preacher%27s_Wife",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "emotional"
+   ],
+   "tags": []
+  },
+  {
+   "id": "single-bells",
+   "title": "Single Bells",
+   "originalTitle": "Single Bells",
+   "year": 1997,
+   "runtime": null,
+   "countries": [
+    "Germany",
+    "Austria"
+   ],
+   "genres": [],
+   "directors": [
+    "Xaver Schwarzenberger"
+   ],
+   "cast": [
+    "Erwin Steinhauer",
+    "Martina Gedeck",
+    "Gregor Bloéb",
+    "Mona Seefried",
+    "Inge Konradi",
+    "Johanna von Koczian",
+    "Susanne Michel",
+    "Nina Proll"
+   ],
+   "overview": null,
+   "overviewSource": null,
+   "tagline": null,
+   "imdbId": "tt0181818",
+   "imdbRating": 7.1,
+   "imdbVotes": 953,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 64058,
+   "wikidataId": "Q1245287",
+   "wikipediaUrl": null,
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "emotional"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "how-the-grinch-stole-christmas-2000",
+   "title": "How the Grinch Stole Christmas",
+   "originalTitle": "Dr. Seuss' How the Grinch Stole Christmas",
+   "year": 2000,
+   "runtime": 105,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Family",
+    "Fantasy",
+    "Adventure",
+    "Musical"
+   ],
+   "directors": [
+    "Ron Howard"
+   ],
+   "cast": [
+    "Jim Carrey",
+    "Taylor Momsen",
+    "Jeffrey Tambor",
+    "Christine Baranski",
+    "Bill Irwin",
+    "Molly Shannon",
+    "Clint Howard",
+    "Josh Ryan Evans"
+   ],
+   "overview": "Dr. Seuss' How the Grinch Stole Christmas is a 2000 American Christmas fantasy comedy film directed by Ron Howard and written by Jeffrey Price and Peter S. Seaman, loosely based on the 1957 children's book of the same name by Dr. Seuss. It was the first of two Dr. Seuss books to be adapted into a live-action feature film, and the second adaptation of the book following the 1966 animated TV special.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0170016",
+   "imdbRating": 6.4,
+   "imdbVotes": 342198,
+   "rtTomatometer": "50%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-11",
+   "tmdbId": 8871,
+   "wikidataId": "Q131864",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/How_the_Grinch_Stole_Christmas_(2000_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "serendipity",
+   "title": "Serendipity",
+   "originalTitle": "Serendipity",
+   "year": 2001,
+   "runtime": 90,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Peter Chelsom"
+   ],
+   "cast": [
+    "John Cusack",
+    "Kate Beckinsale",
+    "Bridget Moynahan",
+    "John Corbett",
+    "Jeremy Piven",
+    "Eugene Levy",
+    "Molly Shannon",
+    "Gary Gerbrandt"
+   ],
+   "overview": "Serendipity is a 2001 American romantic comedy film directed by Peter Chelsom, written by Marc Klein, and starring John Cusack and Kate Beckinsale. The film grossed $77.5 million on a $28 million budget.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0240890",
+   "imdbRating": 6.9,
+   "imdbVotes": 134560,
+   "rtTomatometer": "58%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-05-15",
+   "tmdbId": 9778,
+   "wikidataId": "Q971468",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Serendipity_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "elf",
+   "title": "Elf",
+   "originalTitle": "Elf",
+   "year": 2003,
+   "runtime": 97,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Family"
+   ],
+   "directors": [
+    "Jon Favreau"
+   ],
+   "cast": [
+    "Will Ferrell",
+    "James Caan",
+    "Ed Asner",
+    "Daniel Tay",
+    "Mary Steenburgen",
+    "Bob Newhart",
+    "Kyle Gass"
+   ],
+   "overview": "Elf is a 2003 American Christmas comedy film directed by Jon Favreau and written by David Berenbaum. It stars Will Ferrell as Buddy, a human raised by Santa's elves, who learns about his origins and journeys to New York City to meet his biological father. James Caan, Zooey Deschanel, Mary Steenburgen, Ed Asner and Bob Newhart appear in supporting roles.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0319343",
+   "imdbRating": 7.1,
+   "imdbVotes": 356621,
+   "rtTomatometer": "86%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2023-12-07",
+   "tmdbId": 10719,
+   "wikidataId": "Q949879",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Elf_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "family",
+    "cozy"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "love-actually",
+   "title": "Love Actually",
+   "originalTitle": "Love Actually",
+   "year": 2003,
+   "runtime": 135,
+   "countries": [
+    "United Kingdom",
+    "United States",
+    "France"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Richard Curtis"
+   ],
+   "cast": [
+    "Hugh Grant",
+    "Liam Neeson",
+    "Colin Firth",
+    "Laura Linney",
+    "Emma Thompson",
+    "Alan Rickman",
+    "Keira Knightley",
+    "Martine McCutcheon"
+   ],
+   "overview": "Love Actually is a 2003 Christmas romantic comedy film written and directed by Richard Curtis. The film features an ensemble cast, composed predominantly of British actors, many of whom had worked with Curtis in previous projects. An international co-production of the United Kingdom, United States and France, it was mostly filmed on location in London. The film delves into different aspects of love as shown through nine separate stories involving a variety of individuals, many of whom are interlinked as the plot progresses.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0314331",
+   "imdbRating": 7.5,
+   "imdbVotes": 591512,
+   "rtTomatometer": "64%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-11-22",
+   "tmdbId": 508,
+   "wikidataId": "Q190588",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Love_Actually",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "emotional",
+    "cozy"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "bad-santa",
+   "title": "Bad Santa",
+   "originalTitle": "Bad Santa",
+   "year": 2003,
+   "runtime": 91,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Thriller"
+   ],
+   "directors": [
+    "Terry Zwigoff"
+   ],
+   "cast": [
+    "Billy Bob Thornton",
+    "Bernie Mac",
+    "Lauren Graham",
+    "Tony Cox",
+    "Brett Kelly",
+    "Lauren Tom",
+    "John Ritter",
+    "Octavia Spencer"
+   ],
+   "overview": "Bad Santa is a 2003 American Christmas black comedy crime film directed by Terry Zwigoff, written by Glenn Ficarra and John Requa, and starring Billy Bob Thornton in the title role, with a supporting cast of Tony Cox, Lauren Graham, Brett Kelly, Lauren Tom, Bernie Mac, and John Ritter in his last live-action film appearance before his death on September 11, 2003; the film is dedicated to his memory.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0307987",
+   "imdbRating": 7,
+   "imdbVotes": 170810,
+   "rtTomatometer": "78%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-10-27",
+   "tmdbId": 10147,
+   "wikidataId": "Q527380",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bad_Santa",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "dark"
+   ],
+   "tags": []
+  },
+  {
+   "id": "tokyo-godfathers",
+   "title": "Tokyo Godfathers",
+   "originalTitle": "東京ゴッドファーザーズ",
+   "year": 2003,
+   "runtime": 88,
+   "countries": [
+    "Japan"
+   ],
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Animation"
+   ],
+   "directors": [
+    "Satoshi Kon",
+    "Shôgo Furuya"
+   ],
+   "cast": [],
+   "overview": "Tokyo Godfathers (Japanese: 東京ゴッドファーザーズ, Hepburn: Tōkyō Goddofāzāzu) is a 2003 Japanese animated Christmas adventure comedy-drama film written and directed by Satoshi Kon. The film stars live-action actors such as Toru Emori, Yoshiaki Umegaki, and Aya Okamoto as the lead voice actors.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0388473",
+   "imdbRating": 7.8,
+   "imdbVotes": 56850,
+   "rtTomatometer": "91%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-06",
+   "tmdbId": 13398,
+   "wikidataId": "Q917278",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokyo_Godfathers",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "emotional",
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "the-polar-express",
+   "title": "The Polar Express",
+   "originalTitle": "The Polar Express",
+   "year": 2004,
+   "runtime": 96,
+   "countries": [
+    "United States",
+    "Canada",
+    "United Kingdom"
+   ],
+   "genres": [
+    "Fantasy",
+    "Adventure",
+    "Family",
+    "Musical",
+    "Animation"
+   ],
+   "directors": [
+    "Robert Zemeckis"
+   ],
+   "cast": [
+    "Tom Hanks",
+    "Josh Hutcherson",
+    "Nona Gaye",
+    "Peter Scolari",
+    "Eddie Deezen",
+    "Charles Fleischer",
+    "Steven Tyler",
+    "Michael Jeter"
+   ],
+   "overview": "The Polar Express is a 2004 American animated Christmas film directed by Robert Zemeckis, who co-wrote the screenplay with William Broyles Jr., based on the 1985 children's book of the same name by Chris Van Allsburg. It stars Tom Hanks in multiple roles, along with Daryl Sabara, Nona Gaye, Jimmy Bennett, and Eddie Deezen. It depicts human characters using live-action and motion-capture computer animation, with production sequences for the latter taking place from June 2003 to May 2004.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0338348",
+   "imdbRating": 6.6,
+   "imdbVotes": 278903,
+   "rtTomatometer": "56%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-10-10",
+   "tmdbId": 5255,
+   "wikidataId": "Q862197",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Polar_Express_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "christmas-with-the-kranks",
+   "title": "Christmas with the Kranks",
+   "originalTitle": "Christmas with the Kranks",
+   "year": 2004,
+   "runtime": 98,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Joe Roth"
+   ],
+   "cast": [
+    "Jamie Lee Curtis",
+    "Dan Aykroyd",
+    "Erik Sullivan",
+    "Julie Gonzalo",
+    "Cheech Marin",
+    "Jake Busey",
+    "M. Emmet Walsh"
+   ],
+   "overview": "Christmas with the Kranks is a 2004 American Christmas comedy film directed by Joe Roth from a screenplay by Chris Columbus, and starring Tim Allen, Jamie Lee Curtis, Dan Aykroyd, Erik Per Sullivan, Cheech Marin, Jake Busey, and M. Emmet Walsh. Based on the 2001 novel Skipping Christmas by John Grisham, it follows a middle-aged couple who, much to the chagrin of their neighbors, decide to forgo their Christmas celebrations after their daughter leaves for the Peace Corps until she unexpectedly decides to return home for the holidays.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0388419",
+   "imdbRating": 5.6,
+   "imdbVotes": 67699,
+   "rtTomatometer": "5%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-06",
+   "tmdbId": 13673,
+   "wikidataId": "Q957894",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Christmas_with_the_Kranks",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "family"
+   ],
+   "tags": []
+  },
+  {
+   "id": "joyeux-noel",
+   "title": "Joyeux Noël",
+   "originalTitle": "Joyeux Noël",
+   "year": 2005,
+   "runtime": 116,
+   "countries": [
+    "France",
+    "United Kingdom",
+    "Germany",
+    "Romania",
+    "Belgium",
+    "Norway",
+    "Japan",
+    "United States",
+    "South Korea"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Christian Carion"
+   ],
+   "cast": [
+    "Daniel Brühl",
+    "Guillaume Canet",
+    "Benno Fürmann",
+    "Diane Kruger",
+    "Dany Boon",
+    "Gary Lewis",
+    "Michel Serrault",
+    "Alex Ferns"
+   ],
+   "overview": "Joyeux Noël (English: Merry Christmas) is a 2005 war drama film based on the Christmas truce of December 1914, depicted through the eyes of French, British, and German soldiers. It was written and directed by Christian Carion, and screened out of competition at the 2005 Cannes Film Festival.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0424205",
+   "imdbRating": 7.6,
+   "imdbVotes": 34855,
+   "rtTomatometer": "74%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-10-27",
+   "tmdbId": 11661,
+   "wikidataId": "Q72090",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Joyeux_No%C3%ABl",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "emotional",
+    "classic"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "the-family-stone",
+   "title": "The Family Stone",
+   "originalTitle": "The Family Stone",
+   "year": 2005,
+   "runtime": 99,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Drama"
+   ],
+   "directors": [
+    "Thomas Bezucha"
+   ],
+   "cast": [
+    "Claire Danes",
+    "Diane Keaton",
+    "Rachel McAdams",
+    "Dermot Mulroney",
+    "Craig T. Nelson",
+    "Sarah Jessica Parker",
+    "Luke Wilson",
+    "Tyrone Giordano"
+   ],
+   "overview": "The Family Stone is a 2005 American Christmas comedy-drama film written and directed by Thomas Bezucha. Produced by Michael London and distributed by 20th Century Fox, it stars an ensemble cast, including Claire Danes, Diane Keaton, Rachel McAdams, Dermot Mulroney, Craig T. Nelson, Sarah Jessica Parker and Luke Wilson.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0356680",
+   "imdbRating": 6.3,
+   "imdbVotes": 93500,
+   "rtTomatometer": "53%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-06",
+   "tmdbId": 9043,
+   "wikidataId": "Q1064838",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Family_Stone",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "emotional",
+    "romantic",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "kiss-kiss-bang-bang",
+   "title": "Kiss Kiss Bang Bang",
+   "originalTitle": "Kiss Kiss Bang Bang",
+   "year": 2005,
+   "runtime": 102,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Thriller",
+    "Comedy",
+    "Adventure"
+   ],
+   "directors": [
+    "Shane Black"
+   ],
+   "cast": [
+    "Robert Downey Jr.",
+    "Val Kilmer",
+    "Michelle Monaghan",
+    "Corbin Bernsen",
+    "Larry Miller",
+    "Rockmond Dunbar",
+    "Shannyn Sossamon"
+   ],
+   "overview": "Kiss Kiss Bang Bang is a 2005 American neo-noir black comedy crime film written and directed by Shane Black (in his directorial debut) and starring Robert Downey Jr., Val Kilmer, Michelle Monaghan, and Corbin Bernsen. The script is partially based on the 1941 Brett Halliday novel Bodies Are Where You Find Them and interprets the classic hardboiled literary genre in a tongue-in-cheek fashion.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0373469",
+   "imdbRating": 7.4,
+   "imdbVotes": 253022,
+   "rtTomatometer": "86%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-02-04",
+   "tmdbId": 5236,
+   "wikidataId": "Q1423695",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kiss_Kiss_Bang_Bang",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark",
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "the-holiday",
+   "title": "The Holiday",
+   "originalTitle": "The Holiday",
+   "year": 2006,
+   "runtime": 135,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Nancy Meyers"
+   ],
+   "cast": [
+    "Cameron Diaz",
+    "Kate Winslet",
+    "Jude Law",
+    "Jack Black",
+    "Shannyn Sossamon",
+    "Eli Wallach",
+    "Edward Burns",
+    "Rufus Sewell"
+   ],
+   "overview": "The Holiday is a 2006 American romantic comedy film written and directed by Nancy Meyers. Co-produced by Meyers and Bruce A. Block, the film was shot in both California and England. It stars Cameron Diaz and Kate Winslet as Amanda and Iris, two lovelorn women from opposite sides of the Atlantic Ocean, who arrange a home exchange to escape heartbreak during the Christmas and holiday season.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0457939",
+   "imdbRating": 7,
+   "imdbVotes": 378278,
+   "rtTomatometer": "50%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-08-14",
+   "tmdbId": 1581,
+   "wikidataId": "Q478748",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Holiday",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "cozy"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "fred-claus",
+   "title": "Fred Claus",
+   "originalTitle": "Fred Claus",
+   "year": 2007,
+   "runtime": 115,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Fantasy"
+   ],
+   "directors": [
+    "David Dobkin"
+   ],
+   "cast": [
+    "Vince Vaughn",
+    "Paul Giamatti",
+    "John Michael Higgins",
+    "Kevin Spacey",
+    "Miranda Richardson",
+    "Rachel Weisz",
+    "Kathy Bates",
+    "Trevor Peacock"
+   ],
+   "overview": "Fred Claus is a 2007 American Christmas comedy film directed by David Dobkin, written and a story by Dan Fogelman and Jessie Nelson, and starring Vince Vaughn, Paul Giamatti, Miranda Richardson, John Michael Higgins, Elizabeth Banks, Rachel Weisz, Kathy Bates, Trevor Peacock, Ludacris, and Kevin Spacey. It is loosely based on the poem \"A legend of Santa and his brother Fred\" written by Donald Henkel.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0486583",
+   "imdbRating": 5.7,
+   "imdbVotes": 52735,
+   "rtTomatometer": "21%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-06",
+   "tmdbId": 5375,
+   "wikidataId": "Q1212854",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fred_Claus",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "family"
+   ],
+   "tags": []
+  },
+  {
+   "id": "christmas-story",
+   "title": "Christmas Story",
+   "originalTitle": "Joulutarina",
+   "year": 2007,
+   "runtime": 82,
+   "countries": [
+    "Finland"
+   ],
+   "genres": [
+    "Fantasy",
+    "Drama"
+   ],
+   "directors": [
+    "Juha Wuolijoki"
+   ],
+   "cast": [
+    "Hannu-Pekka Björkman",
+    "Kari Väänänen",
+    "Minna Haapkylä",
+    "Mikko Leppilampi",
+    "Mikko Kouki",
+    "Laura Birn",
+    "Antti Tuisku",
+    "Matti Ristinen"
+   ],
+   "overview": "Christmas Story (Finnish: Joulutarina) is a 2007 Finnish Christmas drama film directed by Juha Wuolijoki. It is the story of how an orphan called Nikolas became Santa Claus.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0772176",
+   "imdbRating": 7.1,
+   "imdbVotes": 5391,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 21501,
+   "wikidataId": "Q1756526",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Christmas_Story_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical",
+    "emotional"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "a-christmas-tale",
+   "title": "A Christmas Tale",
+   "originalTitle": "Un conte de Noël",
+   "year": 2008,
+   "runtime": 147,
+   "countries": [
+    "France"
+   ],
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "directors": [
+    "Arnaud Desplechin"
+   ],
+   "cast": [
+    "Catherine Deneuve",
+    "Jean-Paul Roussillon",
+    "Mathieu Amalric",
+    "Anne Consigny",
+    "Melvil Poupaud",
+    "Emmanuelle Devos",
+    "Chiara Mastroianni",
+    "Hippolyte Girardot"
+   ],
+   "overview": "A Christmas Tale (French: Un conte de Noël) is a 2008 French Christmas comedy-drama film directed by Arnaud Desplechin, who co-wrote the screenplay with Emmanuel Bourdieu. Produced by Pascal Caucheteux for Why Not Productions, the film features an ensemble cast including Catherine Deneuve, Jean-Paul Roussillon, Mathieu Amalric, Anne Consigny, Melvil Poupaud, Emmanuelle Devos, Chiara Mastroianni, and Hippolyte Girardot.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0993789",
+   "imdbRating": 6.9,
+   "imdbVotes": 8040,
+   "rtTomatometer": "86%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-06",
+   "tmdbId": 8892,
+   "wikidataId": "Q964375",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Christmas_Tale",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "emotional",
+    "dark"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "four-christmases",
+   "title": "Four Christmases",
+   "originalTitle": "Four Christmases",
+   "year": 2008,
+   "runtime": 88,
+   "countries": [
+    "United States",
+    "Germany"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance",
+    "Drama"
+   ],
+   "directors": [
+    "Seth Gordon"
+   ],
+   "cast": [
+    "Vince Vaughn",
+    "Reese Witherspoon",
+    "Robert Duvall",
+    "Sissy Spacek",
+    "Jon Favreau",
+    "Mary Steenburgen",
+    "Jon Voight",
+    "Kristin Chenoweth"
+   ],
+   "overview": "Four Christmases is a 2008 American Christmas comedy drama film starring Vince Vaughn and Reese Witherspoon with Robert Duvall, Jon Favreau, Mary Steenburgen, Dwight Yoakam, Tim McGraw, Kristin Chenoweth, Jon Voight, and Sissy Spacek in supporting roles. The film is director Seth Gordon's first studio feature film.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt0369436",
+   "imdbRating": 5.8,
+   "imdbVotes": 91402,
+   "rtTomatometer": "25%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-09",
+   "tmdbId": 12193,
+   "wikidataId": "Q315592",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Four_Christmases",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "romantic"
+   ],
+   "tags": []
+  },
+  {
+   "id": "a-christmas-carol-2009",
+   "title": "A Christmas Carol",
+   "originalTitle": "A Christmas Carol",
+   "year": 2009,
+   "runtime": 96,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Fantasy",
+    "Comedy",
+    "Drama",
+    "Animation"
+   ],
+   "directors": [
+    "Robert Zemeckis"
+   ],
+   "cast": [],
+   "overview": "A Christmas Carol (also known as Disney's A Christmas Carol) is a 2009 American animated Christmas fantasy film based on the 1843 novel of the same name by Charles Dickens. The film was directed, written, and co-produced by Robert Zemeckis, and stars a motion-captured and voice cast that includes Jim Carrey, Gary Oldman, Colin Firth, Bob Hoskins, Robin Wright Penn, and Cary Elwes.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt1067106",
+   "imdbRating": 6.8,
+   "imdbVotes": 144360,
+   "rtTomatometer": "52%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-10-27",
+   "tmdbId": 17979,
+   "wikidataId": "Q86791",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Christmas_Carol_(2009_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "magical",
+    "dark",
+    "family"
+   ],
+   "tags": []
+  },
+  {
+   "id": "nativity",
+   "title": "Nativity!",
+   "originalTitle": "Nativity!",
+   "year": 2009,
+   "runtime": 105,
+   "countries": [
+    "United Kingdom"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Debbie Isitt"
+   ],
+   "cast": [
+    "Martin Freeman",
+    "Jason Watkins",
+    "Marc Wootton"
+   ],
+   "overview": "Nativity! is a 2009 British Christmas musical comedy film directed by Debbie Isitt and released on 27 November 2009 and the first instalment in the Nativity film series. The film stars Martin Freeman and Marc Wootton. In the film, teacher Paul Maddens (Freeman) lies to his rival that Hollywood are coming to watch his school's Christmas nativity, but after the lie gets out of hand, he must resolve the issue and save his school fast.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt1242447",
+   "imdbRating": 6.5,
+   "imdbVotes": 15743,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 49522,
+   "wikidataId": "Q1523690",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nativity!",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny",
+    "cozy"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "rare-exports-a-christmas-tale",
+   "title": "Rare Exports: A Christmas Tale",
+   "originalTitle": "Rare Exports",
+   "year": 2010,
+   "runtime": 85,
+   "countries": [
+    "Finland",
+    "Norway",
+    "France",
+    "Sweden"
+   ],
+   "genres": [
+    "Fantasy",
+    "Comedy",
+    "Horror",
+    "Adventure"
+   ],
+   "directors": [
+    "Jalmari Helander"
+   ],
+   "cast": [
+    "Onni Tommila",
+    "Jorma Tommila",
+    "Tommi Korpela",
+    "Rauno Juvonen",
+    "Per Christian Ellefsen",
+    "Ilmari Järvenpää",
+    "Peeter Jakobi",
+    "Jonathan Hutchings"
+   ],
+   "overview": "Rare Exports: A Christmas Tale is a 2010 Finnish fantasy action horror comedy film written and directed by Jalmari Helander about people living near Korvatunturi who discover the secret behind Santa Claus. The film is based on the 2003 short film \"Rare Exports, Inc.\" and its 2005 sequel \"Rare Exports: The Official Safety Instructions\" by Jalmari Helander and Juuso Helander. Both involve a company that traps wild Santa Clauses and trains and exports them to locations around the world.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt1401143",
+   "imdbRating": 6.6,
+   "imdbVotes": 36136,
+   "rtTomatometer": "90%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-06",
+   "tmdbId": 48395,
+   "wikidataId": "Q1256208",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rare_Exports:_A_Christmas_Tale",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark",
+    "magical"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "home-for-christmas",
+   "title": "Home for Christmas",
+   "originalTitle": "Hjem til jul",
+   "year": 2010,
+   "runtime": 84,
+   "countries": [
+    "Norway",
+    "Sweden",
+    "Germany"
+   ],
+   "genres": [
+    "Drama"
+   ],
+   "directors": [
+    "Bent Hamer"
+   ],
+   "cast": [
+    "Trond Fausa Aurvåg",
+    "Joachim Calmeyer",
+    "Levi Henriksen",
+    "Cecilie Mosli",
+    "Patrick Mölleken",
+    "Tomas Norström",
+    "Kai Remlov",
+    "Isaka Sawadogo"
+   ],
+   "overview": "Home for Christmas (Norwegian: Hjem til jul) is a 2010 Norwegian comedy-drama film directed by Bent Hamer.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt1722515",
+   "imdbRating": 6.1,
+   "imdbVotes": 1274,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 52320,
+   "wikidataId": "Q3993888",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Home_for_Christmas_(2010_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "emotional",
+    "cozy"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "arthur-christmas",
+   "title": "Arthur Christmas",
+   "originalTitle": "Arthur Christmas",
+   "year": 2011,
+   "runtime": 97,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Family",
+    "Animation"
+   ],
+   "directors": [
+    "Sarah Smith"
+   ],
+   "cast": [],
+   "overview": "Arthur Christmas is a 2011 animated Christmas comedy film directed by Sarah Smith, who co-wrote it with Peter Baynham. It was produced by Columbia Pictures, Sony Pictures Animation, and Aardman Features as Aardman's second computer-animated feature film, following Flushed Away (2006). The voice cast features James McAvoy, Hugh Laurie, Bill Nighy, Jim Broadbent, Imelda Staunton, and Ashley Jensen.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt1430607",
+   "imdbRating": 7.1,
+   "imdbVotes": 75453,
+   "rtTomatometer": "93%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-12-02",
+   "tmdbId": 51052,
+   "wikidataId": "Q711918",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Arthur_Christmas",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny",
+    "magical"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "letters-to-santa",
+   "title": "Letters to Santa",
+   "originalTitle": "Listy do M.",
+   "year": 2011,
+   "runtime": 110,
+   "countries": [
+    "Poland"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Mitja Okorn"
+   ],
+   "cast": [
+    "Roma Gąsiorowska",
+    "Maciej Stuhr",
+    "Piotr Adamczyk",
+    "Tomasz Karolak",
+    "Katarzyna Bujakiewicz",
+    "Beata Tyszkiewicz",
+    "Leonard Pietraszak"
+   ],
+   "overview": "Letters to Santa (Polish: Listy do M.), alternatively known as Letters to St. Nicholas, is a 2011 Polish-language romantic comedy film, directed by Mitja Okorn.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt1927077",
+   "imdbRating": 7.1,
+   "imdbVotes": 5304,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 79221,
+   "wikidataId": "Q6533789",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Letters_to_Santa_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "cozy",
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "journey-to-the-christmas-star",
+   "title": "Journey to the Christmas Star",
+   "originalTitle": "Reisen til julestjernen",
+   "year": 2012,
+   "runtime": 76,
+   "countries": [
+    "Norway"
+   ],
+   "genres": [
+    "Fantasy",
+    "Adventure",
+    "Family"
+   ],
+   "directors": [
+    "Nils Gaup"
+   ],
+   "cast": [
+    "Vilde Marie Zeiner",
+    "Agnes Kittelsen",
+    "Stig-Werner Moe",
+    "Anders Baasmo Christiansen",
+    "Jarl Goli",
+    "Andreas Cappelen",
+    "Evy Kasseth Røsten"
+   ],
+   "overview": "Journey to the Christmas Star (Norwegian: Reisen til julestjernen) is a Norwegian fairy-tale adventure film from 2012 directed by Nils Gaup. The film is based on Sverre Brandt's 1924 play Reisen til Julestjernen and is otherwise considered a remake of the 1976 film with the same name. The film stars Vilde Marie Zeiner, Agnes Kittelsen, and Anders Baasmo Christiansen.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt2034761",
+   "imdbRating": 5.8,
+   "imdbVotes": 1959,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 149427,
+   "wikidataId": "Q11997515",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Journey_to_the_Christmas_Star",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "get-santa",
+   "title": "Get Santa",
+   "originalTitle": "Get Santa",
+   "year": 2014,
+   "runtime": 102,
+   "countries": [
+    "United Kingdom"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Christopher Smith"
+   ],
+   "cast": [
+    "Jim Broadbent",
+    "Rafe Spall",
+    "Warwick Davis",
+    "Nonso Anozie",
+    "Stephen Graham",
+    "Jodie Whittaker",
+    "Ewen Bremner",
+    "Matt King"
+   ],
+   "overview": "Get Santa is a 2014 Christmas comedy film directed and written by Christopher Smith, and produced by Liza Marshall. The film stars Jim Broadbent, Rafe Spall, Ewen Bremner, Warwick Davis, Stephen Graham, Joanna Scanlan, Jodie Whittaker, and Kit Connor in his theatrical film debut.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt1935940",
+   "imdbRating": 6.3,
+   "imdbVotes": 5522,
+   "rtTomatometer": "79%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 250535,
+   "wikidataId": "Q16838897",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Get_Santa",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "krampus",
+   "title": "Krampus",
+   "originalTitle": "Krampus",
+   "year": 2015,
+   "runtime": 98,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Horror",
+    "Comedy"
+   ],
+   "directors": [
+    "Michael Dougherty"
+   ],
+   "cast": [
+    "Adam Scott",
+    "Toni Collette",
+    "David Koechner",
+    "Allison Tolman",
+    "Conchata Ferrell",
+    "Emjay Anthony",
+    "Stefania LaVie Owen",
+    "Gideon Emery"
+   ],
+   "overview": "Krampus is a 2015 Christmas comedy horror film based on the eponymous character from Austro-Bavarian folklore. Directed, co-written, and produced by Michael Dougherty, the film's ensemble cast is led by Adam Scott, Toni Collette, David Koechner, Allison Tolman, Conchata Ferrell, Emjay Anthony, Stefania LaVie Owen, and Krista Stadler. It tells the story of young boy who loses his festive spirit, following a dysfunctional family squabble, and inadvertently unleashes the wrath of Krampus, a demonic spirit who punishes naughty people during Christmas time.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt3850590",
+   "imdbRating": 6.2,
+   "imdbVotes": 98627,
+   "rtTomatometer": "66%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-05-16",
+   "tmdbId": 287903,
+   "wikidataId": "Q19627473",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Krampus_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-night-before",
+   "title": "The Night Before",
+   "originalTitle": "The Night Before",
+   "year": 2015,
+   "runtime": 101,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Jonathan Levine"
+   ],
+   "cast": [
+    "Joseph Gordon-Levitt",
+    "Seth Rogen",
+    "Lizzy Caplan",
+    "Jillian Bell",
+    "Lorraine Toussaint",
+    "Mindy Kaling"
+   ],
+   "overview": "The Night Before is a 2015 American Christmas comedy stoner film directed by Jonathan Levine and written by Levine, Evan Goldberg, Kyle Hunter, and Ariel Shaffir. The film stars Joseph Gordon-Levitt, Seth Rogen, and Anthony Mackie as three childhood friends who annually reunite on Christmas Eve in search of an exclusive party in New York City. Lizzy Caplan, Jillian Bell, Mindy Kaling, and Michael Shannon also star.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt3530002",
+   "imdbRating": 6.4,
+   "imdbVotes": 92009,
+   "rtTomatometer": "68%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-05-16",
+   "tmdbId": 296100,
+   "wikidataId": "Q18155444",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Night_Before_(2015_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "carol",
+   "title": "Carol",
+   "originalTitle": "Carol",
+   "year": 2015,
+   "runtime": 118,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "Romance",
+    "Drama"
+   ],
+   "directors": [
+    "Todd Haynes"
+   ],
+   "cast": [
+    "Cate Blanchett",
+    "Rooney Mara",
+    "Kyle Chandler",
+    "Sarah Paulson",
+    "Cory Michael Smith",
+    "Jake Lacy",
+    "John Magaro",
+    "Carrie Brownstein"
+   ],
+   "overview": "Carol is a 2015 romantic drama film directed by Todd Haynes. The screenplay by Phyllis Nagy is based on the 1952 romance novel The Price of Salt by Patricia Highsmith (republished as Carol in 1990). The historical film stars Cate Blanchett, Rooney Mara, Sarah Paulson, Jake Lacy, and Kyle Chandler. Set in 1950s New York City, the story is about a forbidden affair between an aspiring female photographer and an older woman going through a difficult divorce.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt2402927",
+   "imdbRating": 7.3,
+   "imdbVotes": 156238,
+   "rtTomatometer": "94%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-02-14",
+   "tmdbId": 258480,
+   "wikidataId": "Q15963780",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Carol_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "emotional"
+   ],
+   "tags": []
+  },
+  {
+   "id": "love-the-coopers",
+   "title": "Love the Coopers",
+   "originalTitle": "Love the Coopers",
+   "year": 2015,
+   "runtime": 107,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Jessie Nelson"
+   ],
+   "cast": [
+    "John Goodman",
+    "Diane Keaton",
+    "Amanda Seyfried",
+    "Alan Arkin",
+    "Marisa Tomei",
+    "Ed Helms",
+    "Steve Martin",
+    "Alex Borstein"
+   ],
+   "overview": "Love the Coopers (titled Christmas with the Coopers in the UK and Ireland) is a 2015 American Christmas comedy-drama film directed by Jessie Nelson and written by Steven Rogers. The film stars an ensemble cast, including Alan Arkin, John Goodman, Ed Helms, Diane Keaton, Jake Lacy, Anthony Mackie, Amanda Seyfried, June Squibb, Marisa Tomei, Timothée Chalamet, Olivia Wilde and features the voice of Steve Martin.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt2279339",
+   "imdbRating": 5.8,
+   "imdbVotes": 31559,
+   "rtTomatometer": "18%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 333348,
+   "wikidataId": "Q18811608",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Love_the_Coopers",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "emotional",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "office-christmas-party",
+   "title": "Office Christmas Party",
+   "originalTitle": "Office Christmas Party",
+   "year": 2016,
+   "runtime": 106,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Josh Gordon",
+    "Will Speck"
+   ],
+   "cast": [
+    "Jennifer Aniston",
+    "T. J. Miller",
+    "Jason Bateman",
+    "Olivia Munn",
+    "Kate McKinnon",
+    "Jamie Chung",
+    "Abbey Lee",
+    "Courtney B. Vance"
+   ],
+   "overview": "Office Christmas Party is a 2016 American Christmas comedy film directed by Will Speck and Josh Gordon. The film stars an ensemble cast consisting of Jason Bateman, Olivia Munn, T.J. Miller, Jillian Bell, Vanessa Bayer, Courtney B. Vance, Rob Corddry, Kate McKinnon, and Jennifer Aniston. It tells the story of two co-workers who throw an extravagant Christmas party at their workplace in order to prevent a layoff of 40% of the company's employees.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt1711525",
+   "imdbRating": 5.9,
+   "imdbVotes": 96166,
+   "rtTomatometer": "41%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 384682,
+   "wikidataId": "Q23755403",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Office_Christmas_Party",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "better-watch-out",
+   "title": "Better Watch Out",
+   "originalTitle": "Better Watch Out",
+   "year": 2016,
+   "runtime": 89,
+   "countries": [
+    "Australia",
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "directors": [
+    "Chris Peckover"
+   ],
+   "cast": [
+    "Levi Miller",
+    "Olivia DeJonge",
+    "Patrick Warburton",
+    "Virginia Madsen",
+    "Ed Oxenbould",
+    "Dacre Montgomery"
+   ],
+   "overview": "Better Watch Out (formerly titled Safe Neighborhood) is a 2016 Christmas psychological horror film directed by Chris Peckover, from a script he co-wrote with Zack Kahn. It stars Olivia DeJonge, Levi Miller, Ed Oxenbould, Aleks Mikic, Dacre Montgomery, Patrick Warburton and Virginia Madsen. Set on a quiet suburban street, the film follows a babysitter who must defend a 12-year-old child from intruders, only to discover it is far from a normal home invasion.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt4443658",
+   "imdbRating": 6.5,
+   "imdbVotes": 54414,
+   "rtTomatometer": "89%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 406994,
+   "wikidataId": "Q28768860",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Better_Watch_Out",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "anna-and-the-apocalypse",
+   "title": "Anna and the Apocalypse",
+   "originalTitle": "Anna and the Apocalypse",
+   "year": 2017,
+   "runtime": 92,
+   "countries": [
+    "United Kingdom"
+   ],
+   "genres": [
+    "Musical"
+   ],
+   "directors": [
+    "John McPhail"
+   ],
+   "cast": [
+    "Ella Hunt",
+    "Mark Benton",
+    "Paul Kaye",
+    "Kirsty Strain",
+    "Malcolm Cumming"
+   ],
+   "overview": "Anna and the Apocalypse is a 2017 British Christmas musical zombie film directed by John McPhail from a screenplay by Alan McDonald and Ryan McHenry, based on McHenry's 2010 BAFTA-nominated short Zombie Musical. It stars an ensemble cast of largely unknown young talent, including Ella Hunt, Malcolm Cumming, Sarah Swire, Christopher Leveaux, Marli Siu and Ben Wiggins with Mark Benton and Paul Kaye.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt6433880",
+   "imdbRating": 6.1,
+   "imdbVotes": 18022,
+   "rtTomatometer": "77%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 461928,
+   "wikidataId": "Q36491853",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Anna_and_the_Apocalypse",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark",
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "the-man-who-invented-christmas",
+   "title": "The Man Who Invented Christmas",
+   "originalTitle": "The Man Who Invented Christmas",
+   "year": 2017,
+   "runtime": 104,
+   "countries": [
+    "Republic of Ireland",
+    "Canada"
+   ],
+   "genres": [],
+   "directors": [
+    "Bharat Nalluri"
+   ],
+   "cast": [
+    "Dan Stevens",
+    "Jonathan Pryce",
+    "Christopher Plummer"
+   ],
+   "overview": "The Man Who Invented Christmas is a 2017 Christmas biographical comedy drama film about Charles Dickens directed by Bharat Nalluri and written by Susan Coyne. Based on Les Standiford's 2008 book of the same name, it stars Dan Stevens, Christopher Plummer, and Jonathan Pryce, and follows Dickens (Stevens) as he conceives and writes A Christmas Carol.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt6225520",
+   "imdbRating": 7.1,
+   "imdbVotes": 22801,
+   "rtTomatometer": "79%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 450322,
+   "wikidataId": "Q27964411",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Man_Who_Invented_Christmas_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "cozy",
+    "magical",
+    "emotional"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "a-bad-moms-christmas",
+   "title": "A Bad Moms Christmas",
+   "originalTitle": "A Bad Moms Christmas",
+   "year": 2017,
+   "runtime": 104,
+   "countries": [
+    "United States",
+    "People's Republic of China"
+   ],
+   "genres": [],
+   "directors": [
+    "Scott Moore",
+    "Jon Lucas"
+   ],
+   "cast": [
+    "Kristen Bell",
+    "Mila Kunis",
+    "Kathryn Hahn",
+    "Susan Sarandon",
+    "Christine Baranski",
+    "Justin Hartley",
+    "Jay Hernandez",
+    "Cheryl Hines"
+   ],
+   "overview": "A Bad Moms Christmas is a 2017 American Christmas comedy film written and directed by Jon Lucas and Scott Moore. It is a sequel to the 2016 film Bad Moms. The plot follows the three moms from the first film (Mila Kunis, Kristen Bell, and Kathryn Hahn) dealing with their own mothers (Christine Baranski, Cheryl Hines, and Susan Sarandon) visiting during the Christmas holiday.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt6359956",
+   "imdbRating": 5.6,
+   "imdbVotes": 63960,
+   "rtTomatometer": "32%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 431530,
+   "wikidataId": "Q29832507",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Bad_Moms_Christmas",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "a-christmas-prince",
+   "title": "A Christmas Prince",
+   "originalTitle": "A Christmas Prince",
+   "year": 2017,
+   "runtime": 92,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Alex Zamm"
+   ],
+   "cast": [],
+   "overview": "A Christmas Prince is a 2017 Christmas romantic comedy film directed by Alex Zamm, written by Karen Schaler and Nathan Atkins, and stars Rose McIver, Ben Lamb, Tom Knight, Sarah Douglas, Daniel Fathers, Alice Krige, and Tahirah Sharif.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt7608418",
+   "imdbRating": 5.8,
+   "imdbVotes": 24018,
+   "rtTomatometer": "73%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-12-29",
+   "tmdbId": 483104,
+   "wikidataId": "Q43401863",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Christmas_Prince",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-grinch",
+   "title": "The Grinch",
+   "originalTitle": "The Grinch",
+   "year": 2018,
+   "runtime": 86,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Animation"
+   ],
+   "directors": [
+    "Yarrow Cheney",
+    "Scott Mosier"
+   ],
+   "cast": [],
+   "overview": "Dr. Seuss' The Grinch (or simply The Grinch) is a 2018 American animated Christmas comedy film based on How the Grinch Stole Christmas! by Dr. Seuss. Produced by Universal Pictures and Illumination, it was directed by Scott Mosier and Yarrow Cheney and written by Michael LeSieur and Tommy Swerdlow. Narrated by Pharrell Williams, the film stars Benedict Cumberbatch as the Grinch, with Rashida Jones, Kenan Thompson, and Angela Lansbury in supporting roles.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt2709692",
+   "imdbRating": 6.4,
+   "imdbVotes": 119372,
+   "rtTomatometer": "59%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-08-10",
+   "tmdbId": 360920,
+   "wikidataId": "Q15632949",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Grinch_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-christmas-chronicles",
+   "title": "The Christmas Chronicles",
+   "originalTitle": "The Christmas Chronicles",
+   "year": 2018,
+   "runtime": 104,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Family",
+    "Comedy",
+    "Musical"
+   ],
+   "directors": [
+    "Clay Kaytis"
+   ],
+   "cast": [
+    "Kurt Russell",
+    "Judah Lewis"
+   ],
+   "overview": "The Christmas Chronicles is a 2018 American Christmas comedy film directed by Clay Kaytis from a screenplay by Matt Lieberman. The film stars Kurt Russell as Santa Claus, along with Judah Lewis, Darby Camp, Lamorne Morris, Kimberly Williams-Paisley, and Oliver Hudson. It is the first installment in The Christmas Chronicles film series. The film was produced by 1492 Pictures and Wonder Worldwide and was released on November 22, 2018, on Netflix.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt2990140",
+   "imdbRating": 7,
+   "imdbVotes": 97035,
+   "rtTomatometer": "68%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 527435,
+   "wikidataId": "Q56615750",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Christmas_Chronicles",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-princess-switch",
+   "title": "The Princess Switch",
+   "originalTitle": "The Princess Switch",
+   "year": 2018,
+   "runtime": 102,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Michael Rohl"
+   ],
+   "cast": [
+    "Vanessa Hudgens",
+    "Sam Palladio",
+    "Sara Stewart",
+    "Suanne Braun"
+   ],
+   "overview": "The Princess Switch is a 2018 American Christmas romantic comedy film directed by Mike Rohl and written by Robin Bernheim and Megan Metzger. The film stars Vanessa Hudgens, Sam Palladio, and Nick Sagar.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt8954732",
+   "imdbRating": 6.1,
+   "imdbVotes": 35358,
+   "rtTomatometer": "63%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-10-08",
+   "tmdbId": 556803,
+   "wikidataId": "Q55762016",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Princess_Switch",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "klaus",
+   "title": "Klaus",
+   "originalTitle": "Klaus",
+   "year": 2019,
+   "runtime": 96,
+   "countries": [
+    "Spain"
+   ],
+   "genres": [
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Family",
+    "Animation"
+   ],
+   "directors": [
+    "Sergio Pablos"
+   ],
+   "cast": [
+    "Jason Schwartzman",
+    "J. K. Simmons",
+    "Rashida Jones",
+    "Joan Cusack"
+   ],
+   "overview": "Klaus is a 2019  animated Christmas comedy film co-written, co-produced, and directed by Sergio Pablos in his directorial debut, produced by his company the SPA Studios and distributed by Netflix. A traditionally animated film, it stars the voices of Jason Schwartzman, J. K. Simmons, Rashida Jones, Will Sasso, Neda Margrethe Labba, Pablos (in a dual role), Norm Macdonald (in his final film role released in his lifetime), and Joan Cusack.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt4729430",
+   "imdbRating": 8.2,
+   "imdbVotes": 248666,
+   "rtTomatometer": "95%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2023-08-08",
+   "tmdbId": 508965,
+   "wikidataId": "Q67208596",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Klaus_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical",
+    "emotional"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "last-christmas",
+   "title": "Last Christmas",
+   "originalTitle": "Last Christmas",
+   "year": 2019,
+   "runtime": 103,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Paul Feig"
+   ],
+   "cast": [
+    "Emilia Clarke",
+    "Henry Golding",
+    "Emma Thompson",
+    "Michelle Yeoh",
+    "Rebecca Root",
+    "Patti LuPone",
+    "Lydia Leonard",
+    "Boris Isaković"
+   ],
+   "overview": "Last Christmas is a 2019 Christmas romantic comedy-drama film directed by Paul Feig and written by Bryony Kimmings and Emma Thompson, who developed the story concept with her husband, Greg Wise. Based on the 1984 song of the same name by Wham!, the film stars Emilia Clarke as a disillusioned Christmas store worker who forms a relationship with a mysterious man (Henry Golding) and begins to fall for him; Thompson and Michelle Yeoh also star.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt8623904",
+   "imdbRating": 6.5,
+   "imdbVotes": 109662,
+   "rtTomatometer": "47%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-11",
+   "tmdbId": 549053,
+   "wikidataId": "Q60370884",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Last_Christmas_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "emotional"
+   ],
+   "tags": []
+  },
+  {
+   "id": "noelle",
+   "title": "Noelle",
+   "originalTitle": "Noelle",
+   "year": 2019,
+   "runtime": 100,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Adventure",
+    "Fantasy"
+   ],
+   "directors": [
+    "Marc Lawrence"
+   ],
+   "cast": [
+    "Anna Kendrick",
+    "Bill Hader",
+    "Shirley MacLaine",
+    "Julie Hagerty",
+    "Kingsley Ben-Adir",
+    "Billy Eichner"
+   ],
+   "overview": "Noelle is a 2019 American Christmas comedy film written and directed by Marc Lawrence, produced by Walt Disney Pictures and distributed by Walt Disney Studios Motion Pictures. The film stars Anna Kendrick, Bill Hader, Kingsley Ben-Adir, Billy Eichner, Julie Hagerty, and Shirley MacLaine with supporting roles done by Diana Maria Riva, Maceo Smedley, Jason Antoon, Michael Gross, and Billy Griffith.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt5097410",
+   "imdbRating": 6.3,
+   "imdbVotes": 32519,
+   "rtTomatometer": "53%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 454467,
+   "wikidataId": "Q39765162",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Noelle_(2019_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "let-it-snow",
+   "title": "Let It Snow",
+   "originalTitle": "Let It Snow",
+   "year": 2019,
+   "runtime": 92,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Luke Snellin"
+   ],
+   "cast": [
+    "Isabela Merced",
+    "Shameik Moore",
+    "Kiernan Shipka",
+    "Odeya Rush",
+    "Liv Hewson",
+    "Mitchell Hope",
+    "Jacob Batalon",
+    "Joan Cusack"
+   ],
+   "overview": "Let it Snow is a 2019 American Christmas romantic comedy film directed by Luke Snellin from a screenplay by Kay Cannon, Victoria Strouse and Laura Solon, based on the young adult novel of the same name by Maureen Johnson, John Green, and Lauren Myracle.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt1950235",
+   "imdbRating": 5.9,
+   "imdbVotes": 27600,
+   "rtTomatometer": "85%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-11-19",
+   "tmdbId": 295151,
+   "wikidataId": "Q22046828",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Let_It_Snow_(2019_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "happiest-season",
+   "title": "Happiest Season",
+   "originalTitle": "Happiest Season",
+   "year": 2020,
+   "runtime": 102,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [],
+   "cast": [
+    "Kristen Stewart",
+    "Mackenzie Davis",
+    "Aubrey Plaza",
+    "Dan Levy",
+    "Mary Holland",
+    "Alison Brie",
+    "Mary Steenburgen",
+    "Victor Garber"
+   ],
+   "overview": "Happiest Season is a 2020 American Christmas romantic comedy film directed by Clea DuVall, who co-wrote the screenplay with Mary Holland. Starring an ensemble cast consisting of Kristen Stewart, Mackenzie Davis, Alison Brie, Aubrey Plaza, Daniel Levy, Holland, Victor Garber, and Mary Steenburgen, the film follows a young woman who struggles to admit to her conservative parents that she is a lesbian while she and her girlfriend visit them during Christmas.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt8522006",
+   "imdbRating": 6.6,
+   "imdbVotes": 54478,
+   "rtTomatometer": "82%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2022-11-29",
+   "tmdbId": 520172,
+   "wikidataId": "Q60852007",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Happiest_Season",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "jingle-jangle-a-christmas-journey",
+   "title": "Jingle Jangle: A Christmas Journey",
+   "originalTitle": "Jingle Jangle: A Christmas Journey",
+   "year": 2020,
+   "runtime": null,
+   "countries": [
+    "United States"
+   ],
+   "genres": [],
+   "directors": [
+    "David E. Talbert"
+   ],
+   "cast": [
+    "Forest Whitaker",
+    "Justin Cornwell",
+    "Madalen Mills",
+    "Phylicia Rashad",
+    "Keegan-Michael Key",
+    "Hugh Bonneville",
+    "Anika Noni Rose",
+    "Diaana Babnicova"
+   ],
+   "overview": "Jingle Jangle: A Christmas Journey is a 2020 American Christmas musical fantasy film written and directed by David E. Talbert. Choreographed by Ashley Wallen, it stars Forest Whitaker, Keegan-Michael Key, Hugh Bonneville, Anika Noni Rose, Phylicia Rashad, Lisa Davina Phillip, Ricky Martin, and Madalen Mills. The film, which was originally planned as a stage production, received 10 nominations at the 52nd NAACP Image Awards, which was the overall most to be held by a motion picture tied with Black Panther and The Best Man in previous years.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt7736496",
+   "imdbRating": 6.4,
+   "imdbVotes": 22561,
+   "rtTomatometer": "89%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 622855,
+   "wikidataId": "Q65091103",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Jingle_Jangle:_A_Christmas_Journey",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-christmas-chronicles-2",
+   "title": "The Christmas Chronicles 2",
+   "originalTitle": "The Christmas Chronicles 2",
+   "year": 2020,
+   "runtime": 115,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Adventure",
+    "Fantasy",
+    "Musical"
+   ],
+   "directors": [
+    "Chris Columbus"
+   ],
+   "cast": [
+    "Kurt Russell",
+    "Goldie Hawn",
+    "Darby Camp",
+    "Julian Dennison",
+    "Judah Lewis",
+    "Kimberly Williams-Paisley",
+    "Tyrese Gibson",
+    "Patrick Gallagher"
+   ],
+   "overview": "The Christmas Chronicles 2 (titled onscreen as The Christmas Chronicles: Part Two) is a 2020 American Christmas comedy film directed and produced by Chris Columbus, who wrote the screenplay with Matt Lieberman. A sequel to the 2018 film The Christmas Chronicles, it features Kurt Russell reprising his role as Santa Claus. Also reprising their roles are Goldie Hawn, Darby Camp, Judah Lewis, and Kimberly Williams-Paisley, with new cast members Julian Dennison, Jahzir Bruno, Tyrese Gibson, Sunny Suljic, Darlene Love, and Malcolm McDowell.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt11057644",
+   "imdbRating": 6,
+   "imdbVotes": 42431,
+   "rtTomatometer": "66%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 654028,
+   "wikidataId": "Q99395721",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Christmas_Chronicles_2",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "holidate",
+   "title": "Holidate",
+   "originalTitle": "Holidate",
+   "year": 2020,
+   "runtime": 104,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "John Whitesell"
+   ],
+   "cast": [
+    "Luke Bracey",
+    "Andrew Bachelor",
+    "Jessica Capshaw",
+    "Manish Dayal",
+    "Alex Moffat",
+    "Jake Manley",
+    "Cynthy Wu"
+   ],
+   "overview": "Holidate is a 2020 American romantic comedy film directed by John Whitesell and written by Tiffany Paulsen. It stars Emma Roberts, Luke Bracey, Jake Manley, Jessica Capshaw, Andrew Bachelor, Frances Fisher, Manish Dayal and Kristin Chenoweth.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt9866072",
+   "imdbRating": 6.2,
+   "imdbVotes": 90503,
+   "rtTomatometer": "44%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 615665,
+   "wikidataId": "Q63864219",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Holidate",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "fatman",
+   "title": "Fatman",
+   "originalTitle": "Fatman",
+   "year": 2020,
+   "runtime": 100,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Eshom Nelms",
+    "Ian Nelms"
+   ],
+   "cast": [
+    "Mel Gibson",
+    "Walton Goggins",
+    "Marianne Jean-Baptiste",
+    "Chance Hurstfield",
+    "Shaun Benson"
+   ],
+   "overview": "Fatman is a 2020 American Christmas black comedy action film written and directed by Eshom Nelms and Ian Nelms, and starring Mel Gibson, Walton Goggins and Marianne Jean-Baptiste. The film is an unorthodox slant on holiday traditions that follows a jaded, gritty Santa Claus who struggles with ennui, production issues, government interference, and an embittered assassin sent by a vengeful naughty kid.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt10310140",
+   "imdbRating": 5.9,
+   "imdbVotes": 36330,
+   "rtTomatometer": "45%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2021-10-10",
+   "tmdbId": 602211,
+   "wikidataId": "Q98078172",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fatman_(2020_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "a-boy-called-christmas",
+   "title": "A Boy Called Christmas",
+   "originalTitle": "A Boy Called Christmas",
+   "year": 2021,
+   "runtime": 106,
+   "countries": [
+    "United Kingdom"
+   ],
+   "genres": [
+    "Fantasy",
+    "Family"
+   ],
+   "directors": [
+    "Gil Kenan"
+   ],
+   "cast": [
+    "Jim Broadbent",
+    "Zoe Colletti",
+    "Sally Hawkins",
+    "Michiel Huisman",
+    "Toby Jones",
+    "Rune Temte",
+    "Indica Watson"
+   ],
+   "overview": "A Boy Called Christmas is a 2021 British Christmas fantasy film directed by Gil Kenan from a screenplay by Ol Parker and Kenan, based on the 2015 book of the same name by Matt Haig, and starring Henry Lawfull, Toby Jones, Sally Hawkins, Kristen Wiig, Michiel Huisman, Zoe Colletti, Stephen Merchant, Jim Broadbent, and Maggie Smith. It tells the story of a boy who travels to a land of elves with the mouse that he trained to speak as he ends up coming to their aid when people sent by the king, which his father is part of, make off with one of the elves.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt10187208",
+   "imdbRating": 6.7,
+   "imdbVotes": 32239,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 615666,
+   "wikidataId": "Q65057444",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Boy_Called_Christmas",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "magical",
+    "emotional"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "single-all-the-way",
+   "title": "Single All the Way",
+   "originalTitle": "Single All the Way",
+   "year": 2021,
+   "runtime": 101,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Michael Mayer"
+   ],
+   "cast": [
+    "Michael Urie",
+    "Kathy Najimy",
+    "Luke Macfarlane",
+    "Barry Bostwick",
+    "Madison Brydges",
+    "Alexandra Beaton",
+    "Dan Finnerty",
+    "Steve Lund"
+   ],
+   "overview": "Single All the Way is a 2021 Canadian Christmas romantic comedy film directed by Michael Mayer and written by Chad Hodge. The plot follows Peter (Michael Urie) who convinces Nick, his best friend (Philemon Chambers), to pretend to be his boyfriend when he goes home for Christmas, only to be set up on a blind date by his mother (Kathy Najimy). Luke Macfarlane, Barry Bostwick, Jennifer Robertson, and Jennifer Coolidge also star.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt14315756",
+   "imdbRating": 6.2,
+   "imdbVotes": 22457,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 810873,
+   "wikidataId": "Q109520342",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Single_All_the_Way",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "funny",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "8-bit-christmas",
+   "title": "8-Bit Christmas",
+   "originalTitle": "8-Bit Christmas",
+   "year": 2021,
+   "runtime": 97,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Michael Dowse"
+   ],
+   "cast": [
+    "Neil Patrick Harris",
+    "June Diane Raphael",
+    "Steve Zahn",
+    "Winslow Fegley",
+    "Sophia Reid-Gantzert",
+    "Santino Barnard",
+    "Cyrus Arnold",
+    "Jacob Laval"
+   ],
+   "overview": "8-Bit Christmas is a 2021 American Christmas comedy film directed by Michael Dowse, from a screenplay by Kevin Jakubowski based upon his novel of the same name. It stars Neil Patrick Harris, Winslow Fegley, June Diane Raphael, David Cross, and Steve Zahn. The film was released on November 24, 2021, on HBO Max, receiving generally favorable reviews from critics.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt11540284",
+   "imdbRating": 6.7,
+   "imdbVotes": 26399,
+   "rtTomatometer": "84%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-01-01",
+   "tmdbId": 802217,
+   "wikidataId": "Q106009390",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/8-Bit_Christmas",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "silent-night",
+   "title": "Silent Night",
+   "originalTitle": "Silent Night",
+   "year": 2021,
+   "runtime": 92,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Camille Griffin"
+   ],
+   "cast": [
+    "Keira Knightley",
+    "Roman Griffin Davis",
+    "Matthew Goode",
+    "Annabelle Wallis",
+    "Lily-Rose Depp",
+    "Kirby Howell-Baptiste",
+    "Lucy Punch",
+    "Sope Dirisu"
+   ],
+   "overview": "Silent Night is a 2021 apocalyptic black comedy film written and directed by Camille Griffin. The film stars Keira Knightley, Matthew Goode, Roman Griffin Davis, Annabelle Wallis, Lily-Rose Depp, Sope Dirisu, Kirby Howell-Baptiste, Lucy Punch, Rufus Jones, and Davida McKenzie.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt11628854",
+   "imdbRating": 5.8,
+   "imdbVotes": 26446,
+   "rtTomatometer": "65%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2022-04-03",
+   "tmdbId": 664574,
+   "wikidataId": "Q85801170",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Silent_Night_(2021_film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark",
+    "emotional"
+   ],
+   "tags": [
+    "gem"
+   ]
+  },
+  {
+   "id": "love-hard",
+   "title": "Love Hard",
+   "originalTitle": "Love Hard",
+   "year": 2021,
+   "runtime": 104,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Hernán Jiménez"
+   ],
+   "cast": [
+    "Nina Dobrev",
+    "Jimmy O. Yang",
+    "Darren Barnet",
+    "Harry Shum Jr.",
+    "James Saito",
+    "Mikaela Hoover",
+    "Lochlyn Munro",
+    "Rebecca Staab"
+   ],
+   "overview": "Love Hard is a 2021 American romantic comedy film directed by Hernán Jiménez and written by Danny Mackey and Rebecca Ewing. Starring Nina Dobrev, Jimmy O. Yang, and Darren Barnet, the film follows a young woman who travels to her online crush's hometown for Christmas but discovers she has been catfished. It was produced by Wonderland Sound and Vision and filmed in Vancouver from October to November 2020.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt10752004",
+   "imdbRating": 6.3,
+   "imdbVotes": 70659,
+   "rtTomatometer": "50%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-08",
+   "tmdbId": 734265,
+   "wikidataId": "Q104858962",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Love_Hard",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "violent-night",
+   "title": "Violent Night",
+   "originalTitle": "Violent Night",
+   "year": 2022,
+   "runtime": 101,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Adventure"
+   ],
+   "directors": [
+    "Tommy Wirkola"
+   ],
+   "cast": [
+    "John Leguizamo",
+    "Beverly D'Angelo",
+    "Alex Hassell",
+    "Alexis Louder",
+    "Edi Patterson",
+    "Cam Gigandet",
+    "André Eriksen"
+   ],
+   "overview": "Violent Night is a 2022 American Christmas action comedy film starring David Harbour as Santa Claus, depicted as an immortal Viking warrior who has since become the familiar Christmas figure, as he fights mercenaries who have taken a wealthy family hostage in their home in order to target the money that is in the vault even when those mercenaries are on his Naughty List. The film was directed by Tommy Wirkola and written by Pat Casey and Josh Miller, and also starring John Leguizamo, Alex Hassell, and Beverly D'Angelo.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt12003946",
+   "imdbRating": 6.7,
+   "imdbVotes": 127862,
+   "rtTomatometer": "73%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2023-07-10",
+   "tmdbId": 899112,
+   "wikidataId": "Q111170246",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Violent_Night",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "dark",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "spirited",
+   "title": "Spirited",
+   "originalTitle": "Spirited",
+   "year": 2022,
+   "runtime": null,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Musical"
+   ],
+   "directors": [
+    "Sean Anders",
+    "John Morris"
+   ],
+   "cast": [
+    "Will Ferrell",
+    "Octavia Spencer",
+    "Sunita Mani",
+    "Patrick Page",
+    "Marlow Barkley",
+    "Tracy Morgan"
+   ],
+   "overview": "Spirited is a 2022 American Christmas musical comedy film directed by Sean Anders, and written and produced by Anders and John Morris, with songs by Benj Pasek and Justin Paul. It is a modern retelling of Charles Dickens's 1843 novella A Christmas Carol and a satire of the various adaptations since. The film stars Will Ferrell, Ryan Reynolds, Octavia Spencer, Sunita Mani, Patrick Page, Andrea Anders, Marlow Barkley, Joe Tippett, Jen Tullock, and Tracy Morgan.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt10999120",
+   "imdbRating": 6.6,
+   "imdbVotes": 61499,
+   "rtTomatometer": "70%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2023-06-12",
+   "tmdbId": 632856,
+   "wikidataId": "Q107463341",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Spirited_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "funny",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "falling-for-christmas",
+   "title": "Falling for Christmas",
+   "originalTitle": "Falling for Christmas",
+   "year": 2022,
+   "runtime": 93,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "directors": [
+    "Janeen Damian"
+   ],
+   "cast": [
+    "Lindsay Lohan",
+    "Chord Overstreet",
+    "George Young",
+    "Jack Wagner",
+    "Ali Lohan"
+   ],
+   "overview": "Falling for Christmas is a 2022 American Christmas romantic comedy film starring Lindsay Lohan as a spoiled heiress who loses her memory in a skiing accident and lands in the care of a lodge owner widower at Christmastime. The film is directed by Janeen Damian, in her directorial debut, from a screenplay by Jeff Bonnett and Ron Oliver. Chord Overstreet, George Young, Jack Wagner and Olivia Perez also appear in supporting roles.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt14715170",
+   "imdbRating": 5.3,
+   "imdbVotes": 34789,
+   "rtTomatometer": "61%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2023-06-12",
+   "tmdbId": 833097,
+   "wikidataId": "Q111165344",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Falling_for_Christmas",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "your-christmas-or-mine",
+   "title": "Your Christmas or Mine?",
+   "originalTitle": "Your Christmas or Mine?",
+   "year": 2022,
+   "runtime": 94,
+   "countries": [
+    "United Kingdom"
+   ],
+   "genres": [],
+   "directors": [
+    "Jim O'Hanlon"
+   ],
+   "cast": [
+    "Asa Butterfield",
+    "Cora Kirk",
+    "Daniel Mays",
+    "Angela Griffin",
+    "Harriet Walter",
+    "Alex Jennings",
+    "David Bradley",
+    "Natalie Gumede"
+   ],
+   "overview": "Your Christmas or Mine? is a 2022 British Christmas romantic comedy film directed by Jim O'Hanlon from a screenplay by Tom Parry. It stars Asa Butterfield and Cora Kirk as a couple who both try to surprise the other by showing up at their family Christmas before snowfall traps them with each other's family for the holiday. Daniel Mays, Angela Griffin, Harriet Walter, David Bradley, Natalie Gumede, Alex Jennings, Lucien Laviscount, and Ram John Holder also appear in supporting roles.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt21994906",
+   "imdbRating": 6.4,
+   "imdbVotes": 12190,
+   "rtTomatometer": "63%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-08",
+   "tmdbId": 865559,
+   "wikidataId": "Q115141374",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Your_Christmas_or_Mine%3F",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "romantic",
+    "funny",
+    "cozy"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-holdovers",
+   "title": "The Holdovers",
+   "originalTitle": "The Holdovers",
+   "year": 2023,
+   "runtime": 133,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "directors": [
+    "Alexander Payne"
+   ],
+   "cast": [
+    "Paul Giamatti",
+    "Da'Vine Joy Randolph",
+    "Carrie Preston",
+    "Dominic Sessa"
+   ],
+   "overview": "The Holdovers is a 2023 American Christmas drama film directed by Alexander Payne, written by David Hemingson, and starring Paul Giamatti, Da'Vine Joy Randolph, and Dominic Sessa in his film debut. Set in 1970, it tells the story of a strict classics teacher at a New England boarding school who is forced to chaperone a handful of students who have nowhere to go during the school's Christmas holiday break.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt14849194",
+   "imdbRating": 7.9,
+   "imdbVotes": 279599,
+   "rtTomatometer": "97%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2024-05-31",
+   "tmdbId": 840430,
+   "wikidataId": "Q112114745",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Holdovers",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "emotional",
+    "funny"
+   ],
+   "tags": [
+    "top"
+   ]
+  },
+  {
+   "id": "candy-cane-lane",
+   "title": "Candy Cane Lane",
+   "originalTitle": "Candy Cane Lane",
+   "year": 2023,
+   "runtime": 120,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "directors": [
+    "Reginald Hudlin"
+   ],
+   "cast": [
+    "Eddie Murphy",
+    "Nick Offerman",
+    "Jillian Bell",
+    "Ken Marino",
+    "Catherine Dent",
+    "Danielle Pinnock",
+    "Tracee Ellis Ross",
+    "Anjelah Johnson"
+   ],
+   "overview": "Candy Cane Lane is a 2023 American Christmas fantasy comedy film directed by Reginald Hudlin and written by Kelly Younger. The film stars Eddie Murphy, Tracee Ellis Ross, Jillian Bell, Thaddeus J. Mixon, Ken Marino, Trevante Rhodes, David Alan Grier, and Nick Offerman. Its plot follows a laid-off corporate marketer who makes a deal with a wicked Christmas elf to win his street's house decoration contest.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt21328106",
+   "imdbRating": 5.6,
+   "imdbVotes": 24398,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 1022964,
+   "wikidataId": "Q116846281",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Candy_Cane_Lane_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "red-one",
+   "title": "Red One",
+   "originalTitle": "Red One",
+   "year": 2024,
+   "runtime": 102,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Adventure"
+   ],
+   "directors": [
+    "Jake Kasdan"
+   ],
+   "cast": [
+    "Chris Evans",
+    "Lucy Liu",
+    "Kiernan Shipka",
+    "Mary Elizabeth Ellis",
+    "J. K. Simmons",
+    "Nick Kroll",
+    "Kristofer Hivju"
+   ],
+   "overview": "Red One is a 2024 American Christmas action comedy film directed by Jake Kasdan and written by Chris Morgan. It stars Dwayne Johnson, Chris Evans, Lucy Liu, J. K. Simmons, Kiernan Shipka, Bonnie Hunt, Nick Kroll, Kristofer Hivju, and Wesley Kimmel.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt14948432",
+   "imdbRating": 6.2,
+   "imdbVotes": 165994,
+   "rtTomatometer": "30%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2025-06-16",
+   "tmdbId": 845781,
+   "wikidataId": "Q114876737",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_One_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "funny",
+    "magical"
+   ],
+   "tags": []
+  },
+  {
+   "id": "that-christmas",
+   "title": "That Christmas",
+   "originalTitle": "That Christmas",
+   "year": 2024,
+   "runtime": 92,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Fantasy",
+    "Family",
+    "Animation"
+   ],
+   "directors": [
+    "Simon Otto"
+   ],
+   "cast": [],
+   "overview": "That Christmas is a 2024 animated Christmas fantasy comedy film directed by Simon Otto (in his directorial debut) and written by Richard Curtis and Peter Souter. Produced by Locksmith Animation, it follows entwined   storylines based on short stories from That Christmas and Other Stories by Curtis and illustrator Rebecca Cobb. The voice cast features Brian Cox, Fiona Shaw, Jodie Whittaker and Bill Nighy.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt14855468",
+   "imdbRating": 6.8,
+   "imdbVotes": 21737,
+   "rtTomatometer": "67%",
+   "rtAudience": null,
+   "rtSource": "Wikidata, 2026-01-11",
+   "tmdbId": 645757,
+   "wikidataId": "Q112726939",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/That_Christmas",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "cozy",
+    "funny"
+   ],
+   "tags": []
+  },
+  {
+   "id": "the-best-christmas-pageant-ever",
+   "title": "The Best Christmas Pageant Ever",
+   "originalTitle": "Best Christmas Pageant Ever",
+   "year": 2024,
+   "runtime": 99,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "Comedy",
+    "Drama"
+   ],
+   "directors": [
+    "Dallas Jenkins"
+   ],
+   "cast": [
+    "Judy Greer",
+    "Pete Holmes",
+    "Elizabeth Tabish",
+    "Molly Belle Wright",
+    "Lauren Graham"
+   ],
+   "overview": "The Best Christmas Pageant Ever is a 2024 American Christmas comedy drama film directed by Dallas Jenkins, based on the 1972 novel by Barbara Robinson. Starring Judy Greer, Pete Holmes, Molly Belle Wright, and Lauren Graham, the plot centers around the Herdmans, a group of juvenile delinquent siblings who have unexpectedly found themselves starring in their small town's Christmas pageant.",
+   "overviewSource": "Wikipedia",
+   "tagline": null,
+   "imdbId": "tt29768335",
+   "imdbRating": null,
+   "imdbVotes": null,
+   "rtTomatometer": null,
+   "rtAudience": null,
+   "rtSource": null,
+   "tmdbId": 1206617,
+   "wikidataId": "Q123597250",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Best_Christmas_Pageant_Ever_(film)",
+   "poster": null,
+   "backdrop": null,
+   "trailerKey": null,
+   "providers": null,
+   "moods": [
+    "family",
+    "emotional",
+    "cozy"
+   ],
+   "tags": []
+  }
+ ]
+}
