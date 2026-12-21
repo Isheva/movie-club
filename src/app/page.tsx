@@ -17,7 +17,7 @@ export default function Home() {
   return (
     <>
       <section className="relative overflow-hidden">
-        <div className="container-x grid items-center gap-10 pb-10 pt-8 sm:pt-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:pb-16">
+        <div className="container-x grid grid-cols-1 items-center gap-10 pb-10 pt-8 sm:pt-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:pb-16 [&>*]:min-w-0">
           <div>
             <div className="eyebrow mb-4 flex items-center gap-3">
               <span className="h-px w-8 bg-gold-400/60" /> Christmas Movie Club

@@ -21,7 +21,7 @@ export function HeroSearch() {
     <div className="mt-7 flex max-w-xl flex-col gap-3 sm:flex-row">
       <button
         onClick={() => setOpen(true)}
-        className="flex h-14 flex-1 items-center gap-3 rounded-full border border-cream-100/15 bg-ink/40 px-5 text-left text-cream-300/70 backdrop-blur transition hover:border-gold-400/50"
+        className="flex h-14 w-full shrink-0 items-center gap-3 rounded-full border sm:flex-1 border-cream-100/15 bg-ink/40 px-5 text-left text-cream-300/70 backdrop-blur transition hover:border-gold-400/50"
       >
         <Search size={19} className="text-gold-400" />
         <span className="flex-1">Title, actor or director…</span>
@@ -104,7 +104,7 @@ export function AdventTeaser() {
   return (
     <section className="panel relative overflow-hidden p-5 sm:p-8">
       <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-berry-600/25 blur-3xl" />
-      <div className="relative grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+      <div className="relative grid grid-cols-1 gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center [&>*]:min-w-0">
         <div>
           <div className="eyebrow mb-2 flex items-center gap-2">
             <Gift size={13} /> Christmas Advent Calendar
