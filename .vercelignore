@@ -1,0 +1,6 @@
+.cache
+.cache-sync.log
+out
+.next
+node_modules
+.env*
