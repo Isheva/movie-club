@@ -47,14 +47,14 @@ const WALL = [...MOVIES].sort((a, b) => weightedRating(b) - weightedRating(a)).s
 function PosterWall() {
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden>
-      <div className="absolute -left-[10%] -top-[20%] grid w-[130%] rotate-[-8deg] grid-cols-4 gap-3 opacity-[0.22] sm:grid-cols-6 lg:grid-cols-8">
+      <div className="absolute -left-[10%] -top-[20%] grid w-[130%] rotate-[-8deg] grid-cols-4 gap-3 opacity-[0.4] sm:grid-cols-6 lg:grid-cols-8">
         {WALL.map((m, i) => (
           <div key={m.id} className={i % 2 ? "translate-y-10" : ""}>
             <Poster movie={m} compact className="rounded-xl" />
           </div>
         ))}
       </div>
-      <div className="absolute inset-0 bg-[radial-gradient(80%_70%_at_30%_40%,rgba(10,26,20,.55),rgba(10,26,20,.96))]" />
+      <div className="absolute inset-0 bg-[radial-gradient(80%_70%_at_30%_40%,rgba(10,26,20,.7),rgba(10,26,20,.93))]" />
       <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-pine-950 to-transparent" />
     </div>
   );

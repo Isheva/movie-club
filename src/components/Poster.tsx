@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { hash } from "@/lib/movies";
 import type { Movie } from "@/lib/types";
 
@@ -105,12 +105,19 @@ export default function Poster({
   priority?: boolean;
 }) {
   const [state, setState] = useState<"loading" | "ok" | "error">(movie.poster ? "loading" : "error");
+  const img = useRef<HTMLImageElement>(null);
+  // An image can finish loading before hydration attaches onLoad; pick that up here.
+  useEffect(() => {
+    const el = img.current;
+    if (el?.complete) setState(el.naturalWidth > 0 ? "ok" : "error");
+  }, [movie.poster]);
   return (
     <div className={`relative aspect-[2/3] overflow-hidden bg-pine-900 ${className}`}>
       {state !== "ok" && (state === "loading" ? <div className="skeleton absolute inset-0 rounded-none" /> : <PosterArt movie={movie} />)}
       {movie.poster && state !== "error" && (
         // eslint-disable-next-line @next/next/no-img-element
         <img
+          ref={img}
           src={movie.poster}
           alt={`${movie.title} poster`}
           loading={priority ? "eager" : "lazy"}
